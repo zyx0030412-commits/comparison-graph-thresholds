@@ -1,0 +1,30 @@
+{
+  "examples": {
+    "cycle": [
+      false,
+      false
+    ],
+    "cycle_bridge": [
+      true,
+      false
+    ],
+    "dag": [
+      true,
+      true
+    ],
+    "rank_def_dag": [
+      false,
+      false
+    ],
+    "mixed_equalities": [
+      true,
+      false
+    ]
+  },
+  "K4_enumeration": {
+    "finite": 24,
+    "quasi": 16,
+    "full": 24
+  },
+  "extreme_ray_LP_comparisons": 336
+}

@@ -1,0 +1,7 @@
+dataset,tag,subset,units,draws,rank_deficient_units,rank_deficient_draws,n_infinite,right_censored,max_graph_rank,max_feature_rank,passed_native,maxgrad
+prism,05,full,128,256,1,2,0,0,32,32,128,7.998836912295203e-10
+prism,15,full,128,256,1,2,0,0,32,32,124,7.999765555918875e-10
+multi,05,original,2,72,0,0,0,0,24,24,2,1.990111508514794e-10
+multi,05,full,5,180,0,0,0,0,24,24,5,1.990111508514794e-10
+multi,15,original,2,72,0,0,0,0,24,24,2,1.9996522513187018e-10
+multi,15,full,5,180,0,0,0,0,24,24,5,1.9996522513187018e-10

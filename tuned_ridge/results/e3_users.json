@@ -1,0 +1,9730 @@
+[
+  {
+    "index": 0,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 0,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      2,
+      4
+    ],
+    "lp": 3.0,
+    "graph": 3,
+    "peak": 2,
+    "lp_error": 0.5,
+    "graph_error": 0.5
+  },
+  {
+    "index": 0,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      3,
+      1
+    ],
+    "lp": 2.0,
+    "graph": 2,
+    "peak": 10,
+    "lp_error": 0.8,
+    "graph_error": 0.8
+  },
+  {
+    "index": 0,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      1,
+      2
+    ],
+    "lp": 1.5,
+    "graph": 2,
+    "peak": 5,
+    "lp_error": 0.7,
+    "graph_error": 0.6
+  },
+  {
+    "index": 0,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      1,
+      2
+    ],
+    "lp": 1.5,
+    "graph": 2,
+    "peak": 2,
+    "lp_error": 0.25,
+    "graph_error": 0.0
+  },
+  {
+    "index": 0,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      2,
+      3
+    ],
+    "lp": 2.5,
+    "graph": 3,
+    "peak": 3,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.0
+  },
+  {
+    "index": 1,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 1,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.23076923076923078,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 1,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.32142857142857145,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 1,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      9,
+      11
+    ],
+    "lp": 10.0,
+    "graph": 11,
+    "peak": 11,
+    "lp_error": 0.09090909090909091,
+    "graph_error": 0.0
+  },
+  {
+    "index": 1,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      8,
+      10
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.3076923076923077,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 1,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 11,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 2,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 2,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.19230769230769232,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 2,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      8,
+      12
+    ],
+    "lp": 10.0,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.23076923076923078,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 2,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      10,
+      7
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": null,
+    "lp_error": 1.0,
+    "graph_error": 1.0
+  },
+  {
+    "index": 2,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      5,
+      7
+    ],
+    "lp": 6.0,
+    "graph": 8,
+    "peak": 31,
+    "lp_error": 0.8064516129032258,
+    "graph_error": 0.7419354838709677
+  },
+  {
+    "index": 2,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      7,
+      9
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.1111111111111111,
+    "graph_error": 0.0
+  },
+  {
+    "index": 3,
+    "perm": -1,
+    "n_test": 13,
+    "peak": null
+  },
+  {
+    "index": 3,
+    "perm": 0,
+    "n_test": 13,
+    "onsets": [
+      13,
+      13
+    ],
+    "lp": 13.0,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.13333333333333333,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 3,
+    "perm": 1,
+    "n_test": 13,
+    "onsets": [
+      16,
+      9
+    ],
+    "lp": 12.5,
+    "graph": 13,
+    "peak": 18,
+    "lp_error": 0.3055555555555556,
+    "graph_error": 0.2777777777777778
+  },
+  {
+    "index": 3,
+    "perm": 2,
+    "n_test": 13,
+    "onsets": [
+      8,
+      11
+    ],
+    "lp": 9.5,
+    "graph": 13,
+    "peak": 12,
+    "lp_error": 0.20833333333333334,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 3,
+    "perm": 3,
+    "n_test": 13,
+    "onsets": [
+      13,
+      13
+    ],
+    "lp": 13.0,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.07142857142857142,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 3,
+    "perm": 4,
+    "n_test": 13,
+    "onsets": [
+      8,
+      11
+    ],
+    "lp": 9.5,
+    "graph": 13,
+    "peak": 11,
+    "lp_error": 0.13636363636363635,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 4,
+    "perm": -1,
+    "n_test": 6,
+    "peak": null
+  },
+  {
+    "index": 4,
+    "perm": 0,
+    "n_test": 6,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.25,
+    "graph_error": 0.2
+  },
+  {
+    "index": 4,
+    "perm": 1,
+    "n_test": 6,
+    "onsets": [
+      6,
+      8
+    ],
+    "lp": 7.0,
+    "graph": 8,
+    "peak": 8,
+    "lp_error": 0.125,
+    "graph_error": 0.0
+  },
+  {
+    "index": 4,
+    "perm": 2,
+    "n_test": 6,
+    "onsets": [
+      8,
+      10
+    ],
+    "lp": 9.0,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.3076923076923077,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 4,
+    "perm": 3,
+    "n_test": 6,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.05,
+    "graph_error": 0.1
+  },
+  {
+    "index": 4,
+    "perm": 4,
+    "n_test": 6,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 6,
+    "lp_error": 0.25,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 5,
+    "perm": -1,
+    "n_test": 13,
+    "peak": null
+  },
+  {
+    "index": 5,
+    "perm": 0,
+    "n_test": 13,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.23076923076923078,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 5,
+    "perm": 1,
+    "n_test": 13,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.375,
+    "graph_error": 0.25
+  },
+  {
+    "index": 5,
+    "perm": 2,
+    "n_test": 13,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.3076923076923077,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 5,
+    "perm": 3,
+    "n_test": 13,
+    "onsets": [
+      7,
+      12
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.20833333333333334,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 5,
+    "perm": 4,
+    "n_test": 13,
+    "onsets": [
+      7,
+      4
+    ],
+    "lp": 5.5,
+    "graph": 9,
+    "peak": 6,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.5
+  },
+  {
+    "index": 6,
+    "perm": -1,
+    "n_test": 7,
+    "peak": null
+  },
+  {
+    "index": 6,
+    "perm": 0,
+    "n_test": 7,
+    "onsets": [
+      14,
+      11
+    ],
+    "lp": 12.5,
+    "graph": 11,
+    "peak": 19,
+    "lp_error": 0.34210526315789475,
+    "graph_error": 0.42105263157894735
+  },
+  {
+    "index": 6,
+    "perm": 1,
+    "n_test": 7,
+    "onsets": [
+      9,
+      13
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 24,
+    "lp_error": 0.5416666666666666,
+    "graph_error": 0.5833333333333334
+  },
+  {
+    "index": 6,
+    "perm": 2,
+    "n_test": 7,
+    "onsets": [
+      14,
+      10
+    ],
+    "lp": 12.0,
+    "graph": 11,
+    "peak": 16,
+    "lp_error": 0.25,
+    "graph_error": 0.3125
+  },
+  {
+    "index": 6,
+    "perm": 3,
+    "n_test": 7,
+    "onsets": [
+      7,
+      13
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": null,
+    "lp_error": 1.0,
+    "graph_error": 1.0
+  },
+  {
+    "index": 6,
+    "perm": 4,
+    "n_test": 7,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 35,
+    "lp_error": 0.7285714285714285,
+    "graph_error": 0.7142857142857143
+  },
+  {
+    "index": 7,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 7,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      5,
+      9
+    ],
+    "lp": 7.0,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.3,
+    "graph_error": 0.1
+  },
+  {
+    "index": 7,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.20833333333333334,
+    "graph_error": 0.25
+  },
+  {
+    "index": 7,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.15,
+    "graph_error": 0.1
+  },
+  {
+    "index": 7,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      6,
+      10
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.2,
+    "graph_error": 0.2
+  },
+  {
+    "index": 7,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      11,
+      7
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 14,
+    "lp_error": 0.35714285714285715,
+    "graph_error": 0.35714285714285715
+  },
+  {
+    "index": 8,
+    "perm": -1,
+    "n_test": 13,
+    "peak": null
+  },
+  {
+    "index": 8,
+    "perm": 0,
+    "n_test": 13,
+    "onsets": [
+      15,
+      19
+    ],
+    "lp": 17.0,
+    "graph": 17,
+    "peak": 24,
+    "lp_error": 0.2916666666666667,
+    "graph_error": 0.2916666666666667
+  },
+  {
+    "index": 8,
+    "perm": 1,
+    "n_test": 13,
+    "onsets": [
+      16,
+      19
+    ],
+    "lp": 17.5,
+    "graph": 16,
+    "peak": 23,
+    "lp_error": 0.2391304347826087,
+    "graph_error": 0.30434782608695654
+  },
+  {
+    "index": 8,
+    "perm": 2,
+    "n_test": 13,
+    "onsets": [
+      12,
+      13
+    ],
+    "lp": 12.5,
+    "graph": 17,
+    "peak": 23,
+    "lp_error": 0.45652173913043476,
+    "graph_error": 0.2608695652173913
+  },
+  {
+    "index": 8,
+    "perm": 3,
+    "n_test": 13,
+    "onsets": [
+      17,
+      14
+    ],
+    "lp": 15.5,
+    "graph": 16,
+    "peak": 18,
+    "lp_error": 0.1388888888888889,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 8,
+    "perm": 4,
+    "n_test": 13,
+    "onsets": [
+      18,
+      14
+    ],
+    "lp": 16.0,
+    "graph": 16,
+    "peak": 18,
+    "lp_error": 0.1111111111111111,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 9,
+    "perm": -1,
+    "n_test": 12,
+    "peak": null
+  },
+  {
+    "index": 9,
+    "perm": 0,
+    "n_test": 12,
+    "onsets": [
+      14,
+      9
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 12,
+    "lp_error": 0.041666666666666664,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 9,
+    "perm": 1,
+    "n_test": 12,
+    "onsets": [
+      7,
+      14
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 15,
+    "lp_error": 0.3,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 9,
+    "perm": 2,
+    "n_test": 12,
+    "onsets": [
+      7,
+      11
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 10,
+    "lp_error": 0.1,
+    "graph_error": 0.0
+  },
+  {
+    "index": 9,
+    "perm": 3,
+    "n_test": 12,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 11,
+    "peak": 23,
+    "lp_error": 0.6086956521739131,
+    "graph_error": 0.5217391304347826
+  },
+  {
+    "index": 9,
+    "perm": 4,
+    "n_test": 12,
+    "onsets": [
+      14,
+      7
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 10,
+    "perm": -1,
+    "n_test": 6,
+    "peak": null
+  },
+  {
+    "index": 10,
+    "perm": 0,
+    "n_test": 6,
+    "onsets": [
+      8,
+      10
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 64,
+    "lp_error": 0.859375,
+    "graph_error": 0.859375
+  },
+  {
+    "index": 10,
+    "perm": 1,
+    "n_test": 6,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.05,
+    "graph_error": 0.2
+  },
+  {
+    "index": 10,
+    "perm": 2,
+    "n_test": 6,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 8,
+    "peak": 15,
+    "lp_error": 0.36666666666666664,
+    "graph_error": 0.4666666666666667
+  },
+  {
+    "index": 10,
+    "perm": 3,
+    "n_test": 6,
+    "onsets": [
+      11,
+      12
+    ],
+    "lp": 11.5,
+    "graph": 9,
+    "peak": 19,
+    "lp_error": 0.39473684210526316,
+    "graph_error": 0.5263157894736842
+  },
+  {
+    "index": 10,
+    "perm": 4,
+    "n_test": 6,
+    "onsets": [
+      8,
+      9
+    ],
+    "lp": 8.5,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.34615384615384615,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 11,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 11,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      7,
+      7
+    ],
+    "lp": 7.0,
+    "graph": 8,
+    "peak": 8,
+    "lp_error": 0.125,
+    "graph_error": 0.0
+  },
+  {
+    "index": 11,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.20833333333333334,
+    "graph_error": 0.25
+  },
+  {
+    "index": 11,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.09090909090909091,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 11,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 8,
+    "peak": 11,
+    "lp_error": 0.13636363636363635,
+    "graph_error": 0.2727272727272727
+  },
+  {
+    "index": 11,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 17,
+    "lp_error": 0.5588235294117647,
+    "graph_error": 0.5294117647058824
+  },
+  {
+    "index": 12,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 12,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      13,
+      11
+    ],
+    "lp": 12.0,
+    "graph": 11,
+    "peak": 18,
+    "lp_error": 0.3333333333333333,
+    "graph_error": 0.3888888888888889
+  },
+  {
+    "index": 12,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      9,
+      12
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.125,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 12,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      11,
+      7
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.18181818181818182,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 12,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.13636363636363635,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 12,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      15,
+      14
+    ],
+    "lp": 14.5,
+    "graph": 10,
+    "peak": 15,
+    "lp_error": 0.03333333333333333,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 13,
+    "perm": -1,
+    "n_test": 4,
+    "peak": null
+  },
+  {
+    "index": 13,
+    "perm": 0,
+    "n_test": 4,
+    "onsets": [
+      8,
+      4
+    ],
+    "lp": 6.0,
+    "graph": 7,
+    "peak": 9,
+    "lp_error": 0.3333333333333333,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 13,
+    "perm": 1,
+    "n_test": 4,
+    "onsets": [
+      3,
+      4
+    ],
+    "lp": 3.5,
+    "graph": 6,
+    "peak": 8,
+    "lp_error": 0.5625,
+    "graph_error": 0.25
+  },
+  {
+    "index": 13,
+    "perm": 2,
+    "n_test": 4,
+    "onsets": [
+      9,
+      6
+    ],
+    "lp": 7.5,
+    "graph": 6,
+    "peak": 10,
+    "lp_error": 0.25,
+    "graph_error": 0.4
+  },
+  {
+    "index": 13,
+    "perm": 3,
+    "n_test": 4,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 10,
+    "lp_error": 0.25,
+    "graph_error": 0.3
+  },
+  {
+    "index": 13,
+    "perm": 4,
+    "n_test": 4,
+    "onsets": [
+      6,
+      4
+    ],
+    "lp": 5.0,
+    "graph": 7,
+    "peak": 20,
+    "lp_error": 0.75,
+    "graph_error": 0.65
+  },
+  {
+    "index": 14,
+    "perm": -1,
+    "n_test": 12,
+    "peak": null
+  },
+  {
+    "index": 14,
+    "perm": 0,
+    "n_test": 12,
+    "onsets": [
+      17,
+      15
+    ],
+    "lp": 16.0,
+    "graph": 13,
+    "peak": 23,
+    "lp_error": 0.30434782608695654,
+    "graph_error": 0.43478260869565216
+  },
+  {
+    "index": 14,
+    "perm": 1,
+    "n_test": 12,
+    "onsets": [
+      15,
+      12
+    ],
+    "lp": 13.5,
+    "graph": 14,
+    "peak": 16,
+    "lp_error": 0.15625,
+    "graph_error": 0.125
+  },
+  {
+    "index": 14,
+    "perm": 2,
+    "n_test": 12,
+    "onsets": [
+      13,
+      12
+    ],
+    "lp": 12.5,
+    "graph": 14,
+    "peak": 25,
+    "lp_error": 0.5,
+    "graph_error": 0.44
+  },
+  {
+    "index": 14,
+    "perm": 3,
+    "n_test": 12,
+    "onsets": [
+      11,
+      15
+    ],
+    "lp": 13.0,
+    "graph": 14,
+    "peak": 19,
+    "lp_error": 0.3157894736842105,
+    "graph_error": 0.2631578947368421
+  },
+  {
+    "index": 14,
+    "perm": 4,
+    "n_test": 12,
+    "onsets": [
+      16,
+      14
+    ],
+    "lp": 15.0,
+    "graph": 14,
+    "peak": 30,
+    "lp_error": 0.5,
+    "graph_error": 0.5333333333333333
+  },
+  {
+    "index": 15,
+    "perm": -1,
+    "n_test": 13,
+    "peak": null
+  },
+  {
+    "index": 15,
+    "perm": 0,
+    "n_test": 13,
+    "onsets": [
+      16,
+      17
+    ],
+    "lp": 16.5,
+    "graph": 17,
+    "peak": 18,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.05555555555555555
+  },
+  {
+    "index": 15,
+    "perm": 1,
+    "n_test": 13,
+    "onsets": [
+      16,
+      19
+    ],
+    "lp": 17.5,
+    "graph": 16,
+    "peak": 26,
+    "lp_error": 0.3269230769230769,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 15,
+    "perm": 2,
+    "n_test": 13,
+    "onsets": [
+      14,
+      16
+    ],
+    "lp": 15.0,
+    "graph": 16,
+    "peak": 19,
+    "lp_error": 0.21052631578947367,
+    "graph_error": 0.15789473684210525
+  },
+  {
+    "index": 15,
+    "perm": 3,
+    "n_test": 13,
+    "onsets": [
+      16,
+      13
+    ],
+    "lp": 14.5,
+    "graph": 17,
+    "peak": 16,
+    "lp_error": 0.09375,
+    "graph_error": 0.0625
+  },
+  {
+    "index": 15,
+    "perm": 4,
+    "n_test": 13,
+    "onsets": [
+      16,
+      17
+    ],
+    "lp": 16.5,
+    "graph": 16,
+    "peak": 21,
+    "lp_error": 0.21428571428571427,
+    "graph_error": 0.23809523809523808
+  },
+  {
+    "index": 16,
+    "perm": -1,
+    "n_test": 13,
+    "peak": null
+  },
+  {
+    "index": 16,
+    "perm": 0,
+    "n_test": 13,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.09090909090909091,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 16,
+    "perm": 1,
+    "n_test": 13,
+    "onsets": [
+      11,
+      12
+    ],
+    "lp": 11.5,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.041666666666666664,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 16,
+    "perm": 2,
+    "n_test": 13,
+    "onsets": [
+      10,
+      10
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 16,
+    "perm": 3,
+    "n_test": 13,
+    "onsets": [
+      13,
+      13
+    ],
+    "lp": 13.0,
+    "graph": 10,
+    "peak": 19,
+    "lp_error": 0.3157894736842105,
+    "graph_error": 0.47368421052631576
+  },
+  {
+    "index": 16,
+    "perm": 4,
+    "n_test": 13,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.18181818181818182,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 17,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 17,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      3,
+      9
+    ],
+    "lp": 6.0,
+    "graph": 9,
+    "peak": 15,
+    "lp_error": 0.6,
+    "graph_error": 0.4
+  },
+  {
+    "index": 17,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.0,
+    "graph_error": 0.0
+  },
+  {
+    "index": 17,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      10,
+      7
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.15,
+    "graph_error": 0.1
+  },
+  {
+    "index": 17,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.05,
+    "graph_error": 0.2
+  },
+  {
+    "index": 17,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      8,
+      7
+    ],
+    "lp": 7.5,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.25,
+    "graph_error": 0.1
+  },
+  {
+    "index": 18,
+    "perm": -1,
+    "n_test": 13,
+    "peak": null
+  },
+  {
+    "index": 18,
+    "perm": 0,
+    "n_test": 13,
+    "onsets": [
+      12,
+      8
+    ],
+    "lp": 10.0,
+    "graph": 11,
+    "peak": 13,
+    "lp_error": 0.23076923076923078,
+    "graph_error": 0.15384615384615385
+  },
+  {
+    "index": 18,
+    "perm": 1,
+    "n_test": 13,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 12,
+    "peak": 13,
+    "lp_error": 0.19230769230769232,
+    "graph_error": 0.07692307692307693
+  },
+  {
+    "index": 18,
+    "perm": 2,
+    "n_test": 13,
+    "onsets": [
+      10,
+      13
+    ],
+    "lp": 11.5,
+    "graph": 12,
+    "peak": 13,
+    "lp_error": 0.11538461538461539,
+    "graph_error": 0.07692307692307693
+  },
+  {
+    "index": 18,
+    "perm": 3,
+    "n_test": 13,
+    "onsets": [
+      13,
+      10
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.0
+  },
+  {
+    "index": 18,
+    "perm": 4,
+    "n_test": 13,
+    "onsets": [
+      13,
+      12
+    ],
+    "lp": 12.5,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.10714285714285714,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 19,
+    "perm": -1,
+    "n_test": 16,
+    "peak": null
+  },
+  {
+    "index": 19,
+    "perm": 0,
+    "n_test": 16,
+    "onsets": [
+      15,
+      15
+    ],
+    "lp": 15.0,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.0,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 19,
+    "perm": 1,
+    "n_test": 16,
+    "onsets": [
+      13,
+      11
+    ],
+    "lp": 12.0,
+    "graph": 13,
+    "peak": 13,
+    "lp_error": 0.07692307692307693,
+    "graph_error": 0.0
+  },
+  {
+    "index": 19,
+    "perm": 2,
+    "n_test": 16,
+    "onsets": [
+      14,
+      13
+    ],
+    "lp": 13.5,
+    "graph": 13,
+    "peak": 14,
+    "lp_error": 0.03571428571428571,
+    "graph_error": 0.07142857142857142
+  },
+  {
+    "index": 19,
+    "perm": 3,
+    "n_test": 16,
+    "onsets": [
+      12,
+      14
+    ],
+    "lp": 13.0,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.13333333333333333,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 19,
+    "perm": 4,
+    "n_test": 16,
+    "onsets": [
+      9,
+      13
+    ],
+    "lp": 11.0,
+    "graph": 13,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 20,
+    "perm": -1,
+    "n_test": 7,
+    "peak": null
+  },
+  {
+    "index": 20,
+    "perm": 0,
+    "n_test": 7,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.25
+  },
+  {
+    "index": 20,
+    "perm": 1,
+    "n_test": 7,
+    "onsets": [
+      10,
+      10
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 17,
+    "lp_error": 0.4117647058823529,
+    "graph_error": 0.47058823529411764
+  },
+  {
+    "index": 20,
+    "perm": 2,
+    "n_test": 7,
+    "onsets": [
+      12,
+      11
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.0
+  },
+  {
+    "index": 20,
+    "perm": 3,
+    "n_test": 7,
+    "onsets": [
+      13,
+      10
+    ],
+    "lp": 11.5,
+    "graph": 10,
+    "peak": 15,
+    "lp_error": 0.23333333333333334,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 20,
+    "perm": 4,
+    "n_test": 7,
+    "onsets": [
+      11,
+      7
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.3076923076923077,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 21,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 21,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      14,
+      15
+    ],
+    "lp": 14.5,
+    "graph": 13,
+    "peak": 22,
+    "lp_error": 0.3409090909090909,
+    "graph_error": 0.4090909090909091
+  },
+  {
+    "index": 21,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      13,
+      15
+    ],
+    "lp": 14.0,
+    "graph": 13,
+    "peak": 23,
+    "lp_error": 0.391304347826087,
+    "graph_error": 0.43478260869565216
+  },
+  {
+    "index": 21,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      12,
+      9
+    ],
+    "lp": 10.5,
+    "graph": 13,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.07142857142857142
+  },
+  {
+    "index": 21,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      9,
+      15
+    ],
+    "lp": 12.0,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.2,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 21,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      13,
+      13
+    ],
+    "lp": 13.0,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.07142857142857142,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 22,
+    "perm": -1,
+    "n_test": 12,
+    "peak": null
+  },
+  {
+    "index": 22,
+    "perm": 0,
+    "n_test": 12,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.20833333333333334,
+    "graph_error": 0.25
+  },
+  {
+    "index": 22,
+    "perm": 1,
+    "n_test": 12,
+    "onsets": [
+      9,
+      7
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 14,
+    "lp_error": 0.42857142857142855,
+    "graph_error": 0.42857142857142855
+  },
+  {
+    "index": 22,
+    "perm": 2,
+    "n_test": 12,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.19230769230769232,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 22,
+    "perm": 3,
+    "n_test": 12,
+    "onsets": [
+      12,
+      9
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.19230769230769232,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 22,
+    "perm": 4,
+    "n_test": 12,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.0
+  },
+  {
+    "index": 23,
+    "perm": -1,
+    "n_test": 7,
+    "peak": null
+  },
+  {
+    "index": 23,
+    "perm": 0,
+    "n_test": 7,
+    "onsets": [
+      8,
+      11
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.2692307692307692,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 23,
+    "perm": 1,
+    "n_test": 7,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 16,
+    "lp_error": 0.3125,
+    "graph_error": 0.375
+  },
+  {
+    "index": 23,
+    "perm": 2,
+    "n_test": 7,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 23,
+    "perm": 3,
+    "n_test": 7,
+    "onsets": [
+      8,
+      13
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 23,
+    "perm": 4,
+    "n_test": 7,
+    "onsets": [
+      8,
+      9
+    ],
+    "lp": 8.5,
+    "graph": 10,
+    "peak": 42,
+    "lp_error": 0.7976190476190477,
+    "graph_error": 0.7619047619047619
+  },
+  {
+    "index": 24,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 24,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      15,
+      12
+    ],
+    "lp": 13.5,
+    "graph": 11,
+    "peak": 18,
+    "lp_error": 0.25,
+    "graph_error": 0.3888888888888889
+  },
+  {
+    "index": 24,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.0
+  },
+  {
+    "index": 24,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      9,
+      4
+    ],
+    "lp": 6.5,
+    "graph": 11,
+    "peak": 12,
+    "lp_error": 0.4583333333333333,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 24,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 19,
+    "lp_error": 0.5,
+    "graph_error": 0.47368421052631576
+  },
+  {
+    "index": 24,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      10,
+      13
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 10,
+    "lp_error": 0.15,
+    "graph_error": 0.1
+  },
+  {
+    "index": 25,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 25,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      6,
+      10
+    ],
+    "lp": 8.0,
+    "graph": 10,
+    "peak": 19,
+    "lp_error": 0.5789473684210527,
+    "graph_error": 0.47368421052631576
+  },
+  {
+    "index": 25,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 25,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      7,
+      7
+    ],
+    "lp": 7.0,
+    "graph": 9,
+    "peak": 8,
+    "lp_error": 0.125,
+    "graph_error": 0.125
+  },
+  {
+    "index": 25,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      8,
+      13
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.05,
+    "graph_error": 0.1
+  },
+  {
+    "index": 25,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 9,
+    "peak": 15,
+    "lp_error": 0.26666666666666666,
+    "graph_error": 0.4
+  },
+  {
+    "index": 26,
+    "perm": -1,
+    "n_test": 19,
+    "peak": null
+  },
+  {
+    "index": 26,
+    "perm": 0,
+    "n_test": 19,
+    "onsets": [
+      20,
+      15
+    ],
+    "lp": 17.5,
+    "graph": 16,
+    "peak": 42,
+    "lp_error": 0.5833333333333334,
+    "graph_error": 0.6190476190476191
+  },
+  {
+    "index": 26,
+    "perm": 1,
+    "n_test": 19,
+    "onsets": [
+      12,
+      17
+    ],
+    "lp": 14.5,
+    "graph": 17,
+    "peak": 22,
+    "lp_error": 0.3409090909090909,
+    "graph_error": 0.22727272727272727
+  },
+  {
+    "index": 26,
+    "perm": 2,
+    "n_test": 19,
+    "onsets": [
+      16,
+      16
+    ],
+    "lp": 16.0,
+    "graph": 17,
+    "peak": 24,
+    "lp_error": 0.3333333333333333,
+    "graph_error": 0.2916666666666667
+  },
+  {
+    "index": 26,
+    "perm": 3,
+    "n_test": 19,
+    "onsets": [
+      16,
+      15
+    ],
+    "lp": 15.5,
+    "graph": 16,
+    "peak": 21,
+    "lp_error": 0.2619047619047619,
+    "graph_error": 0.23809523809523808
+  },
+  {
+    "index": 26,
+    "perm": 4,
+    "n_test": 19,
+    "onsets": [
+      17,
+      21
+    ],
+    "lp": 19.0,
+    "graph": 17,
+    "peak": 34,
+    "lp_error": 0.4411764705882353,
+    "graph_error": 0.5
+  },
+  {
+    "index": 27,
+    "perm": -1,
+    "n_test": 16,
+    "peak": null
+  },
+  {
+    "index": 27,
+    "perm": 0,
+    "n_test": 16,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 14,
+    "peak": 14,
+    "lp_error": 0.32142857142857145,
+    "graph_error": 0.0
+  },
+  {
+    "index": 27,
+    "perm": 1,
+    "n_test": 16,
+    "onsets": [
+      16,
+      13
+    ],
+    "lp": 14.5,
+    "graph": 14,
+    "peak": 26,
+    "lp_error": 0.4423076923076923,
+    "graph_error": 0.46153846153846156
+  },
+  {
+    "index": 27,
+    "perm": 2,
+    "n_test": 16,
+    "onsets": [
+      14,
+      13
+    ],
+    "lp": 13.5,
+    "graph": 14,
+    "peak": 48,
+    "lp_error": 0.71875,
+    "graph_error": 0.7083333333333334
+  },
+  {
+    "index": 27,
+    "perm": 3,
+    "n_test": 16,
+    "onsets": [
+      19,
+      17
+    ],
+    "lp": 18.0,
+    "graph": 14,
+    "peak": 23,
+    "lp_error": 0.21739130434782608,
+    "graph_error": 0.391304347826087
+  },
+  {
+    "index": 27,
+    "perm": 4,
+    "n_test": 16,
+    "onsets": [
+      14,
+      13
+    ],
+    "lp": 13.5,
+    "graph": 15,
+    "peak": 24,
+    "lp_error": 0.4375,
+    "graph_error": 0.375
+  },
+  {
+    "index": 28,
+    "perm": -1,
+    "n_test": 3,
+    "peak": null
+  },
+  {
+    "index": 28,
+    "perm": 0,
+    "n_test": 3,
+    "onsets": [
+      8,
+      6
+    ],
+    "lp": 7.0,
+    "graph": 7,
+    "peak": 10,
+    "lp_error": 0.3,
+    "graph_error": 0.3
+  },
+  {
+    "index": 28,
+    "perm": 1,
+    "n_test": 3,
+    "onsets": [
+      8,
+      7
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 14,
+    "lp_error": 0.4642857142857143,
+    "graph_error": 0.5
+  },
+  {
+    "index": 28,
+    "perm": 2,
+    "n_test": 3,
+    "onsets": [
+      8,
+      7
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 9,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 28,
+    "perm": 3,
+    "n_test": 3,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 9,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 28,
+    "perm": 4,
+    "n_test": 3,
+    "onsets": [
+      7,
+      9
+    ],
+    "lp": 8.0,
+    "graph": 7,
+    "peak": 10,
+    "lp_error": 0.2,
+    "graph_error": 0.3
+  },
+  {
+    "index": 29,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 29,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.19230769230769232,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 29,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      10,
+      10
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.09090909090909091,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 29,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 10,
+    "peak": 8,
+    "lp_error": 0.0625,
+    "graph_error": 0.25
+  },
+  {
+    "index": 29,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.125,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 29,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      8,
+      5
+    ],
+    "lp": 6.5,
+    "graph": 9,
+    "peak": 17,
+    "lp_error": 0.6176470588235294,
+    "graph_error": 0.47058823529411764
+  },
+  {
+    "index": 30,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 30,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      8,
+      7
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 9,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 30,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      7,
+      7
+    ],
+    "lp": 7.0,
+    "graph": 8,
+    "peak": 11,
+    "lp_error": 0.36363636363636365,
+    "graph_error": 0.2727272727272727
+  },
+  {
+    "index": 30,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 7,
+    "lp_error": 0.07142857142857142,
+    "graph_error": 0.0
+  },
+  {
+    "index": 30,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      7,
+      5
+    ],
+    "lp": 6.0,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.4,
+    "graph_error": 0.2
+  },
+  {
+    "index": 30,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 8,
+    "peak": 12,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 31,
+    "perm": -1,
+    "n_test": 13,
+    "peak": null
+  },
+  {
+    "index": 31,
+    "perm": 0,
+    "n_test": 13,
+    "onsets": [
+      19,
+      13
+    ],
+    "lp": 16.0,
+    "graph": 13,
+    "peak": 21,
+    "lp_error": 0.23809523809523808,
+    "graph_error": 0.38095238095238093
+  },
+  {
+    "index": 31,
+    "perm": 1,
+    "n_test": 13,
+    "onsets": [
+      9,
+      15
+    ],
+    "lp": 12.0,
+    "graph": 12,
+    "peak": 80,
+    "lp_error": 0.85,
+    "graph_error": 0.85
+  },
+  {
+    "index": 31,
+    "perm": 2,
+    "n_test": 13,
+    "onsets": [
+      9,
+      14
+    ],
+    "lp": 11.5,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.17857142857142858,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 31,
+    "perm": 3,
+    "n_test": 13,
+    "onsets": [
+      15,
+      16
+    ],
+    "lp": 15.5,
+    "graph": 13,
+    "peak": 25,
+    "lp_error": 0.38,
+    "graph_error": 0.48
+  },
+  {
+    "index": 31,
+    "perm": 4,
+    "n_test": 13,
+    "onsets": [
+      14,
+      10
+    ],
+    "lp": 12.0,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.14285714285714285,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 32,
+    "perm": -1,
+    "n_test": 15,
+    "peak": null
+  },
+  {
+    "index": 32,
+    "perm": 0,
+    "n_test": 15,
+    "onsets": [
+      17,
+      12
+    ],
+    "lp": 14.5,
+    "graph": 12,
+    "peak": 19,
+    "lp_error": 0.23684210526315788,
+    "graph_error": 0.3684210526315789
+  },
+  {
+    "index": 32,
+    "perm": 1,
+    "n_test": 15,
+    "onsets": [
+      12,
+      12
+    ],
+    "lp": 12.0,
+    "graph": 12,
+    "peak": 15,
+    "lp_error": 0.2,
+    "graph_error": 0.2
+  },
+  {
+    "index": 32,
+    "perm": 2,
+    "n_test": 15,
+    "onsets": [
+      12,
+      14
+    ],
+    "lp": 13.0,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.07142857142857142,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 32,
+    "perm": 3,
+    "n_test": 15,
+    "onsets": [
+      15,
+      7
+    ],
+    "lp": 11.0,
+    "graph": 12,
+    "peak": 16,
+    "lp_error": 0.3125,
+    "graph_error": 0.25
+  },
+  {
+    "index": 32,
+    "perm": 4,
+    "n_test": 15,
+    "onsets": [
+      12,
+      13
+    ],
+    "lp": 12.5,
+    "graph": 12,
+    "peak": 12,
+    "lp_error": 0.041666666666666664,
+    "graph_error": 0.0
+  },
+  {
+    "index": 33,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 33,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      11,
+      19
+    ],
+    "lp": 15.0,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.07142857142857142,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 33,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      15,
+      16
+    ],
+    "lp": 15.5,
+    "graph": 13,
+    "peak": 17,
+    "lp_error": 0.08823529411764706,
+    "graph_error": 0.23529411764705882
+  },
+  {
+    "index": 33,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      15,
+      9
+    ],
+    "lp": 12.0,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.2,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 33,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      15,
+      17
+    ],
+    "lp": 16.0,
+    "graph": 13,
+    "peak": 45,
+    "lp_error": 0.6444444444444445,
+    "graph_error": 0.7111111111111111
+  },
+  {
+    "index": 33,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      16,
+      10
+    ],
+    "lp": 13.0,
+    "graph": 13,
+    "peak": 16,
+    "lp_error": 0.1875,
+    "graph_error": 0.1875
+  },
+  {
+    "index": 34,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 34,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      5,
+      11
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.3333333333333333,
+    "graph_error": 0.25
+  },
+  {
+    "index": 34,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      8,
+      10
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 17,
+    "lp_error": 0.47058823529411764,
+    "graph_error": 0.47058823529411764
+  },
+  {
+    "index": 34,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      13,
+      11
+    ],
+    "lp": 12.0,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.14285714285714285,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 34,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      7,
+      9
+    ],
+    "lp": 8.0,
+    "graph": 10,
+    "peak": 10,
+    "lp_error": 0.2,
+    "graph_error": 0.0
+  },
+  {
+    "index": 34,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      10,
+      12
+    ],
+    "lp": 11.0,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.15384615384615385,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 35,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 35,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 8,
+    "peak": 11,
+    "lp_error": 0.0,
+    "graph_error": 0.2727272727272727
+  },
+  {
+    "index": 35,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      7,
+      7
+    ],
+    "lp": 7.0,
+    "graph": 9,
+    "peak": 8,
+    "lp_error": 0.125,
+    "graph_error": 0.125
+  },
+  {
+    "index": 35,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.05,
+    "graph_error": 0.1
+  },
+  {
+    "index": 35,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 8,
+    "lp_error": 0.0625,
+    "graph_error": 0.0
+  },
+  {
+    "index": 35,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      7,
+      9
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 35,
+    "lp_error": 0.7714285714285715,
+    "graph_error": 0.7714285714285715
+  },
+  {
+    "index": 36,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 36,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 11,
+    "peak": 13,
+    "lp_error": 0.2692307692307692,
+    "graph_error": 0.15384615384615385
+  },
+  {
+    "index": 36,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 36,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 11,
+    "peak": 14,
+    "lp_error": 0.35714285714285715,
+    "graph_error": 0.21428571428571427
+  },
+  {
+    "index": 36,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      10,
+      7
+    ],
+    "lp": 8.5,
+    "graph": 11,
+    "peak": 30,
+    "lp_error": 0.7166666666666667,
+    "graph_error": 0.6333333333333333
+  },
+  {
+    "index": 36,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      15,
+      9
+    ],
+    "lp": 12.0,
+    "graph": 11,
+    "peak": 12,
+    "lp_error": 0.0,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 37,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 37,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      15,
+      14
+    ],
+    "lp": 14.5,
+    "graph": 11,
+    "peak": 17,
+    "lp_error": 0.14705882352941177,
+    "graph_error": 0.35294117647058826
+  },
+  {
+    "index": 37,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.22727272727272727,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 37,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      9,
+      7
+    ],
+    "lp": 8.0,
+    "graph": 10,
+    "peak": 46,
+    "lp_error": 0.8260869565217391,
+    "graph_error": 0.782608695652174
+  },
+  {
+    "index": 37,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      9,
+      12
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 38,
+    "lp_error": 0.7236842105263158,
+    "graph_error": 0.7105263157894737
+  },
+  {
+    "index": 37,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      12,
+      14
+    ],
+    "lp": 13.0,
+    "graph": 11,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 38,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 38,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      11,
+      7
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 24,
+    "lp_error": 0.625,
+    "graph_error": 0.625
+  },
+  {
+    "index": 38,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      10,
+      10
+    ],
+    "lp": 10.0,
+    "graph": 8,
+    "peak": 16,
+    "lp_error": 0.375,
+    "graph_error": 0.5
+  },
+  {
+    "index": 38,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      8,
+      12
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.25
+  },
+  {
+    "index": 38,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      12,
+      9
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.19230769230769232,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 38,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      8,
+      8
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 8,
+    "lp_error": 0.0,
+    "graph_error": 0.0
+  },
+  {
+    "index": 39,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 39,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      10,
+      8
+    ],
+    "lp": 9.0,
+    "graph": 11,
+    "peak": 10,
+    "lp_error": 0.1,
+    "graph_error": 0.1
+  },
+  {
+    "index": 39,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      15,
+      13
+    ],
+    "lp": 14.0,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.0,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 39,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 12,
+    "peak": 13,
+    "lp_error": 0.19230769230769232,
+    "graph_error": 0.07692307692307693
+  },
+  {
+    "index": 39,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      14,
+      13
+    ],
+    "lp": 13.5,
+    "graph": 11,
+    "peak": 14,
+    "lp_error": 0.03571428571428571,
+    "graph_error": 0.21428571428571427
+  },
+  {
+    "index": 39,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      12,
+      12
+    ],
+    "lp": 12.0,
+    "graph": 12,
+    "peak": 13,
+    "lp_error": 0.07692307692307693,
+    "graph_error": 0.07692307692307693
+  },
+  {
+    "index": 40,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 40,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 9,
+    "peak": 8,
+    "lp_error": 0.0625,
+    "graph_error": 0.125
+  },
+  {
+    "index": 40,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.05,
+    "graph_error": 0.2
+  },
+  {
+    "index": 40,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      12,
+      9
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 40,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 40,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.18181818181818182,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 41,
+    "perm": -1,
+    "n_test": 5,
+    "peak": null
+  },
+  {
+    "index": 41,
+    "perm": 0,
+    "n_test": 5,
+    "onsets": [
+      6,
+      5
+    ],
+    "lp": 5.5,
+    "graph": 5,
+    "peak": 7,
+    "lp_error": 0.21428571428571427,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 41,
+    "perm": 1,
+    "n_test": 5,
+    "onsets": [
+      6,
+      6
+    ],
+    "lp": 6.0,
+    "graph": 5,
+    "peak": 6,
+    "lp_error": 0.0,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 41,
+    "perm": 2,
+    "n_test": 5,
+    "onsets": [
+      4,
+      6
+    ],
+    "lp": 5.0,
+    "graph": 5,
+    "peak": 6,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 41,
+    "perm": 3,
+    "n_test": 5,
+    "onsets": [
+      5,
+      4
+    ],
+    "lp": 4.5,
+    "graph": 5,
+    "peak": 14,
+    "lp_error": 0.6785714285714286,
+    "graph_error": 0.6428571428571429
+  },
+  {
+    "index": 41,
+    "perm": 4,
+    "n_test": 5,
+    "onsets": [
+      6,
+      6
+    ],
+    "lp": 6.0,
+    "graph": 5,
+    "peak": 6,
+    "lp_error": 0.0,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 42,
+    "perm": -1,
+    "n_test": 7,
+    "peak": null
+  },
+  {
+    "index": 42,
+    "perm": 0,
+    "n_test": 7,
+    "onsets": [
+      8,
+      9
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.22727272727272727,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 42,
+    "perm": 1,
+    "n_test": 7,
+    "onsets": [
+      6,
+      13
+    ],
+    "lp": 9.5,
+    "graph": 9,
+    "peak": 7,
+    "lp_error": 0.35714285714285715,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 42,
+    "perm": 2,
+    "n_test": 7,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 9,
+    "peak": 17,
+    "lp_error": 0.35294117647058826,
+    "graph_error": 0.47058823529411764
+  },
+  {
+    "index": 42,
+    "perm": 3,
+    "n_test": 7,
+    "onsets": [
+      5,
+      8
+    ],
+    "lp": 6.5,
+    "graph": 9,
+    "peak": 14,
+    "lp_error": 0.5357142857142857,
+    "graph_error": 0.35714285714285715
+  },
+  {
+    "index": 42,
+    "perm": 4,
+    "n_test": 7,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 8,
+    "peak": null,
+    "lp_error": 1.0,
+    "graph_error": 1.0
+  },
+  {
+    "index": 43,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 43,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      8,
+      7
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 8,
+    "lp_error": 0.0625,
+    "graph_error": 0.0
+  },
+  {
+    "index": 43,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      8,
+      5
+    ],
+    "lp": 6.5,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.5,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 43,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      9,
+      7
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.38461538461538464,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 43,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      6,
+      8
+    ],
+    "lp": 7.0,
+    "graph": 8,
+    "peak": 8,
+    "lp_error": 0.125,
+    "graph_error": 0.0
+  },
+  {
+    "index": 43,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      10,
+      6
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.2,
+    "graph_error": 0.2
+  },
+  {
+    "index": 44,
+    "perm": -1,
+    "n_test": 5,
+    "peak": null
+  },
+  {
+    "index": 44,
+    "perm": 0,
+    "n_test": 5,
+    "onsets": [
+      4,
+      4
+    ],
+    "lp": 4.0,
+    "graph": 6,
+    "peak": 6,
+    "lp_error": 0.3333333333333333,
+    "graph_error": 0.0
+  },
+  {
+    "index": 44,
+    "perm": 1,
+    "n_test": 5,
+    "onsets": [
+      6,
+      5
+    ],
+    "lp": 5.5,
+    "graph": 6,
+    "peak": 7,
+    "lp_error": 0.21428571428571427,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 44,
+    "perm": 2,
+    "n_test": 5,
+    "onsets": [
+      4,
+      4
+    ],
+    "lp": 4.0,
+    "graph": 5,
+    "peak": 13,
+    "lp_error": 0.6923076923076923,
+    "graph_error": 0.6153846153846154
+  },
+  {
+    "index": 44,
+    "perm": 3,
+    "n_test": 5,
+    "onsets": [
+      8,
+      4
+    ],
+    "lp": 6.0,
+    "graph": 5,
+    "peak": 8,
+    "lp_error": 0.25,
+    "graph_error": 0.375
+  },
+  {
+    "index": 44,
+    "perm": 4,
+    "n_test": 5,
+    "onsets": [
+      6,
+      6
+    ],
+    "lp": 6.0,
+    "graph": 5,
+    "peak": 8,
+    "lp_error": 0.25,
+    "graph_error": 0.375
+  },
+  {
+    "index": 45,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 45,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 14,
+    "lp_error": 0.2857142857142857,
+    "graph_error": 0.35714285714285715
+  },
+  {
+    "index": 45,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      3,
+      4
+    ],
+    "lp": 3.5,
+    "graph": 9,
+    "peak": 4,
+    "lp_error": 0.125,
+    "graph_error": 1.25
+  },
+  {
+    "index": 45,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      7,
+      7
+    ],
+    "lp": 7.0,
+    "graph": 8,
+    "peak": 8,
+    "lp_error": 0.125,
+    "graph_error": 0.0
+  },
+  {
+    "index": 45,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 8,
+    "peak": 20,
+    "lp_error": 0.45,
+    "graph_error": 0.6
+  },
+  {
+    "index": 45,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      8,
+      7
+    ],
+    "lp": 7.5,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.25,
+    "graph_error": 0.1
+  },
+  {
+    "index": 46,
+    "perm": -1,
+    "n_test": 16,
+    "peak": null
+  },
+  {
+    "index": 46,
+    "perm": 0,
+    "n_test": 16,
+    "onsets": [
+      7,
+      10
+    ],
+    "lp": 8.5,
+    "graph": 11,
+    "peak": 10,
+    "lp_error": 0.15,
+    "graph_error": 0.1
+  },
+  {
+    "index": 46,
+    "perm": 1,
+    "n_test": 16,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 10,
+    "lp_error": 0.05,
+    "graph_error": 0.0
+  },
+  {
+    "index": 46,
+    "perm": 2,
+    "n_test": 16,
+    "onsets": [
+      7,
+      9
+    ],
+    "lp": 8.0,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.2727272727272727,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 46,
+    "perm": 3,
+    "n_test": 16,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 11,
+    "peak": 13,
+    "lp_error": 0.2692307692307692,
+    "graph_error": 0.15384615384615385
+  },
+  {
+    "index": 46,
+    "perm": 4,
+    "n_test": 16,
+    "onsets": [
+      13,
+      11
+    ],
+    "lp": 12.0,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.14285714285714285,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 47,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 47,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      8,
+      10
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 17,
+    "lp_error": 0.47058823529411764,
+    "graph_error": 0.47058823529411764
+  },
+  {
+    "index": 47,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      11,
+      6
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.22727272727272727,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 47,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      12,
+      9
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.125,
+    "graph_error": 0.25
+  },
+  {
+    "index": 47,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 20,
+    "lp_error": 0.55,
+    "graph_error": 0.5
+  },
+  {
+    "index": 47,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      7,
+      9
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.3333333333333333,
+    "graph_error": 0.25
+  },
+  {
+    "index": 48,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 48,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      15,
+      9
+    ],
+    "lp": 12.0,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.2,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 48,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      16,
+      15
+    ],
+    "lp": 15.5,
+    "graph": 14,
+    "peak": 20,
+    "lp_error": 0.225,
+    "graph_error": 0.3
+  },
+  {
+    "index": 48,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.3,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 48,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      15,
+      12
+    ],
+    "lp": 13.5,
+    "graph": 14,
+    "peak": 30,
+    "lp_error": 0.55,
+    "graph_error": 0.5333333333333333
+  },
+  {
+    "index": 48,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      17,
+      13
+    ],
+    "lp": 15.0,
+    "graph": 14,
+    "peak": 18,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 49,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 49,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      8,
+      11
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.13636363636363635,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 49,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.35714285714285715,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 49,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      8,
+      5
+    ],
+    "lp": 6.5,
+    "graph": 9,
+    "peak": 8,
+    "lp_error": 0.1875,
+    "graph_error": 0.125
+  },
+  {
+    "index": 49,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      7,
+      9
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.2727272727272727,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 49,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      12,
+      8
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 37,
+    "lp_error": 0.7297297297297297,
+    "graph_error": 0.7567567567567568
+  },
+  {
+    "index": 50,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 50,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 15,
+    "lp_error": 0.26666666666666666,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 50,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 15,
+    "lp_error": 0.26666666666666666,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 50,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      9,
+      13
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 56,
+    "lp_error": 0.8035714285714286,
+    "graph_error": 0.8214285714285714
+  },
+  {
+    "index": 50,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 15,
+    "lp_error": 0.3,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 50,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 38,
+    "lp_error": 0.75,
+    "graph_error": 0.7368421052631579
+  },
+  {
+    "index": 51,
+    "perm": -1,
+    "n_test": 12,
+    "peak": null
+  },
+  {
+    "index": 51,
+    "perm": 0,
+    "n_test": 12,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 51,
+    "perm": 1,
+    "n_test": 12,
+    "onsets": [
+      14,
+      16
+    ],
+    "lp": 15.0,
+    "graph": 11,
+    "peak": 24,
+    "lp_error": 0.375,
+    "graph_error": 0.5416666666666666
+  },
+  {
+    "index": 51,
+    "perm": 2,
+    "n_test": 12,
+    "onsets": [
+      9,
+      15
+    ],
+    "lp": 12.0,
+    "graph": 11,
+    "peak": 21,
+    "lp_error": 0.42857142857142855,
+    "graph_error": 0.47619047619047616
+  },
+  {
+    "index": 51,
+    "perm": 3,
+    "n_test": 12,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 11,
+    "peak": null,
+    "lp_error": 1.0,
+    "graph_error": 1.0
+  },
+  {
+    "index": 51,
+    "perm": 4,
+    "n_test": 12,
+    "onsets": [
+      10,
+      10
+    ],
+    "lp": 10.0,
+    "graph": 11,
+    "peak": 11,
+    "lp_error": 0.09090909090909091,
+    "graph_error": 0.0
+  },
+  {
+    "index": 52,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 52,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      14,
+      11
+    ],
+    "lp": 12.5,
+    "graph": 11,
+    "peak": 20,
+    "lp_error": 0.375,
+    "graph_error": 0.45
+  },
+  {
+    "index": 52,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      11,
+      12
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 12,
+    "lp_error": 0.041666666666666664,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 52,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      13,
+      10
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 27,
+    "lp_error": 0.5740740740740741,
+    "graph_error": 0.5925925925925926
+  },
+  {
+    "index": 52,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      10,
+      16
+    ],
+    "lp": 13.0,
+    "graph": 12,
+    "peak": 22,
+    "lp_error": 0.4090909090909091,
+    "graph_error": 0.45454545454545453
+  },
+  {
+    "index": 52,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      9,
+      11
+    ],
+    "lp": 10.0,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.2857142857142857,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 53,
+    "perm": -1,
+    "n_test": 4,
+    "peak": null
+  },
+  {
+    "index": 53,
+    "perm": 0,
+    "n_test": 4,
+    "onsets": [
+      2,
+      7
+    ],
+    "lp": 4.5,
+    "graph": 5,
+    "peak": 19,
+    "lp_error": 0.7631578947368421,
+    "graph_error": 0.7368421052631579
+  },
+  {
+    "index": 53,
+    "perm": 1,
+    "n_test": 4,
+    "onsets": [
+      3,
+      5
+    ],
+    "lp": 4.0,
+    "graph": 4,
+    "peak": 5,
+    "lp_error": 0.2,
+    "graph_error": 0.2
+  },
+  {
+    "index": 53,
+    "perm": 2,
+    "n_test": 4,
+    "onsets": [
+      4,
+      4
+    ],
+    "lp": 4.0,
+    "graph": 4,
+    "peak": 4,
+    "lp_error": 0.0,
+    "graph_error": 0.0
+  },
+  {
+    "index": 53,
+    "perm": 3,
+    "n_test": 4,
+    "onsets": [
+      5,
+      5
+    ],
+    "lp": 5.0,
+    "graph": 4,
+    "peak": 35,
+    "lp_error": 0.8571428571428571,
+    "graph_error": 0.8857142857142857
+  },
+  {
+    "index": 53,
+    "perm": 4,
+    "n_test": 4,
+    "onsets": [
+      6,
+      5
+    ],
+    "lp": 5.5,
+    "graph": 5,
+    "peak": 6,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 54,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 54,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      8,
+      9
+    ],
+    "lp": 8.5,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.34615384615384615,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 54,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      10,
+      8
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.1,
+    "graph_error": 0.1
+  },
+  {
+    "index": 54,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      10,
+      6
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.2,
+    "graph_error": 0.1
+  },
+  {
+    "index": 54,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.0
+  },
+  {
+    "index": 54,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      9,
+      11
+    ],
+    "lp": 10.0,
+    "graph": 8,
+    "peak": 14,
+    "lp_error": 0.2857142857142857,
+    "graph_error": 0.42857142857142855
+  },
+  {
+    "index": 55,
+    "perm": -1,
+    "n_test": 12,
+    "peak": null
+  },
+  {
+    "index": 55,
+    "perm": 0,
+    "n_test": 12,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 10,
+    "peak": 9,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 55,
+    "perm": 1,
+    "n_test": 12,
+    "onsets": [
+      8,
+      11
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.32142857142857145,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 55,
+    "perm": 2,
+    "n_test": 12,
+    "onsets": [
+      7,
+      10
+    ],
+    "lp": 8.5,
+    "graph": 10,
+    "peak": 19,
+    "lp_error": 0.5526315789473685,
+    "graph_error": 0.47368421052631576
+  },
+  {
+    "index": 55,
+    "perm": 3,
+    "n_test": 12,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.22727272727272727,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 55,
+    "perm": 4,
+    "n_test": 12,
+    "onsets": [
+      12,
+      11
+    ],
+    "lp": 11.5,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.17857142857142858,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 56,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 56,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 9,
+    "peak": 44,
+    "lp_error": 0.7840909090909091,
+    "graph_error": 0.7954545454545454
+  },
+  {
+    "index": 56,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.35714285714285715,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 56,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      7,
+      10
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.2916666666666667,
+    "graph_error": 0.25
+  },
+  {
+    "index": 56,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      8,
+      3
+    ],
+    "lp": 5.5,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.3888888888888889,
+    "graph_error": 0.0
+  },
+  {
+    "index": 56,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 57,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 57,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      8,
+      6
+    ],
+    "lp": 7.0,
+    "graph": 10,
+    "peak": 6,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.6666666666666666
+  },
+  {
+    "index": 57,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      13,
+      9
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 57,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      12,
+      15
+    ],
+    "lp": 13.5,
+    "graph": 10,
+    "peak": 17,
+    "lp_error": 0.20588235294117646,
+    "graph_error": 0.4117647058823529
+  },
+  {
+    "index": 57,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      9,
+      12
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 17,
+    "lp_error": 0.38235294117647056,
+    "graph_error": 0.4117647058823529
+  },
+  {
+    "index": 57,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 10,
+    "peak": 16,
+    "lp_error": 0.46875,
+    "graph_error": 0.375
+  },
+  {
+    "index": 58,
+    "perm": -1,
+    "n_test": 17,
+    "peak": null
+  },
+  {
+    "index": 58,
+    "perm": 0,
+    "n_test": 17,
+    "onsets": [
+      13,
+      8
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.3,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 58,
+    "perm": 1,
+    "n_test": 17,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.21428571428571427
+  },
+  {
+    "index": 58,
+    "perm": 2,
+    "n_test": 17,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 12,
+    "peak": 20,
+    "lp_error": 0.5,
+    "graph_error": 0.4
+  },
+  {
+    "index": 58,
+    "perm": 3,
+    "n_test": 17,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 12,
+    "lp_error": 0.125,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 58,
+    "perm": 4,
+    "n_test": 17,
+    "onsets": [
+      12,
+      11
+    ],
+    "lp": 11.5,
+    "graph": 12,
+    "peak": 13,
+    "lp_error": 0.11538461538461539,
+    "graph_error": 0.07692307692307693
+  },
+  {
+    "index": 59,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 59,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      9,
+      11
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 19,
+    "lp_error": 0.47368421052631576,
+    "graph_error": 0.5263157894736842
+  },
+  {
+    "index": 59,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      9,
+      11
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.25
+  },
+  {
+    "index": 59,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.15384615384615385,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 59,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.20833333333333334,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 59,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 19,
+    "lp_error": 0.5,
+    "graph_error": 0.47368421052631576
+  },
+  {
+    "index": 60,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 60,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 11,
+    "peak": 9,
+    "lp_error": 0.0,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 60,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      12,
+      7
+    ],
+    "lp": 9.5,
+    "graph": 11,
+    "peak": 8,
+    "lp_error": 0.1875,
+    "graph_error": 0.375
+  },
+  {
+    "index": 60,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 11,
+    "peak": 14,
+    "lp_error": 0.32142857142857145,
+    "graph_error": 0.21428571428571427
+  },
+  {
+    "index": 60,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      13,
+      10
+    ],
+    "lp": 11.5,
+    "graph": 12,
+    "peak": 10,
+    "lp_error": 0.15,
+    "graph_error": 0.2
+  },
+  {
+    "index": 60,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      12,
+      12
+    ],
+    "lp": 12.0,
+    "graph": 11,
+    "peak": 34,
+    "lp_error": 0.6470588235294118,
+    "graph_error": 0.6764705882352942
+  },
+  {
+    "index": 61,
+    "perm": -1,
+    "n_test": 15,
+    "peak": null
+  },
+  {
+    "index": 61,
+    "perm": 0,
+    "n_test": 15,
+    "onsets": [
+      16,
+      14
+    ],
+    "lp": 15.0,
+    "graph": 13,
+    "peak": 20,
+    "lp_error": 0.25,
+    "graph_error": 0.35
+  },
+  {
+    "index": 61,
+    "perm": 1,
+    "n_test": 15,
+    "onsets": [
+      16,
+      11
+    ],
+    "lp": 13.5,
+    "graph": 13,
+    "peak": 18,
+    "lp_error": 0.25,
+    "graph_error": 0.2777777777777778
+  },
+  {
+    "index": 61,
+    "perm": 2,
+    "n_test": 15,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 12,
+    "peak": 23,
+    "lp_error": 0.5434782608695652,
+    "graph_error": 0.4782608695652174
+  },
+  {
+    "index": 61,
+    "perm": 3,
+    "n_test": 15,
+    "onsets": [
+      13,
+      8
+    ],
+    "lp": 10.5,
+    "graph": 13,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.07142857142857142
+  },
+  {
+    "index": 61,
+    "perm": 4,
+    "n_test": 15,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 12,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 62,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 62,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      6,
+      10
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 7,
+    "lp_error": 0.14285714285714285,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 62,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.25,
+    "graph_error": 0.2
+  },
+  {
+    "index": 62,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      7,
+      4
+    ],
+    "lp": 5.5,
+    "graph": 8,
+    "peak": 16,
+    "lp_error": 0.65625,
+    "graph_error": 0.5
+  },
+  {
+    "index": 62,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      7,
+      4
+    ],
+    "lp": 5.5,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.3888888888888889,
+    "graph_error": 0.0
+  },
+  {
+    "index": 62,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      13,
+      11
+    ],
+    "lp": 12.0,
+    "graph": 9,
+    "peak": 22,
+    "lp_error": 0.45454545454545453,
+    "graph_error": 0.5909090909090909
+  },
+  {
+    "index": 63,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 63,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      9,
+      14
+    ],
+    "lp": 11.5,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.17857142857142858,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 63,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      12,
+      9
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.3,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 63,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 11,
+    "peak": 35,
+    "lp_error": 0.6857142857142857,
+    "graph_error": 0.6857142857142857
+  },
+  {
+    "index": 63,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      16,
+      13
+    ],
+    "lp": 14.5,
+    "graph": 12,
+    "peak": 13,
+    "lp_error": 0.11538461538461539,
+    "graph_error": 0.07692307692307693
+  },
+  {
+    "index": 63,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      11,
+      12
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.23333333333333334,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 64,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 64,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      10,
+      8
+    ],
+    "lp": 9.0,
+    "graph": 11,
+    "peak": 10,
+    "lp_error": 0.1,
+    "graph_error": 0.1
+  },
+  {
+    "index": 64,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      8,
+      8
+    ],
+    "lp": 8.0,
+    "graph": 11,
+    "peak": 9,
+    "lp_error": 0.1111111111111111,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 64,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 11,
+    "peak": 10,
+    "lp_error": 0.05,
+    "graph_error": 0.1
+  },
+  {
+    "index": 64,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      9,
+      13
+    ],
+    "lp": 11.0,
+    "graph": 11,
+    "peak": 29,
+    "lp_error": 0.6206896551724138,
+    "graph_error": 0.6206896551724138
+  },
+  {
+    "index": 64,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      12,
+      12
+    ],
+    "lp": 12.0,
+    "graph": 11,
+    "peak": 39,
+    "lp_error": 0.6923076923076923,
+    "graph_error": 0.717948717948718
+  },
+  {
+    "index": 65,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 65,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.1,
+    "graph_error": 0.2
+  },
+  {
+    "index": 65,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      9,
+      6
+    ],
+    "lp": 7.5,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.4230769230769231,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 65,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.0,
+    "graph_error": 0.0
+  },
+  {
+    "index": 65,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.0
+  },
+  {
+    "index": 65,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      10,
+      14
+    ],
+    "lp": 12.0,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.09090909090909091,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 66,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 66,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      8,
+      6
+    ],
+    "lp": 7.0,
+    "graph": 9,
+    "peak": 8,
+    "lp_error": 0.125,
+    "graph_error": 0.125
+  },
+  {
+    "index": 66,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      6,
+      13
+    ],
+    "lp": 9.5,
+    "graph": 9,
+    "peak": 21,
+    "lp_error": 0.5476190476190477,
+    "graph_error": 0.5714285714285714
+  },
+  {
+    "index": 66,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.25
+  },
+  {
+    "index": 66,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.2692307692307692,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 66,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      10,
+      8
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.18181818181818182,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 67,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 67,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      11,
+      7
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.18181818181818182,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 67,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      7,
+      10
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.34615384615384615,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 67,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      13,
+      10
+    ],
+    "lp": 11.5,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.17857142857142858,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 67,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      7,
+      7
+    ],
+    "lp": 7.0,
+    "graph": 8,
+    "peak": 8,
+    "lp_error": 0.125,
+    "graph_error": 0.0
+  },
+  {
+    "index": 67,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      8,
+      10
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 64,
+    "lp_error": 0.859375,
+    "graph_error": 0.84375
+  },
+  {
+    "index": 68,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 68,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      9,
+      6
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 8,
+    "lp_error": 0.0625,
+    "graph_error": 0.0
+  },
+  {
+    "index": 68,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      8,
+      8
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.2,
+    "graph_error": 0.2
+  },
+  {
+    "index": 68,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 22,
+    "lp_error": 0.6590909090909091,
+    "graph_error": 0.6818181818181818
+  },
+  {
+    "index": 68,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 8,
+    "lp_error": 0.0625,
+    "graph_error": 0.125
+  },
+  {
+    "index": 68,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      6,
+      11
+    ],
+    "lp": 8.5,
+    "graph": 7,
+    "peak": 11,
+    "lp_error": 0.22727272727272727,
+    "graph_error": 0.36363636363636365
+  },
+  {
+    "index": 69,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 69,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.25
+  },
+  {
+    "index": 69,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      6,
+      6
+    ],
+    "lp": 6.0,
+    "graph": 9,
+    "peak": 7,
+    "lp_error": 0.14285714285714285,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 69,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      4,
+      10
+    ],
+    "lp": 7.0,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.46153846153846156,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 69,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      6,
+      10
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.3333333333333333,
+    "graph_error": 0.25
+  },
+  {
+    "index": 69,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.0
+  },
+  {
+    "index": 70,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 70,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      5,
+      7
+    ],
+    "lp": 6.0,
+    "graph": 9,
+    "peak": 7,
+    "lp_error": 0.14285714285714285,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 70,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      13,
+      11
+    ],
+    "lp": 12.0,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.07692307692307693,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 70,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      7,
+      11
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.18181818181818182,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 70,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      6,
+      7
+    ],
+    "lp": 6.5,
+    "graph": 9,
+    "peak": 7,
+    "lp_error": 0.07142857142857142,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 70,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      10,
+      12
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.15384615384615385,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 71,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 71,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.15384615384615385,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 71,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      8,
+      11
+    ],
+    "lp": 9.5,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.13636363636363635,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 71,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      8,
+      7
+    ],
+    "lp": 7.5,
+    "graph": 10,
+    "peak": 16,
+    "lp_error": 0.53125,
+    "graph_error": 0.375
+  },
+  {
+    "index": 71,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      8,
+      9
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 24,
+    "lp_error": 0.6458333333333334,
+    "graph_error": 0.625
+  },
+  {
+    "index": 71,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.35714285714285715
+  },
+  {
+    "index": 72,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 72,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 8,
+    "peak": 9,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 72,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      10,
+      7
+    ],
+    "lp": 8.5,
+    "graph": 8,
+    "peak": 11,
+    "lp_error": 0.22727272727272727,
+    "graph_error": 0.2727272727272727
+  },
+  {
+    "index": 72,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.375,
+    "graph_error": 0.25
+  },
+  {
+    "index": 72,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      9,
+      12
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.19230769230769232,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 72,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      12,
+      8
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.25
+  },
+  {
+    "index": 73,
+    "perm": -1,
+    "n_test": 12,
+    "peak": null
+  },
+  {
+    "index": 73,
+    "perm": 0,
+    "n_test": 12,
+    "onsets": [
+      8,
+      8
+    ],
+    "lp": 8.0,
+    "graph": 11,
+    "peak": 12,
+    "lp_error": 0.3333333333333333,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 73,
+    "perm": 1,
+    "n_test": 12,
+    "onsets": [
+      14,
+      13
+    ],
+    "lp": 13.5,
+    "graph": 11,
+    "peak": 14,
+    "lp_error": 0.03571428571428571,
+    "graph_error": 0.21428571428571427
+  },
+  {
+    "index": 73,
+    "perm": 2,
+    "n_test": 12,
+    "onsets": [
+      18,
+      14
+    ],
+    "lp": 16.0,
+    "graph": 11,
+    "peak": 20,
+    "lp_error": 0.2,
+    "graph_error": 0.45
+  },
+  {
+    "index": 73,
+    "perm": 3,
+    "n_test": 12,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.26666666666666666,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 73,
+    "perm": 4,
+    "n_test": 12,
+    "onsets": [
+      10,
+      16
+    ],
+    "lp": 13.0,
+    "graph": 11,
+    "peak": 20,
+    "lp_error": 0.35,
+    "graph_error": 0.45
+  },
+  {
+    "index": 74,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 74,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      13,
+      13
+    ],
+    "lp": 13.0,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.13333333333333333,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 74,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      9,
+      11
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 74,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      8,
+      12
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 9,
+    "lp_error": 0.1111111111111111,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 74,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      6,
+      12
+    ],
+    "lp": 9.0,
+    "graph": 11,
+    "peak": 16,
+    "lp_error": 0.4375,
+    "graph_error": 0.3125
+  },
+  {
+    "index": 74,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.13636363636363635,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 75,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 75,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      13,
+      8
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 18,
+    "lp_error": 0.4166666666666667,
+    "graph_error": 0.3888888888888889
+  },
+  {
+    "index": 75,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      13,
+      9
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 15,
+    "lp_error": 0.26666666666666666,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 75,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      13,
+      8
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 16,
+    "lp_error": 0.34375,
+    "graph_error": 0.3125
+  },
+  {
+    "index": 75,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      8,
+      11
+    ],
+    "lp": 9.5,
+    "graph": 11,
+    "peak": 35,
+    "lp_error": 0.7285714285714285,
+    "graph_error": 0.6857142857142857
+  },
+  {
+    "index": 75,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      13,
+      13
+    ],
+    "lp": 13.0,
+    "graph": 11,
+    "peak": 13,
+    "lp_error": 0.0,
+    "graph_error": 0.15384615384615385
+  },
+  {
+    "index": 76,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 76,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.34615384615384615,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 76,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      7,
+      13
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 17,
+    "lp_error": 0.4117647058823529,
+    "graph_error": 0.47058823529411764
+  },
+  {
+    "index": 76,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 11,
+    "peak": 13,
+    "lp_error": 0.15384615384615385,
+    "graph_error": 0.15384615384615385
+  },
+  {
+    "index": 76,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      13,
+      12
+    ],
+    "lp": 12.5,
+    "graph": 11,
+    "peak": 16,
+    "lp_error": 0.21875,
+    "graph_error": 0.3125
+  },
+  {
+    "index": 76,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      7,
+      5
+    ],
+    "lp": 6.0,
+    "graph": 9,
+    "peak": 17,
+    "lp_error": 0.6470588235294118,
+    "graph_error": 0.47058823529411764
+  },
+  {
+    "index": 77,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 77,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      7,
+      6
+    ],
+    "lp": 6.5,
+    "graph": 7,
+    "peak": 8,
+    "lp_error": 0.1875,
+    "graph_error": 0.125
+  },
+  {
+    "index": 77,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      8,
+      9
+    ],
+    "lp": 8.5,
+    "graph": 8,
+    "peak": 12,
+    "lp_error": 0.2916666666666667,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 77,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 35,
+    "lp_error": 0.7857142857142857,
+    "graph_error": 0.8
+  },
+  {
+    "index": 77,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      9,
+      7
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 26,
+    "lp_error": 0.6923076923076923,
+    "graph_error": 0.6923076923076923
+  },
+  {
+    "index": 77,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      8,
+      10
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 8,
+    "lp_error": 0.125,
+    "graph_error": 0.125
+  },
+  {
+    "index": 78,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 78,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      18,
+      16
+    ],
+    "lp": 17.0,
+    "graph": 15,
+    "peak": 23,
+    "lp_error": 0.2608695652173913,
+    "graph_error": 0.34782608695652173
+  },
+  {
+    "index": 78,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      17,
+      17
+    ],
+    "lp": 17.0,
+    "graph": 15,
+    "peak": 19,
+    "lp_error": 0.10526315789473684,
+    "graph_error": 0.21052631578947367
+  },
+  {
+    "index": 78,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      13,
+      11
+    ],
+    "lp": 12.0,
+    "graph": 15,
+    "peak": 22,
+    "lp_error": 0.45454545454545453,
+    "graph_error": 0.3181818181818182
+  },
+  {
+    "index": 78,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      14,
+      14
+    ],
+    "lp": 14.0,
+    "graph": 15,
+    "peak": 18,
+    "lp_error": 0.2222222222222222,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 78,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      16,
+      12
+    ],
+    "lp": 14.0,
+    "graph": 15,
+    "peak": 18,
+    "lp_error": 0.2222222222222222,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 79,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 79,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      12,
+      8
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.25
+  },
+  {
+    "index": 79,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 8,
+    "peak": 14,
+    "lp_error": 0.2857142857142857,
+    "graph_error": 0.42857142857142855
+  },
+  {
+    "index": 79,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      6,
+      10
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.38461538461538464,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 79,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      10,
+      8
+    ],
+    "lp": 9.0,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.1,
+    "graph_error": 0.2
+  },
+  {
+    "index": 79,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      12,
+      9
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 18,
+    "lp_error": 0.4166666666666667,
+    "graph_error": 0.5
+  },
+  {
+    "index": 80,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 80,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      13,
+      13
+    ],
+    "lp": 13.0,
+    "graph": 13,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 80,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      14,
+      14
+    ],
+    "lp": 14.0,
+    "graph": 14,
+    "peak": 18,
+    "lp_error": 0.2222222222222222,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 80,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      14,
+      12
+    ],
+    "lp": 13.0,
+    "graph": 13,
+    "peak": 16,
+    "lp_error": 0.1875,
+    "graph_error": 0.1875
+  },
+  {
+    "index": 80,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      14,
+      15
+    ],
+    "lp": 14.5,
+    "graph": 14,
+    "peak": 17,
+    "lp_error": 0.14705882352941177,
+    "graph_error": 0.17647058823529413
+  },
+  {
+    "index": 80,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      12,
+      14
+    ],
+    "lp": 13.0,
+    "graph": 12,
+    "peak": 18,
+    "lp_error": 0.2777777777777778,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 81,
+    "perm": -1,
+    "n_test": 17,
+    "peak": null
+  },
+  {
+    "index": 81,
+    "perm": 0,
+    "n_test": 17,
+    "onsets": [
+      13,
+      18
+    ],
+    "lp": 15.5,
+    "graph": 14,
+    "peak": 18,
+    "lp_error": 0.1388888888888889,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 81,
+    "perm": 1,
+    "n_test": 17,
+    "onsets": [
+      9,
+      11
+    ],
+    "lp": 10.0,
+    "graph": 15,
+    "peak": 12,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.25
+  },
+  {
+    "index": 81,
+    "perm": 2,
+    "n_test": 17,
+    "onsets": [
+      16,
+      13
+    ],
+    "lp": 14.5,
+    "graph": 14,
+    "peak": 18,
+    "lp_error": 0.19444444444444445,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 81,
+    "perm": 3,
+    "n_test": 17,
+    "onsets": [
+      12,
+      17
+    ],
+    "lp": 14.5,
+    "graph": 14,
+    "peak": 27,
+    "lp_error": 0.46296296296296297,
+    "graph_error": 0.48148148148148145
+  },
+  {
+    "index": 81,
+    "perm": 4,
+    "n_test": 17,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 15,
+    "peak": 11,
+    "lp_error": 0.0,
+    "graph_error": 0.36363636363636365
+  },
+  {
+    "index": 82,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 82,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      12,
+      13
+    ],
+    "lp": 12.5,
+    "graph": 13,
+    "peak": 48,
+    "lp_error": 0.7395833333333334,
+    "graph_error": 0.7291666666666666
+  },
+  {
+    "index": 82,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      10,
+      15
+    ],
+    "lp": 12.5,
+    "graph": 14,
+    "peak": 23,
+    "lp_error": 0.45652173913043476,
+    "graph_error": 0.391304347826087
+  },
+  {
+    "index": 82,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      15,
+      13
+    ],
+    "lp": 14.0,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.06666666666666667,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 82,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      11,
+      17
+    ],
+    "lp": 14.0,
+    "graph": 13,
+    "peak": 22,
+    "lp_error": 0.36363636363636365,
+    "graph_error": 0.4090909090909091
+  },
+  {
+    "index": 82,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      15,
+      18
+    ],
+    "lp": 16.5,
+    "graph": 14,
+    "peak": 24,
+    "lp_error": 0.3125,
+    "graph_error": 0.4166666666666667
+  },
+  {
+    "index": 83,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 83,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      12,
+      11
+    ],
+    "lp": 11.5,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.041666666666666664,
+    "graph_error": 0.25
+  },
+  {
+    "index": 83,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      11,
+      12
+    ],
+    "lp": 11.5,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.11538461538461539,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 83,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      12,
+      8
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.25
+  },
+  {
+    "index": 83,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      8,
+      13
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.35714285714285715
+  },
+  {
+    "index": 83,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.0
+  },
+  {
+    "index": 84,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 84,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.4230769230769231,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 84,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      6,
+      8
+    ],
+    "lp": 7.0,
+    "graph": 8,
+    "peak": 11,
+    "lp_error": 0.36363636363636365,
+    "graph_error": 0.2727272727272727
+  },
+  {
+    "index": 84,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      7,
+      6
+    ],
+    "lp": 6.5,
+    "graph": 8,
+    "peak": 14,
+    "lp_error": 0.5357142857142857,
+    "graph_error": 0.42857142857142855
+  },
+  {
+    "index": 84,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.15,
+    "graph_error": 0.1
+  },
+  {
+    "index": 84,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      12,
+      8
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.23076923076923078,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 85,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 85,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      10,
+      10
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 18,
+    "lp_error": 0.4444444444444444,
+    "graph_error": 0.4444444444444444
+  },
+  {
+    "index": 85,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.2692307692307692,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 85,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      8,
+      9
+    ],
+    "lp": 8.5,
+    "graph": 10,
+    "peak": 9,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 85,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 19,
+    "lp_error": 0.4473684210526316,
+    "graph_error": 0.47368421052631576
+  },
+  {
+    "index": 85,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      10,
+      14
+    ],
+    "lp": 12.0,
+    "graph": 9,
+    "peak": 14,
+    "lp_error": 0.14285714285714285,
+    "graph_error": 0.35714285714285715
+  },
+  {
+    "index": 86,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 86,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      8,
+      15
+    ],
+    "lp": 11.5,
+    "graph": 12,
+    "peak": 24,
+    "lp_error": 0.5208333333333334,
+    "graph_error": 0.5
+  },
+  {
+    "index": 86,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      14,
+      14
+    ],
+    "lp": 14.0,
+    "graph": 12,
+    "peak": 17,
+    "lp_error": 0.17647058823529413,
+    "graph_error": 0.29411764705882354
+  },
+  {
+    "index": 86,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      12,
+      15
+    ],
+    "lp": 13.5,
+    "graph": 12,
+    "peak": 16,
+    "lp_error": 0.15625,
+    "graph_error": 0.25
+  },
+  {
+    "index": 86,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      12,
+      15
+    ],
+    "lp": 13.5,
+    "graph": 12,
+    "peak": 15,
+    "lp_error": 0.1,
+    "graph_error": 0.2
+  },
+  {
+    "index": 86,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      12,
+      13
+    ],
+    "lp": 12.5,
+    "graph": 13,
+    "peak": 14,
+    "lp_error": 0.10714285714285714,
+    "graph_error": 0.07142857142857142
+  },
+  {
+    "index": 87,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 87,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      11,
+      12
+    ],
+    "lp": 11.5,
+    "graph": 12,
+    "peak": 13,
+    "lp_error": 0.11538461538461539,
+    "graph_error": 0.07692307692307693
+  },
+  {
+    "index": 87,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      14,
+      12
+    ],
+    "lp": 13.0,
+    "graph": 12,
+    "peak": 19,
+    "lp_error": 0.3157894736842105,
+    "graph_error": 0.3684210526315789
+  },
+  {
+    "index": 87,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      12,
+      9
+    ],
+    "lp": 10.5,
+    "graph": 12,
+    "peak": 12,
+    "lp_error": 0.125,
+    "graph_error": 0.0
+  },
+  {
+    "index": 87,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      13,
+      9
+    ],
+    "lp": 11.0,
+    "graph": 12,
+    "peak": 17,
+    "lp_error": 0.35294117647058826,
+    "graph_error": 0.29411764705882354
+  },
+  {
+    "index": 87,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      12,
+      15
+    ],
+    "lp": 13.5,
+    "graph": 12,
+    "peak": 19,
+    "lp_error": 0.2894736842105263,
+    "graph_error": 0.3684210526315789
+  },
+  {
+    "index": 88,
+    "perm": -1,
+    "n_test": 12,
+    "peak": null
+  },
+  {
+    "index": 88,
+    "perm": 0,
+    "n_test": 12,
+    "onsets": [
+      16,
+      8
+    ],
+    "lp": 12.0,
+    "graph": 14,
+    "peak": 44,
+    "lp_error": 0.7272727272727273,
+    "graph_error": 0.6818181818181818
+  },
+  {
+    "index": 88,
+    "perm": 1,
+    "n_test": 12,
+    "onsets": [
+      17,
+      12
+    ],
+    "lp": 14.5,
+    "graph": 14,
+    "peak": 17,
+    "lp_error": 0.14705882352941177,
+    "graph_error": 0.17647058823529413
+  },
+  {
+    "index": 88,
+    "perm": 2,
+    "n_test": 12,
+    "onsets": [
+      15,
+      13
+    ],
+    "lp": 14.0,
+    "graph": 14,
+    "peak": 18,
+    "lp_error": 0.2222222222222222,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 88,
+    "perm": 3,
+    "n_test": 12,
+    "onsets": [
+      15,
+      11
+    ],
+    "lp": 13.0,
+    "graph": 13,
+    "peak": 42,
+    "lp_error": 0.6904761904761905,
+    "graph_error": 0.6904761904761905
+  },
+  {
+    "index": 88,
+    "perm": 4,
+    "n_test": 12,
+    "onsets": [
+      14,
+      18
+    ],
+    "lp": 16.0,
+    "graph": 14,
+    "peak": 23,
+    "lp_error": 0.30434782608695654,
+    "graph_error": 0.391304347826087
+  },
+  {
+    "index": 89,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 89,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      15,
+      12
+    ],
+    "lp": 13.5,
+    "graph": 11,
+    "peak": 25,
+    "lp_error": 0.46,
+    "graph_error": 0.56
+  },
+  {
+    "index": 89,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 16,
+    "lp_error": 0.34375,
+    "graph_error": 0.3125
+  },
+  {
+    "index": 89,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      12,
+      7
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 18,
+    "lp_error": 0.4722222222222222,
+    "graph_error": 0.4444444444444444
+  },
+  {
+    "index": 89,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      8,
+      12
+    ],
+    "lp": 10.0,
+    "graph": 11,
+    "peak": 13,
+    "lp_error": 0.23076923076923078,
+    "graph_error": 0.15384615384615385
+  },
+  {
+    "index": 89,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      11,
+      13
+    ],
+    "lp": 12.0,
+    "graph": 11,
+    "peak": 13,
+    "lp_error": 0.07692307692307693,
+    "graph_error": 0.15384615384615385
+  },
+  {
+    "index": 90,
+    "perm": -1,
+    "n_test": 12,
+    "peak": null
+  },
+  {
+    "index": 90,
+    "perm": 0,
+    "n_test": 12,
+    "onsets": [
+      10,
+      8
+    ],
+    "lp": 9.0,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.35714285714285715,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 90,
+    "perm": 1,
+    "n_test": 12,
+    "onsets": [
+      14,
+      13
+    ],
+    "lp": 13.5,
+    "graph": 12,
+    "peak": 18,
+    "lp_error": 0.25,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 90,
+    "perm": 2,
+    "n_test": 12,
+    "onsets": [
+      12,
+      13
+    ],
+    "lp": 12.5,
+    "graph": 12,
+    "peak": 17,
+    "lp_error": 0.2647058823529412,
+    "graph_error": 0.29411764705882354
+  },
+  {
+    "index": 90,
+    "perm": 3,
+    "n_test": 12,
+    "onsets": [
+      14,
+      9
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.23333333333333334,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 90,
+    "perm": 4,
+    "n_test": 12,
+    "onsets": [
+      10,
+      13
+    ],
+    "lp": 11.5,
+    "graph": 12,
+    "peak": 18,
+    "lp_error": 0.3611111111111111,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 91,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 91,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      14,
+      15
+    ],
+    "lp": 14.5,
+    "graph": 12,
+    "peak": 15,
+    "lp_error": 0.03333333333333333,
+    "graph_error": 0.2
+  },
+  {
+    "index": 91,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      14,
+      12
+    ],
+    "lp": 13.0,
+    "graph": 12,
+    "peak": 15,
+    "lp_error": 0.13333333333333333,
+    "graph_error": 0.2
+  },
+  {
+    "index": 91,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      16,
+      13
+    ],
+    "lp": 14.5,
+    "graph": 12,
+    "peak": 46,
+    "lp_error": 0.6847826086956522,
+    "graph_error": 0.7391304347826086
+  },
+  {
+    "index": 91,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 13,
+    "peak": 44,
+    "lp_error": 0.7613636363636364,
+    "graph_error": 0.7045454545454546
+  },
+  {
+    "index": 91,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      9,
+      12
+    ],
+    "lp": 10.5,
+    "graph": 12,
+    "peak": 18,
+    "lp_error": 0.4166666666666667,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 92,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 92,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      11,
+      12
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.23333333333333334,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 92,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.20833333333333334,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 92,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      8,
+      12
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.2857142857142857,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 92,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      9,
+      7
+    ],
+    "lp": 8.0,
+    "graph": 10,
+    "peak": 10,
+    "lp_error": 0.2,
+    "graph_error": 0.0
+  },
+  {
+    "index": 92,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      11,
+      7
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.18181818181818182,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 93,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 93,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      12,
+      11
+    ],
+    "lp": 11.5,
+    "graph": 14,
+    "peak": 13,
+    "lp_error": 0.11538461538461539,
+    "graph_error": 0.07692307692307693
+  },
+  {
+    "index": 93,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      14,
+      9
+    ],
+    "lp": 11.5,
+    "graph": 14,
+    "peak": 15,
+    "lp_error": 0.23333333333333334,
+    "graph_error": 0.06666666666666667
+  },
+  {
+    "index": 93,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      13,
+      13
+    ],
+    "lp": 13.0,
+    "graph": 14,
+    "peak": 15,
+    "lp_error": 0.13333333333333333,
+    "graph_error": 0.06666666666666667
+  },
+  {
+    "index": 93,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      14,
+      18
+    ],
+    "lp": 16.0,
+    "graph": 14,
+    "peak": 22,
+    "lp_error": 0.2727272727272727,
+    "graph_error": 0.36363636363636365
+  },
+  {
+    "index": 93,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      16,
+      10
+    ],
+    "lp": 13.0,
+    "graph": 14,
+    "peak": 13,
+    "lp_error": 0.0,
+    "graph_error": 0.07692307692307693
+  },
+  {
+    "index": 94,
+    "perm": -1,
+    "n_test": 4,
+    "peak": null
+  },
+  {
+    "index": 94,
+    "perm": 0,
+    "n_test": 4,
+    "onsets": [
+      3,
+      3
+    ],
+    "lp": 3.0,
+    "graph": 3,
+    "peak": 8,
+    "lp_error": 0.625,
+    "graph_error": 0.625
+  },
+  {
+    "index": 94,
+    "perm": 1,
+    "n_test": 4,
+    "onsets": [
+      1,
+      2
+    ],
+    "lp": 1.5,
+    "graph": 3,
+    "peak": 2,
+    "lp_error": 0.25,
+    "graph_error": 0.5
+  },
+  {
+    "index": 94,
+    "perm": 2,
+    "n_test": 4,
+    "onsets": [
+      3,
+      3
+    ],
+    "lp": 3.0,
+    "graph": 3,
+    "peak": 3,
+    "lp_error": 0.0,
+    "graph_error": 0.0
+  },
+  {
+    "index": 94,
+    "perm": 3,
+    "n_test": 4,
+    "onsets": [
+      1,
+      2
+    ],
+    "lp": 1.5,
+    "graph": 3,
+    "peak": 2,
+    "lp_error": 0.25,
+    "graph_error": 0.5
+  },
+  {
+    "index": 94,
+    "perm": 4,
+    "n_test": 4,
+    "onsets": [
+      3,
+      3
+    ],
+    "lp": 3.0,
+    "graph": 3,
+    "peak": 4,
+    "lp_error": 0.25,
+    "graph_error": 0.25
+  },
+  {
+    "index": 95,
+    "perm": -1,
+    "n_test": 15,
+    "peak": null
+  },
+  {
+    "index": 95,
+    "perm": 0,
+    "n_test": 15,
+    "onsets": [
+      16,
+      13
+    ],
+    "lp": 14.5,
+    "graph": 12,
+    "peak": 19,
+    "lp_error": 0.23684210526315788,
+    "graph_error": 0.3684210526315789
+  },
+  {
+    "index": 95,
+    "perm": 1,
+    "n_test": 15,
+    "onsets": [
+      7,
+      9
+    ],
+    "lp": 8.0,
+    "graph": 12,
+    "peak": 9,
+    "lp_error": 0.1111111111111111,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 95,
+    "perm": 2,
+    "n_test": 15,
+    "onsets": [
+      9,
+      13
+    ],
+    "lp": 11.0,
+    "graph": 12,
+    "peak": 17,
+    "lp_error": 0.35294117647058826,
+    "graph_error": 0.29411764705882354
+  },
+  {
+    "index": 95,
+    "perm": 3,
+    "n_test": 15,
+    "onsets": [
+      15,
+      14
+    ],
+    "lp": 14.5,
+    "graph": 12,
+    "peak": 15,
+    "lp_error": 0.03333333333333333,
+    "graph_error": 0.2
+  },
+  {
+    "index": 95,
+    "perm": 4,
+    "n_test": 15,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 12,
+    "lp_error": 0.125,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 96,
+    "perm": -1,
+    "n_test": 15,
+    "peak": null
+  },
+  {
+    "index": 96,
+    "perm": 0,
+    "n_test": 15,
+    "onsets": [
+      15,
+      14
+    ],
+    "lp": 14.5,
+    "graph": 14,
+    "peak": 24,
+    "lp_error": 0.3958333333333333,
+    "graph_error": 0.4166666666666667
+  },
+  {
+    "index": 96,
+    "perm": 1,
+    "n_test": 15,
+    "onsets": [
+      12,
+      15
+    ],
+    "lp": 13.5,
+    "graph": 14,
+    "peak": 19,
+    "lp_error": 0.2894736842105263,
+    "graph_error": 0.2631578947368421
+  },
+  {
+    "index": 96,
+    "perm": 2,
+    "n_test": 15,
+    "onsets": [
+      14,
+      13
+    ],
+    "lp": 13.5,
+    "graph": 13,
+    "peak": 19,
+    "lp_error": 0.2894736842105263,
+    "graph_error": 0.3157894736842105
+  },
+  {
+    "index": 96,
+    "perm": 3,
+    "n_test": 15,
+    "onsets": [
+      8,
+      13
+    ],
+    "lp": 10.5,
+    "graph": 13,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.07142857142857142
+  },
+  {
+    "index": 96,
+    "perm": 4,
+    "n_test": 15,
+    "onsets": [
+      19,
+      16
+    ],
+    "lp": 17.5,
+    "graph": 13,
+    "peak": 19,
+    "lp_error": 0.07894736842105263,
+    "graph_error": 0.3157894736842105
+  },
+  {
+    "index": 97,
+    "perm": -1,
+    "n_test": 7,
+    "peak": null
+  },
+  {
+    "index": 97,
+    "perm": 0,
+    "n_test": 7,
+    "onsets": [
+      13,
+      10
+    ],
+    "lp": 11.5,
+    "graph": 9,
+    "peak": 16,
+    "lp_error": 0.28125,
+    "graph_error": 0.4375
+  },
+  {
+    "index": 97,
+    "perm": 1,
+    "n_test": 7,
+    "onsets": [
+      14,
+      8
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.0,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 97,
+    "perm": 2,
+    "n_test": 7,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.15384615384615385,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 97,
+    "perm": 3,
+    "n_test": 7,
+    "onsets": [
+      8,
+      8
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.2,
+    "graph_error": 0.1
+  },
+  {
+    "index": 97,
+    "perm": 4,
+    "n_test": 7,
+    "onsets": [
+      8,
+      13
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 37,
+    "lp_error": 0.7162162162162162,
+    "graph_error": 0.7567567567567568
+  },
+  {
+    "index": 98,
+    "perm": -1,
+    "n_test": 6,
+    "peak": null
+  },
+  {
+    "index": 98,
+    "perm": 0,
+    "n_test": 6,
+    "onsets": [
+      8,
+      8
+    ],
+    "lp": 8.0,
+    "graph": 7,
+    "peak": 24,
+    "lp_error": 0.6666666666666666,
+    "graph_error": 0.7083333333333334
+  },
+  {
+    "index": 98,
+    "perm": 1,
+    "n_test": 6,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 10,
+    "lp_error": 0.25,
+    "graph_error": 0.3
+  },
+  {
+    "index": 98,
+    "perm": 2,
+    "n_test": 6,
+    "onsets": [
+      5,
+      8
+    ],
+    "lp": 6.5,
+    "graph": 7,
+    "peak": 10,
+    "lp_error": 0.35,
+    "graph_error": 0.3
+  },
+  {
+    "index": 98,
+    "perm": 3,
+    "n_test": 6,
+    "onsets": [
+      11,
+      6
+    ],
+    "lp": 8.5,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.15,
+    "graph_error": 0.2
+  },
+  {
+    "index": 98,
+    "perm": 4,
+    "n_test": 6,
+    "onsets": [
+      7,
+      5
+    ],
+    "lp": 6.0,
+    "graph": 7,
+    "peak": 8,
+    "lp_error": 0.25,
+    "graph_error": 0.125
+  },
+  {
+    "index": 99,
+    "perm": -1,
+    "n_test": 15,
+    "peak": null
+  },
+  {
+    "index": 99,
+    "perm": 0,
+    "n_test": 15,
+    "onsets": [
+      8,
+      8
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.2727272727272727,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 99,
+    "perm": 1,
+    "n_test": 15,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.19230769230769232,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 99,
+    "perm": 2,
+    "n_test": 15,
+    "onsets": [
+      9,
+      12
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 99,
+    "perm": 3,
+    "n_test": 15,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.0,
+    "graph_error": 0.0
+  },
+  {
+    "index": 99,
+    "perm": 4,
+    "n_test": 15,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 8,
+    "lp_error": 0.0625,
+    "graph_error": 0.125
+  },
+  {
+    "index": 100,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 100,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 9,
+    "peak": 23,
+    "lp_error": 0.6739130434782609,
+    "graph_error": 0.6086956521739131
+  },
+  {
+    "index": 100,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      13,
+      6
+    ],
+    "lp": 9.5,
+    "graph": 9,
+    "peak": 25,
+    "lp_error": 0.62,
+    "graph_error": 0.64
+  },
+  {
+    "index": 100,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      9,
+      7
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 7,
+    "lp_error": 0.14285714285714285,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 100,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.25,
+    "graph_error": 0.25
+  },
+  {
+    "index": 100,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      5,
+      11
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.2727272727272727,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 101,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 101,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 11,
+    "peak": 26,
+    "lp_error": 0.5769230769230769,
+    "graph_error": 0.5769230769230769
+  },
+  {
+    "index": 101,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 12,
+    "peak": 23,
+    "lp_error": 0.5217391304347826,
+    "graph_error": 0.4782608695652174
+  },
+  {
+    "index": 101,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      9,
+      12
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 16,
+    "lp_error": 0.34375,
+    "graph_error": 0.3125
+  },
+  {
+    "index": 101,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 10,
+    "peak": 9,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 101,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      11,
+      11
+    ],
+    "lp": 11.0,
+    "graph": 11,
+    "peak": 18,
+    "lp_error": 0.3888888888888889,
+    "graph_error": 0.3888888888888889
+  },
+  {
+    "index": 102,
+    "perm": -1,
+    "n_test": 13,
+    "peak": null
+  },
+  {
+    "index": 102,
+    "perm": 0,
+    "n_test": 13,
+    "onsets": [
+      8,
+      12
+    ],
+    "lp": 10.0,
+    "graph": 11,
+    "peak": 11,
+    "lp_error": 0.09090909090909091,
+    "graph_error": 0.0
+  },
+  {
+    "index": 102,
+    "perm": 1,
+    "n_test": 13,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.32142857142857145,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 102,
+    "perm": 2,
+    "n_test": 13,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 11,
+    "peak": 14,
+    "lp_error": 0.2857142857142857,
+    "graph_error": 0.21428571428571427
+  },
+  {
+    "index": 102,
+    "perm": 3,
+    "n_test": 13,
+    "onsets": [
+      11,
+      13
+    ],
+    "lp": 12.0,
+    "graph": 11,
+    "peak": 34,
+    "lp_error": 0.6470588235294118,
+    "graph_error": 0.6764705882352942
+  },
+  {
+    "index": 102,
+    "perm": 4,
+    "n_test": 13,
+    "onsets": [
+      16,
+      7
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 17,
+    "lp_error": 0.3235294117647059,
+    "graph_error": 0.35294117647058826
+  },
+  {
+    "index": 103,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 103,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.35714285714285715,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 103,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      10,
+      7
+    ],
+    "lp": 8.5,
+    "graph": 10,
+    "peak": 10,
+    "lp_error": 0.15,
+    "graph_error": 0.0
+  },
+  {
+    "index": 103,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 103,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      10,
+      9
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 18,
+    "lp_error": 0.4722222222222222,
+    "graph_error": 0.4444444444444444
+  },
+  {
+    "index": 103,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      13,
+      12
+    ],
+    "lp": 12.5,
+    "graph": 10,
+    "peak": 14,
+    "lp_error": 0.10714285714285714,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 104,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 104,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      13,
+      10
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.23333333333333334,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 104,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      9,
+      7
+    ],
+    "lp": 8.0,
+    "graph": 10,
+    "peak": 9,
+    "lp_error": 0.1111111111111111,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 104,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 104,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      12,
+      11
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.23333333333333334,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 104,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      10,
+      10
+    ],
+    "lp": 10.0,
+    "graph": 11,
+    "peak": 13,
+    "lp_error": 0.23076923076923078,
+    "graph_error": 0.15384615384615385
+  },
+  {
+    "index": 105,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 105,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      16,
+      12
+    ],
+    "lp": 14.0,
+    "graph": 15,
+    "peak": 22,
+    "lp_error": 0.36363636363636365,
+    "graph_error": 0.3181818181818182
+  },
+  {
+    "index": 105,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      18,
+      16
+    ],
+    "lp": 17.0,
+    "graph": 16,
+    "peak": 31,
+    "lp_error": 0.45161290322580644,
+    "graph_error": 0.4838709677419355
+  },
+  {
+    "index": 105,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      14,
+      15
+    ],
+    "lp": 14.5,
+    "graph": 15,
+    "peak": 19,
+    "lp_error": 0.23684210526315788,
+    "graph_error": 0.21052631578947367
+  },
+  {
+    "index": 105,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      14,
+      16
+    ],
+    "lp": 15.0,
+    "graph": 15,
+    "peak": 21,
+    "lp_error": 0.2857142857142857,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 105,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      16,
+      16
+    ],
+    "lp": 16.0,
+    "graph": 15,
+    "peak": 17,
+    "lp_error": 0.058823529411764705,
+    "graph_error": 0.11764705882352941
+  },
+  {
+    "index": 106,
+    "perm": -1,
+    "n_test": 16,
+    "peak": null
+  },
+  {
+    "index": 106,
+    "perm": 0,
+    "n_test": 16,
+    "onsets": [
+      14,
+      18
+    ],
+    "lp": 16.0,
+    "graph": 13,
+    "peak": 22,
+    "lp_error": 0.2727272727272727,
+    "graph_error": 0.4090909090909091
+  },
+  {
+    "index": 106,
+    "perm": 1,
+    "n_test": 16,
+    "onsets": [
+      17,
+      16
+    ],
+    "lp": 16.5,
+    "graph": 14,
+    "peak": 19,
+    "lp_error": 0.13157894736842105,
+    "graph_error": 0.2631578947368421
+  },
+  {
+    "index": 106,
+    "perm": 2,
+    "n_test": 16,
+    "onsets": [
+      15,
+      15
+    ],
+    "lp": 15.0,
+    "graph": 14,
+    "peak": 17,
+    "lp_error": 0.11764705882352941,
+    "graph_error": 0.17647058823529413
+  },
+  {
+    "index": 106,
+    "perm": 3,
+    "n_test": 16,
+    "onsets": [
+      15,
+      12
+    ],
+    "lp": 13.5,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.1,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 106,
+    "perm": 4,
+    "n_test": 16,
+    "onsets": [
+      11,
+      14
+    ],
+    "lp": 12.5,
+    "graph": 13,
+    "peak": 20,
+    "lp_error": 0.375,
+    "graph_error": 0.35
+  },
+  {
+    "index": 107,
+    "perm": -1,
+    "n_test": 7,
+    "peak": null
+  },
+  {
+    "index": 107,
+    "perm": 0,
+    "n_test": 7,
+    "onsets": [
+      8,
+      8
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 8,
+    "lp_error": 0.0,
+    "graph_error": 0.125
+  },
+  {
+    "index": 107,
+    "perm": 1,
+    "n_test": 7,
+    "onsets": [
+      10,
+      10
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.09090909090909091,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 107,
+    "perm": 2,
+    "n_test": 7,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 11,
+    "lp_error": 0.3181818181818182,
+    "graph_error": 0.36363636363636365
+  },
+  {
+    "index": 107,
+    "perm": 3,
+    "n_test": 7,
+    "onsets": [
+      11,
+      4
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 11,
+    "lp_error": 0.3181818181818182,
+    "graph_error": 0.36363636363636365
+  },
+  {
+    "index": 107,
+    "perm": 4,
+    "n_test": 7,
+    "onsets": [
+      6,
+      7
+    ],
+    "lp": 6.5,
+    "graph": 8,
+    "peak": 42,
+    "lp_error": 0.8452380952380952,
+    "graph_error": 0.8095238095238095
+  },
+  {
+    "index": 108,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 108,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      18,
+      16
+    ],
+    "lp": 17.0,
+    "graph": 14,
+    "peak": 18,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.2222222222222222
+  },
+  {
+    "index": 108,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      12,
+      9
+    ],
+    "lp": 10.5,
+    "graph": 13,
+    "peak": 13,
+    "lp_error": 0.19230769230769232,
+    "graph_error": 0.0
+  },
+  {
+    "index": 108,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      13,
+      15
+    ],
+    "lp": 14.0,
+    "graph": 14,
+    "peak": 16,
+    "lp_error": 0.125,
+    "graph_error": 0.125
+  },
+  {
+    "index": 108,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      14,
+      14
+    ],
+    "lp": 14.0,
+    "graph": 13,
+    "peak": 17,
+    "lp_error": 0.17647058823529413,
+    "graph_error": 0.23529411764705882
+  },
+  {
+    "index": 108,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      11,
+      14
+    ],
+    "lp": 12.5,
+    "graph": 14,
+    "peak": 17,
+    "lp_error": 0.2647058823529412,
+    "graph_error": 0.17647058823529413
+  },
+  {
+    "index": 109,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 109,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      16,
+      10
+    ],
+    "lp": 13.0,
+    "graph": 15,
+    "peak": 19,
+    "lp_error": 0.3157894736842105,
+    "graph_error": 0.21052631578947367
+  },
+  {
+    "index": 109,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      17,
+      18
+    ],
+    "lp": 17.5,
+    "graph": 15,
+    "peak": 19,
+    "lp_error": 0.07894736842105263,
+    "graph_error": 0.21052631578947367
+  },
+  {
+    "index": 109,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      15,
+      17
+    ],
+    "lp": 16.0,
+    "graph": 14,
+    "peak": 23,
+    "lp_error": 0.30434782608695654,
+    "graph_error": 0.391304347826087
+  },
+  {
+    "index": 109,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      11,
+      19
+    ],
+    "lp": 15.0,
+    "graph": 15,
+    "peak": 23,
+    "lp_error": 0.34782608695652173,
+    "graph_error": 0.34782608695652173
+  },
+  {
+    "index": 109,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      14,
+      13
+    ],
+    "lp": 13.5,
+    "graph": 14,
+    "peak": 16,
+    "lp_error": 0.15625,
+    "graph_error": 0.125
+  },
+  {
+    "index": 110,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 110,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      4,
+      7
+    ],
+    "lp": 5.5,
+    "graph": 5,
+    "peak": 10,
+    "lp_error": 0.45,
+    "graph_error": 0.5
+  },
+  {
+    "index": 110,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      4,
+      4
+    ],
+    "lp": 4.0,
+    "graph": 6,
+    "peak": 5,
+    "lp_error": 0.2,
+    "graph_error": 0.2
+  },
+  {
+    "index": 110,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      5,
+      4
+    ],
+    "lp": 4.5,
+    "graph": 6,
+    "peak": 4,
+    "lp_error": 0.125,
+    "graph_error": 0.5
+  },
+  {
+    "index": 110,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      6,
+      4
+    ],
+    "lp": 5.0,
+    "graph": 5,
+    "peak": 8,
+    "lp_error": 0.375,
+    "graph_error": 0.375
+  },
+  {
+    "index": 110,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      6,
+      4
+    ],
+    "lp": 5.0,
+    "graph": 5,
+    "peak": 6,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 111,
+    "perm": -1,
+    "n_test": 12,
+    "peak": null
+  },
+  {
+    "index": 111,
+    "perm": 0,
+    "n_test": 12,
+    "onsets": [
+      9,
+      7
+    ],
+    "lp": 8.0,
+    "graph": 7,
+    "peak": 11,
+    "lp_error": 0.2727272727272727,
+    "graph_error": 0.36363636363636365
+  },
+  {
+    "index": 111,
+    "perm": 1,
+    "n_test": 12,
+    "onsets": [
+      6,
+      10
+    ],
+    "lp": 8.0,
+    "graph": 7,
+    "peak": 11,
+    "lp_error": 0.2727272727272727,
+    "graph_error": 0.36363636363636365
+  },
+  {
+    "index": 111,
+    "perm": 2,
+    "n_test": 12,
+    "onsets": [
+      6,
+      9
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.25,
+    "graph_error": 0.2
+  },
+  {
+    "index": 111,
+    "perm": 3,
+    "n_test": 12,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.34615384615384615,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 111,
+    "perm": 4,
+    "n_test": 12,
+    "onsets": [
+      8,
+      9
+    ],
+    "lp": 8.5,
+    "graph": 8,
+    "peak": 9,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 112,
+    "perm": -1,
+    "n_test": 4,
+    "peak": null
+  },
+  {
+    "index": 112,
+    "perm": 0,
+    "n_test": 4,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 29,
+    "lp_error": 0.6379310344827587,
+    "graph_error": 0.6896551724137931
+  },
+  {
+    "index": 112,
+    "perm": 1,
+    "n_test": 4,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 112,
+    "perm": 2,
+    "n_test": 4,
+    "onsets": [
+      11,
+      12
+    ],
+    "lp": 11.5,
+    "graph": 10,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 112,
+    "perm": 3,
+    "n_test": 4,
+    "onsets": [
+      11,
+      15
+    ],
+    "lp": 13.0,
+    "graph": 10,
+    "peak": null,
+    "lp_error": 1.0,
+    "graph_error": 1.0
+  },
+  {
+    "index": 112,
+    "perm": 4,
+    "n_test": 4,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.3076923076923077,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 113,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 113,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      9,
+      11
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 16,
+    "lp_error": 0.375,
+    "graph_error": 0.375
+  },
+  {
+    "index": 113,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.1,
+    "graph_error": 0.1
+  },
+  {
+    "index": 113,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      7,
+      8
+    ],
+    "lp": 7.5,
+    "graph": 10,
+    "peak": 8,
+    "lp_error": 0.0625,
+    "graph_error": 0.25
+  },
+  {
+    "index": 113,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      8,
+      6
+    ],
+    "lp": 7.0,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.36363636363636365,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 113,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      9,
+      11
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 18,
+    "lp_error": 0.4444444444444444,
+    "graph_error": 0.5
+  },
+  {
+    "index": 114,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 114,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      11,
+      6
+    ],
+    "lp": 8.5,
+    "graph": 13,
+    "peak": 12,
+    "lp_error": 0.2916666666666667,
+    "graph_error": 0.08333333333333333
+  },
+  {
+    "index": 114,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      15,
+      10
+    ],
+    "lp": 12.5,
+    "graph": 12,
+    "peak": 18,
+    "lp_error": 0.3055555555555556,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 114,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      13,
+      10
+    ],
+    "lp": 11.5,
+    "graph": 12,
+    "peak": 13,
+    "lp_error": 0.11538461538461539,
+    "graph_error": 0.07692307692307693
+  },
+  {
+    "index": 114,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      10,
+      12
+    ],
+    "lp": 11.0,
+    "graph": 12,
+    "peak": 11,
+    "lp_error": 0.0,
+    "graph_error": 0.09090909090909091
+  },
+  {
+    "index": 114,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      9,
+      12
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 19,
+    "lp_error": 0.4473684210526316,
+    "graph_error": 0.42105263157894735
+  },
+  {
+    "index": 115,
+    "perm": -1,
+    "n_test": 14,
+    "peak": null
+  },
+  {
+    "index": 115,
+    "perm": 0,
+    "n_test": 14,
+    "onsets": [
+      9,
+      12
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 115,
+    "perm": 1,
+    "n_test": 14,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.125,
+    "graph_error": 0.25
+  },
+  {
+    "index": 115,
+    "perm": 2,
+    "n_test": 14,
+    "onsets": [
+      7,
+      6
+    ],
+    "lp": 6.5,
+    "graph": 9,
+    "peak": 7,
+    "lp_error": 0.07142857142857142,
+    "graph_error": 0.2857142857142857
+  },
+  {
+    "index": 115,
+    "perm": 3,
+    "n_test": 14,
+    "onsets": [
+      8,
+      10
+    ],
+    "lp": 9.0,
+    "graph": 9,
+    "peak": 13,
+    "lp_error": 0.3076923076923077,
+    "graph_error": 0.3076923076923077
+  },
+  {
+    "index": 115,
+    "perm": 4,
+    "n_test": 14,
+    "onsets": [
+      6,
+      10
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 15,
+    "lp_error": 0.4666666666666667,
+    "graph_error": 0.4
+  },
+  {
+    "index": 116,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 116,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      5,
+      9
+    ],
+    "lp": 7.0,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.2222222222222222,
+    "graph_error": 0.0
+  },
+  {
+    "index": 116,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      5,
+      10
+    ],
+    "lp": 7.5,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.25,
+    "graph_error": 0.2
+  },
+  {
+    "index": 116,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.15384615384615385,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 116,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      9,
+      4
+    ],
+    "lp": 6.5,
+    "graph": 7,
+    "peak": 11,
+    "lp_error": 0.4090909090909091,
+    "graph_error": 0.36363636363636365
+  },
+  {
+    "index": 116,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      10,
+      8
+    ],
+    "lp": 9.0,
+    "graph": 7,
+    "peak": 14,
+    "lp_error": 0.35714285714285715,
+    "graph_error": 0.5
+  },
+  {
+    "index": 117,
+    "perm": -1,
+    "n_test": 13,
+    "peak": null
+  },
+  {
+    "index": 117,
+    "perm": 0,
+    "n_test": 13,
+    "onsets": [
+      17,
+      10
+    ],
+    "lp": 13.5,
+    "graph": 13,
+    "peak": 11,
+    "lp_error": 0.22727272727272727,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 117,
+    "perm": 1,
+    "n_test": 13,
+    "onsets": [
+      15,
+      12
+    ],
+    "lp": 13.5,
+    "graph": 12,
+    "peak": 17,
+    "lp_error": 0.20588235294117646,
+    "graph_error": 0.29411764705882354
+  },
+  {
+    "index": 117,
+    "perm": 2,
+    "n_test": 13,
+    "onsets": [
+      14,
+      12
+    ],
+    "lp": 13.0,
+    "graph": 12,
+    "peak": 18,
+    "lp_error": 0.2777777777777778,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 117,
+    "perm": 3,
+    "n_test": 13,
+    "onsets": [
+      13,
+      9
+    ],
+    "lp": 11.0,
+    "graph": 12,
+    "peak": 16,
+    "lp_error": 0.3125,
+    "graph_error": 0.25
+  },
+  {
+    "index": 117,
+    "perm": 4,
+    "n_test": 13,
+    "onsets": [
+      16,
+      15
+    ],
+    "lp": 15.5,
+    "graph": 12,
+    "peak": 17,
+    "lp_error": 0.08823529411764706,
+    "graph_error": 0.29411764705882354
+  },
+  {
+    "index": 118,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 118,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 12,
+    "lp_error": 0.125,
+    "graph_error": 0.25
+  },
+  {
+    "index": 118,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      8,
+      7
+    ],
+    "lp": 7.5,
+    "graph": 9,
+    "peak": 8,
+    "lp_error": 0.0625,
+    "graph_error": 0.125
+  },
+  {
+    "index": 118,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 15,
+    "lp_error": 0.3333333333333333,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 118,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      9,
+      9
+    ],
+    "lp": 9.0,
+    "graph": 8,
+    "peak": 12,
+    "lp_error": 0.25,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 118,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.2692307692307692,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 119,
+    "perm": -1,
+    "n_test": 10,
+    "peak": null
+  },
+  {
+    "index": 119,
+    "perm": 0,
+    "n_test": 10,
+    "onsets": [
+      14,
+      9
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.23333333333333334,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 119,
+    "perm": 1,
+    "n_test": 10,
+    "onsets": [
+      14,
+      12
+    ],
+    "lp": 13.0,
+    "graph": 12,
+    "peak": 21,
+    "lp_error": 0.38095238095238093,
+    "graph_error": 0.42857142857142855
+  },
+  {
+    "index": 119,
+    "perm": 2,
+    "n_test": 10,
+    "onsets": [
+      10,
+      7
+    ],
+    "lp": 8.5,
+    "graph": 11,
+    "peak": 17,
+    "lp_error": 0.5,
+    "graph_error": 0.35294117647058826
+  },
+  {
+    "index": 119,
+    "perm": 3,
+    "n_test": 10,
+    "onsets": [
+      10,
+      12
+    ],
+    "lp": 11.0,
+    "graph": 12,
+    "peak": 12,
+    "lp_error": 0.08333333333333333,
+    "graph_error": 0.0
+  },
+  {
+    "index": 119,
+    "perm": 4,
+    "n_test": 10,
+    "onsets": [
+      11,
+      12
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 26,
+    "lp_error": 0.5576923076923077,
+    "graph_error": 0.5769230769230769
+  },
+  {
+    "index": 120,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 120,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 10,
+    "peak": 13,
+    "lp_error": 0.23076923076923078,
+    "graph_error": 0.23076923076923078
+  },
+  {
+    "index": 120,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      12,
+      13
+    ],
+    "lp": 12.5,
+    "graph": 10,
+    "peak": 15,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 120,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      13,
+      11
+    ],
+    "lp": 12.0,
+    "graph": 10,
+    "peak": 17,
+    "lp_error": 0.29411764705882354,
+    "graph_error": 0.4117647058823529
+  },
+  {
+    "index": 120,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      15,
+      13
+    ],
+    "lp": 14.0,
+    "graph": 10,
+    "peak": 15,
+    "lp_error": 0.06666666666666667,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 120,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 10,
+    "lp_error": 0.05,
+    "graph_error": 0.0
+  },
+  {
+    "index": 121,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 121,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      14,
+      5
+    ],
+    "lp": 9.5,
+    "graph": 13,
+    "peak": 20,
+    "lp_error": 0.525,
+    "graph_error": 0.35
+  },
+  {
+    "index": 121,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      12,
+      12
+    ],
+    "lp": 12.0,
+    "graph": 13,
+    "peak": 22,
+    "lp_error": 0.45454545454545453,
+    "graph_error": 0.4090909090909091
+  },
+  {
+    "index": 121,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 12,
+    "peak": 12,
+    "lp_error": 0.125,
+    "graph_error": 0.0
+  },
+  {
+    "index": 121,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      14,
+      12
+    ],
+    "lp": 13.0,
+    "graph": 13,
+    "peak": 16,
+    "lp_error": 0.1875,
+    "graph_error": 0.1875
+  },
+  {
+    "index": 121,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      13,
+      13
+    ],
+    "lp": 13.0,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.13333333333333333,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 122,
+    "perm": -1,
+    "n_test": 11,
+    "peak": null
+  },
+  {
+    "index": 122,
+    "perm": 0,
+    "n_test": 11,
+    "onsets": [
+      5,
+      8
+    ],
+    "lp": 6.5,
+    "graph": 10,
+    "peak": 9,
+    "lp_error": 0.2777777777777778,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 122,
+    "perm": 1,
+    "n_test": 11,
+    "onsets": [
+      9,
+      10
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 16,
+    "lp_error": 0.40625,
+    "graph_error": 0.375
+  },
+  {
+    "index": 122,
+    "perm": 2,
+    "n_test": 11,
+    "onsets": [
+      12,
+      12
+    ],
+    "lp": 12.0,
+    "graph": 11,
+    "peak": 14,
+    "lp_error": 0.14285714285714285,
+    "graph_error": 0.21428571428571427
+  },
+  {
+    "index": 122,
+    "perm": 3,
+    "n_test": 11,
+    "onsets": [
+      9,
+      12
+    ],
+    "lp": 10.5,
+    "graph": 10,
+    "peak": 9,
+    "lp_error": 0.16666666666666666,
+    "graph_error": 0.1111111111111111
+  },
+  {
+    "index": 122,
+    "perm": 4,
+    "n_test": 11,
+    "onsets": [
+      11,
+      10
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 15,
+    "lp_error": 0.3,
+    "graph_error": 0.26666666666666666
+  },
+  {
+    "index": 123,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 123,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      13,
+      8
+    ],
+    "lp": 10.5,
+    "graph": 8,
+    "peak": 21,
+    "lp_error": 0.5,
+    "graph_error": 0.6190476190476191
+  },
+  {
+    "index": 123,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      7,
+      7
+    ],
+    "lp": 7.0,
+    "graph": 8,
+    "peak": 7,
+    "lp_error": 0.0,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 123,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      6,
+      10
+    ],
+    "lp": 8.0,
+    "graph": 9,
+    "peak": 16,
+    "lp_error": 0.5,
+    "graph_error": 0.4375
+  },
+  {
+    "index": 123,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      11,
+      9
+    ],
+    "lp": 10.0,
+    "graph": 9,
+    "peak": 10,
+    "lp_error": 0.0,
+    "graph_error": 0.1
+  },
+  {
+    "index": 123,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 9,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.18181818181818182
+  },
+  {
+    "index": 124,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 124,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      11,
+      8
+    ],
+    "lp": 9.5,
+    "graph": 10,
+    "peak": 12,
+    "lp_error": 0.20833333333333334,
+    "graph_error": 0.16666666666666666
+  },
+  {
+    "index": 124,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 10,
+    "lp_error": 0.05,
+    "graph_error": 0.1
+  },
+  {
+    "index": 124,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      9,
+      14
+    ],
+    "lp": 11.5,
+    "graph": 11,
+    "peak": 13,
+    "lp_error": 0.11538461538461539,
+    "graph_error": 0.15384615384615385
+  },
+  {
+    "index": 124,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      10,
+      11
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 11,
+    "lp_error": 0.045454545454545456,
+    "graph_error": 0.0
+  },
+  {
+    "index": 124,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      9,
+      15
+    ],
+    "lp": 12.0,
+    "graph": 11,
+    "peak": 16,
+    "lp_error": 0.25,
+    "graph_error": 0.3125
+  },
+  {
+    "index": 125,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 125,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      7,
+      9
+    ],
+    "lp": 8.0,
+    "graph": 8,
+    "peak": 13,
+    "lp_error": 0.38461538461538464,
+    "graph_error": 0.38461538461538464
+  },
+  {
+    "index": 125,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      8,
+      7
+    ],
+    "lp": 7.5,
+    "graph": 7,
+    "peak": 7,
+    "lp_error": 0.07142857142857142,
+    "graph_error": 0.0
+  },
+  {
+    "index": 125,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      9,
+      8
+    ],
+    "lp": 8.5,
+    "graph": 9,
+    "peak": 9,
+    "lp_error": 0.05555555555555555,
+    "graph_error": 0.0
+  },
+  {
+    "index": 125,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      6,
+      8
+    ],
+    "lp": 7.0,
+    "graph": 7,
+    "peak": 8,
+    "lp_error": 0.125,
+    "graph_error": 0.125
+  },
+  {
+    "index": 125,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      8,
+      9
+    ],
+    "lp": 8.5,
+    "graph": 8,
+    "peak": 10,
+    "lp_error": 0.15,
+    "graph_error": 0.2
+  },
+  {
+    "index": 126,
+    "perm": -1,
+    "n_test": 9,
+    "peak": null
+  },
+  {
+    "index": 126,
+    "perm": 0,
+    "n_test": 9,
+    "onsets": [
+      12,
+      13
+    ],
+    "lp": 12.5,
+    "graph": 14,
+    "peak": 19,
+    "lp_error": 0.34210526315789475,
+    "graph_error": 0.2631578947368421
+  },
+  {
+    "index": 126,
+    "perm": 1,
+    "n_test": 9,
+    "onsets": [
+      16,
+      15
+    ],
+    "lp": 15.5,
+    "graph": 14,
+    "peak": 19,
+    "lp_error": 0.18421052631578946,
+    "graph_error": 0.2631578947368421
+  },
+  {
+    "index": 126,
+    "perm": 2,
+    "n_test": 9,
+    "onsets": [
+      13,
+      11
+    ],
+    "lp": 12.0,
+    "graph": 13,
+    "peak": 13,
+    "lp_error": 0.07692307692307693,
+    "graph_error": 0.0
+  },
+  {
+    "index": 126,
+    "perm": 3,
+    "n_test": 9,
+    "onsets": [
+      12,
+      14
+    ],
+    "lp": 13.0,
+    "graph": 14,
+    "peak": 21,
+    "lp_error": 0.38095238095238093,
+    "graph_error": 0.3333333333333333
+  },
+  {
+    "index": 126,
+    "perm": 4,
+    "n_test": 9,
+    "onsets": [
+      13,
+      14
+    ],
+    "lp": 13.5,
+    "graph": 13,
+    "peak": 15,
+    "lp_error": 0.1,
+    "graph_error": 0.13333333333333333
+  },
+  {
+    "index": 127,
+    "perm": -1,
+    "n_test": 8,
+    "peak": null
+  },
+  {
+    "index": 127,
+    "perm": 0,
+    "n_test": 8,
+    "onsets": [
+      12,
+      10
+    ],
+    "lp": 11.0,
+    "graph": 12,
+    "peak": 17,
+    "lp_error": 0.35294117647058826,
+    "graph_error": 0.29411764705882354
+  },
+  {
+    "index": 127,
+    "perm": 1,
+    "n_test": 8,
+    "onsets": [
+      12,
+      14
+    ],
+    "lp": 13.0,
+    "graph": 12,
+    "peak": 14,
+    "lp_error": 0.07142857142857142,
+    "graph_error": 0.14285714285714285
+  },
+  {
+    "index": 127,
+    "perm": 2,
+    "n_test": 8,
+    "onsets": [
+      14,
+      13
+    ],
+    "lp": 13.5,
+    "graph": 11,
+    "peak": 14,
+    "lp_error": 0.03571428571428571,
+    "graph_error": 0.21428571428571427
+  },
+  {
+    "index": 127,
+    "perm": 3,
+    "n_test": 8,
+    "onsets": [
+      13,
+      9
+    ],
+    "lp": 11.0,
+    "graph": 11,
+    "peak": 21,
+    "lp_error": 0.47619047619047616,
+    "graph_error": 0.47619047619047616
+  },
+  {
+    "index": 127,
+    "perm": 4,
+    "n_test": 8,
+    "onsets": [
+      7,
+      14
+    ],
+    "lp": 10.5,
+    "graph": 11,
+    "peak": 14,
+    "lp_error": 0.25,
+    "graph_error": 0.21428571428571427
+  }
+]

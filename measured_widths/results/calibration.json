@@ -1,0 +1,58 @@
+{
+ "prism_05": {
+  "t": {
+   "const": 9.0,
+   "log": 3.2,
+   "pairs_cal": 0.5,
+   "nodes_cal": 0.3
+  },
+  "peak": {
+   "const": 12.0,
+   "log": 4.25,
+   "pairs_cal": 0.55,
+   "nodes_cal": 0.35
+  }
+ },
+ "prism_15": {
+  "t": {
+   "const": 8.0,
+   "log": 2.6,
+   "pairs_cal": 0.5,
+   "nodes_cal": 0.275
+  },
+  "peak": {
+   "const": 11.0,
+   "log": 4.125,
+   "pairs_cal": 0.6,
+   "nodes_cal": 0.375
+  }
+ },
+ "multi_05": {
+  "t": {
+   "const": 9.0,
+   "log": 2.675,
+   "pairs_cal": 0.375,
+   "nodes_cal": 0.275
+  },
+  "peak": {
+   "const": 1.0,
+   "log": 1.0,
+   "pairs_cal": 1.0,
+   "nodes_cal": 1.0
+  }
+ },
+ "multi_15": {
+  "t": {
+   "const": 10.0,
+   "log": 3.0,
+   "pairs_cal": 0.425,
+   "nodes_cal": 0.325
+  },
+  "peak": {
+   "const": 18.0,
+   "log": 5.35,
+   "pairs_cal": 0.775,
+   "nodes_cal": 0.575
+  }
+ }
+}

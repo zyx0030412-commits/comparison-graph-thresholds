@@ -1,0 +1,63 @@
+{
+ "star_exact_integer_median": 30,
+ "star_exact_grid_median": 32,
+ "max_forecast_cdf_diff": 0.018937783214992066,
+ "quasi_path": [
+  {
+   "log_inverse_lambda": 10.0,
+   "margin": 1.0,
+   "norm": 6.709031877718799,
+   "normalized_norm": 0.67090318777188,
+   "normalized_risk": 0.6830106403535369
+  },
+  {
+   "log_inverse_lambda": 10.0,
+   "margin": 2.0,
+   "norm": 3.9645501857931262,
+   "normalized_norm": 0.7929100371586253,
+   "normalized_risk": 0.8330122390754517
+  },
+  {
+   "log_inverse_lambda": 30.0,
+   "margin": 1.0,
+   "norm": 25.37975387425719,
+   "normalized_norm": 0.845991795808573,
+   "normalized_risk": 0.8470710467326225
+  },
+  {
+   "log_inverse_lambda": 30.0,
+   "margin": 2.0,
+   "norm": 13.357391460189323,
+   "normalized_norm": 0.8904927640126216,
+   "normalized_risk": 0.8945845608727975
+  },
+  {
+   "log_inverse_lambda": 100.0,
+   "margin": 1.0,
+   "norm": 94.06966996133932,
+   "normalized_norm": 0.9406966996133932,
+   "normalized_risk": 0.9407841256172363
+  },
+  {
+   "log_inverse_lambda": 100.0,
+   "margin": 2.0,
+   "norm": 47.72074332278792,
+   "normalized_norm": 0.9544148664557583,
+   "normalized_risk": 0.954759479379563
+  },
+  {
+   "log_inverse_lambda": 300.0,
+   "margin": 1.0,
+   "norm": 292.9337591334654,
+   "normalized_norm": 0.976445863778218,
+   "normalized_risk": 0.9764552226803557
+  },
+  {
+   "log_inverse_lambda": 300.0,
+   "margin": 2.0,
+   "norm": 147.15767409729642,
+   "normalized_norm": 0.9810511606486428,
+   "normalized_risk": 0.981088419784648
+  }
+ ]
+}

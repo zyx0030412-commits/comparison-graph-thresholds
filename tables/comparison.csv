@@ -1,0 +1,599 @@
+table,row,column,entry,paper,replay,comparison
+1,16,Copies,1,16,16,match
+1,16,Theorem 4,1,3.7,3.7,match
+1,16,Theorem 3,1,54.0,54.0,match
+1,16,Constant,1,43.9,43.9,match
+1,16,Rank,1,155.7,155.7,match
+1,64,Copies,1,64,64,match
+1,64,Theorem 4,1,1.0,1.0,match
+1,64,Theorem 3,1,54.7,54.7,match
+1,64,Constant,1,44.2,44.2,match
+1,64,Rank,1,163.4,163.4,match
+1,256,Copies,1,256,256,match
+1,256,Theorem 4,1,0.5,0.5,match
+1,256,Theorem 3,1,54.6,54.6,match
+1,256,Constant,1,44.3,44.3,match
+1,256,Rank,1,164.7,164.7,match
+2,triangle k=0,Strength,1,0,0,match
+2,triangle k=0,Critical ratio,1,0.688,0.688,match
+2,triangle k=0,Median T,1,23,23,match
+2,triangle k=0,Median T,2,88,88,match
+2,triangle k=0,Median T,3,352,352,match
+2,triangle k=0,Theorem 4,1,4.2,4.2,match
+2,triangle k=0,Theorem 4,2,0.1,0.1,match
+2,triangle k=0,Theorem 4,3,0.1,0.1,match
+2,triangle k=0,Theorem 3,1,0.0,0.0,match
+2,triangle k=0,Theorem 3,2,1.1,1.1,match
+2,triangle k=0,Theorem 3,3,0.0,0.0,match
+2,triangle k=0,Constant,1,23.9,23.9,match
+2,triangle k=0,Constant,2,22.7,22.7,match
+2,triangle k=0,Constant,3,23.6,23.6,match
+2,triangle k=0,Rank,1,39.1,39.1,match
+2,triangle k=0,Rank,2,45.5,45.5,match
+2,triangle k=0,Rank,3,45.5,45.5,match
+2,triangle k=0.5,Strength,1,0.5,0.5,match
+2,triangle k=0.5,Critical ratio,1,0.643,0.643,match
+2,triangle k=0.5,Median T,1,21,21,match
+2,triangle k=0.5,Median T,2,83,83,match
+2,triangle k=0.5,Median T,3,329,329,match
+2,triangle k=0.5,Theorem 4,1,2.0,2.0,match
+2,triangle k=0.5,Theorem 4,2,0.8,0.8,match
+2,triangle k=0.5,Theorem 4,3,0.1,0.1,match
+2,triangle k=0.5,Theorem 3,1,4.8,4.8,match
+2,triangle k=0.5,Theorem 3,2,3.6,3.6,match
+2,triangle k=0.5,Theorem 3,3,4.6,4.6,match
+2,triangle k=0.5,Constant,1,9.5,9.5,match
+2,triangle k=0.5,Constant,2,13.3,13.3,match
+2,triangle k=0.5,Constant,3,12.5,12.5,match
+2,triangle k=0.5,Rank,1,52.4,52.4,match
+2,triangle k=0.5,Rank,2,54.2,54.2,match
+2,triangle k=0.5,Rank,3,55.6,55.6,match
+2,triangle k=1,Strength,1,1,1,match
+2,triangle k=1,Critical ratio,1,0.559,0.559,match
+2,triangle k=1,Median T,1,19,19,match
+2,triangle k=1,Median T,2,72,72,match
+2,triangle k=1,Median T,3,288,288,match
+2,triangle k=1,Theorem 4,1,5.8,5.8,match
+2,triangle k=1,Theorem 4,2,0.6,0.6,match
+2,triangle k=1,Theorem 4,3,0.6,0.6,match
+2,triangle k=1,Theorem 3,1,10.5,10.5,match
+2,triangle k=1,Theorem 3,2,15.3,15.3,match
+2,triangle k=1,Theorem 3,3,14.9,14.9,match
+2,triangle k=1,Constant,1,7.9,7.9,match
+2,triangle k=1,Constant,2,5.6,5.6,match
+2,triangle k=1,Constant,3,6.6,6.6,match
+2,triangle k=1,Rank,1,68.4,68.4,match
+2,triangle k=1,Rank,2,77.8,77.8,match
+2,triangle k=1,Rank,3,77.8,77.8,match
+2,triangle k=2,Strength,1,2,2,match
+2,triangle k=2,Critical ratio,1,0.405,0.405,match
+2,triangle k=2,Median T,1,14,14,match
+2,triangle k=2,Median T,2,53,53,match
+2,triangle k=2,Median T,3,209,209,match
+2,triangle k=2,Theorem 4,1,7.5,7.5,match
+2,triangle k=2,Theorem 4,2,2.3,2.3,match
+2,triangle k=2,Theorem 4,3,0.9,0.9,match
+2,triangle k=2,Theorem 3,1,42.9,42.9,match
+2,triangle k=2,Theorem 3,2,49.1,49.1,match
+2,triangle k=2,Theorem 3,3,50.7,50.7,match
+2,triangle k=2,Constant,1,35.7,35.7,match
+2,triangle k=2,Constant,2,35.8,35.8,match
+2,triangle k=2,Constant,3,37.8,37.8,match
+2,triangle k=2,Rank,1,128.6,128.6,match
+2,triangle k=2,Rank,2,141.5,141.5,match
+2,triangle k=2,Rank,3,145.0,145.0,match
+2,triangle k=4,Strength,1,4,4,match
+2,triangle k=4,Critical ratio,1,0.242,0.242,match
+2,triangle k=4,Median T,1,8,8,match
+2,triangle k=4,Median T,2,31,31,match
+2,triangle k=4,Median T,3,126,126,match
+2,triangle k=4,Theorem 4,1,3.1,3.1,match
+2,triangle k=4,Theorem 4,2,0.1,0.1,match
+2,triangle k=4,Theorem 4,3,1.5,1.5,match
+2,triangle k=4,Theorem 3,1,150.0,150.0,match
+2,triangle k=4,Theorem 3,2,148.4,148.4,match
+2,triangle k=4,Theorem 3,3,142.1,142.1,match
+2,triangle k=4,Constant,1,118.8,118.8,match
+2,triangle k=4,Constant,2,119.4,119.4,match
+2,triangle k=4,Constant,3,113.5,113.5,match
+2,triangle k=4,Rank,1,300.0,300.0,match
+2,triangle k=4,Rank,2,312.9,312.9,match
+2,triangle k=4,Rank,3,306.3,306.3,match
+2,double_path k=0,Strength,1,0,0,match
+2,double_path k=0,Critical ratio,1,0.624,0.624,match
+2,double_path k=0,Median T,1,21,21,match
+2,double_path k=0,Median T,2,80,80,match
+2,double_path k=0,Median T,3,320,320,match
+2,double_path k=0,Theorem 4,1,4.9,4.9,match
+2,double_path k=0,Theorem 4,2,0.1,0.1,match
+2,double_path k=0,Theorem 4,3,0.1,0.1,match
+2,double_path k=0,Theorem 3,1,0.0,0.0,match
+2,double_path k=0,Theorem 3,2,1.2,1.2,match
+2,double_path k=0,Theorem 3,3,0.0,0.0,match
+2,double_path k=0,Constant,1,26.2,26.2,match
+2,double_path k=0,Constant,2,23.8,23.8,match
+2,double_path k=0,Constant,3,24.4,24.4,match
+2,double_path k=0,Rank,1,52.4,52.4,match
+2,double_path k=0,Rank,2,60.0,60.0,match
+2,double_path k=0,Rank,3,60.0,60.0,match
+2,double_path k=0.5,Strength,1,0.5,0.5,match
+2,double_path k=0.5,Critical ratio,1,0.587,0.587,match
+2,double_path k=0.5,Median T,1,19,19,match
+2,double_path k=0.5,Median T,2,75,75,match
+2,double_path k=0.5,Median T,3,300,300,match
+2,double_path k=0.5,Theorem 4,1,1.2,1.2,match
+2,double_path k=0.5,Theorem 4,2,0.1,0.1,match
+2,double_path k=0.5,Theorem 4,3,0.1,0.1,match
+2,double_path k=0.5,Theorem 3,1,5.3,5.3,match
+2,double_path k=0.5,Theorem 3,2,4.0,4.0,match
+2,double_path k=0.5,Theorem 3,3,4.0,4.0,match
+2,double_path k=0.5,Constant,1,10.5,10.5,match
+2,double_path k=0.5,Constant,2,13.3,13.3,match
+2,double_path k=0.5,Constant,3,14.3,14.3,match
+2,double_path k=0.5,Rank,1,68.4,68.4,match
+2,double_path k=0.5,Rank,2,70.7,70.7,match
+2,double_path k=0.5,Rank,3,70.7,70.7,match
+2,double_path k=1,Strength,1,1,1,match
+2,double_path k=1,Critical ratio,1,0.504,0.504,match
+2,double_path k=1,Median T,1,17,17,match
+2,double_path k=1,Median T,2,65,65,match
+2,double_path k=1,Median T,3,257,257,match
+2,double_path k=1,Theorem 4,1,5.2,5.2,match
+2,double_path k=1,Theorem 4,2,0.8,0.8,match
+2,double_path k=1,Theorem 4,3,0.3,0.3,match
+2,double_path k=1,Theorem 3,1,11.8,11.8,match
+2,double_path k=1,Theorem 3,2,15.4,15.4,match
+2,double_path k=1,Theorem 3,3,16.0,16.0,match
+2,double_path k=1,Constant,1,8.8,8.8,match
+2,double_path k=1,Constant,2,6.2,6.2,match
+2,double_path k=1,Constant,3,5.8,5.8,match
+2,double_path k=1,Rank,1,88.2,88.2,match
+2,double_path k=1,Rank,2,96.9,96.9,match
+2,double_path k=1,Rank,3,99.2,99.2,match
+2,double_path k=2,Strength,1,2,2,match
+2,double_path k=2,Critical ratio,1,0.358,0.358,match
+2,double_path k=2,Median T,1,12,12,match
+2,double_path k=2,Median T,2,47,47,match
+2,double_path k=2,Median T,3,184,184,match
+2,double_path k=2,Theorem 4,1,4.5,4.5,match
+2,double_path k=2,Theorem 4,2,2.5,2.5,match
+2,double_path k=2,Theorem 4,3,0.3,0.3,match
+2,double_path k=2,Theorem 3,1,50.0,50.0,match
+2,double_path k=2,Theorem 3,2,48.9,48.9,match
+2,double_path k=2,Theorem 3,3,50.5,50.5,match
+2,double_path k=2,Constant,1,41.7,41.7,match
+2,double_path k=2,Constant,2,38.3,38.3,match
+2,double_path k=2,Constant,3,39.7,39.7,match
+2,double_path k=2,Rank,1,166.7,166.7,match
+2,double_path k=2,Rank,2,172.3,172.3,match
+2,double_path k=2,Rank,3,178.3,178.3,match
+2,double_path k=4,Strength,1,4,4,match
+2,double_path k=4,Critical ratio,1,0.213,0.213,match
+2,double_path k=4,Median T,1,7,7,match
+2,double_path k=4,Median T,2,27,27,match
+2,double_path k=4,Median T,3,108,108,match
+2,double_path k=4,Theorem 4,1,2.8,2.8,match
+2,double_path k=4,Theorem 4,2,0.8,0.8,match
+2,double_path k=4,Theorem 4,3,0.8,0.8,match
+2,double_path k=4,Theorem 3,1,142.9,142.9,match
+2,double_path k=4,Theorem 3,2,144.4,144.4,match
+2,double_path k=4,Theorem 3,3,141.7,141.7,match
+2,double_path k=4,Constant,1,121.4,121.4,match
+2,double_path k=4,Constant,2,125.9,125.9,match
+2,double_path k=4,Constant,3,124.1,124.1,match
+2,double_path k=4,Rank,1,357.1,357.1,match
+2,double_path k=4,Rank,2,374.1,374.1,match
+2,double_path k=4,Rank,3,374.1,374.1,match
+2,cycle4 k=0,Strength,1,0,0,match
+2,cycle4 k=0,Critical ratio,1,0.646,0.646,match
+2,cycle4 k=0,Median T,1,31,31,match
+2,cycle4 k=0,Median T,2,124,124,match
+2,cycle4 k=0,Median T,3,497,497,match
+2,cycle4 k=0,Theorem 4,1,0.1,0.1,match
+2,cycle4 k=0,Theorem 4,2,0.1,0.1,match
+2,cycle4 k=0,Theorem 4,3,0.1,0.1,match
+2,cycle4 k=0,Theorem 3,1,3.2,3.2,match
+2,cycle4 k=0,Theorem 3,2,0.8,0.8,match
+2,cycle4 k=0,Theorem 3,3,0.2,0.2,match
+2,cycle4 k=0,Constant,1,22.6,22.6,match
+2,cycle4 k=0,Constant,2,24.2,24.2,match
+2,cycle4 k=0,Constant,3,24.2,24.2,match
+2,cycle4 k=0,Rank,1,54.8,54.8,match
+2,cycle4 k=0,Rank,2,54.8,54.8,match
+2,cycle4 k=0,Rank,3,54.5,54.5,match
+2,cycle4 k=0.5,Strength,1,0.5,0.5,match
+2,cycle4 k=0.5,Critical ratio,1,0.604,0.604,match
+2,cycle4 k=0.5,Median T,1,29,29,match
+2,cycle4 k=0.5,Median T,2,116,116,match
+2,cycle4 k=0.5,Median T,3,464,464,match
+2,cycle4 k=0.5,Theorem 4,1,0.1,0.1,match
+2,cycle4 k=0.5,Theorem 4,2,0.1,0.1,match
+2,cycle4 k=0.5,Theorem 4,3,0.1,0.1,match
+2,cycle4 k=0.5,Theorem 3,1,6.9,6.9,match
+2,cycle4 k=0.5,Theorem 3,2,5.2,5.2,match
+2,cycle4 k=0.5,Theorem 3,3,4.7,4.7,match
+2,cycle4 k=0.5,Constant,1,10.3,10.3,match
+2,cycle4 k=0.5,Constant,2,13.8,13.8,match
+2,cycle4 k=0.5,Constant,3,13.8,13.8,match
+2,cycle4 k=0.5,Rank,1,65.5,65.5,match
+2,cycle4 k=0.5,Rank,2,65.5,65.5,match
+2,cycle4 k=0.5,Rank,3,65.5,65.5,match
+2,cycle4 k=1,Strength,1,1,1,match
+2,cycle4 k=1,Critical ratio,1,0.521,0.521,match
+2,cycle4 k=1,Median T,1,26,26,match
+2,cycle4 k=1,Median T,2,100,100,match
+2,cycle4 k=1,Median T,3,400,400,match
+2,cycle4 k=1,Theorem 4,1,3.9,3.9,match
+2,cycle4 k=1,Theorem 4,2,0.0,0.0,match
+2,cycle4 k=1,Theorem 4,3,0.0,0.0,match
+2,cycle4 k=1,Theorem 3,1,15.4,15.4,match
+2,cycle4 k=1,Theorem 3,2,18.0,18.0,match
+2,cycle4 k=1,Theorem 3,3,17.3,17.3,match
+2,cycle4 k=1,Constant,1,7.7,7.7,match
+2,cycle4 k=1,Constant,2,6.0,6.0,match
+2,cycle4 k=1,Constant,3,5.9,5.9,match
+2,cycle4 k=1,Rank,1,84.6,84.6,match
+2,cycle4 k=1,Rank,2,92.0,92.0,match
+2,cycle4 k=1,Rank,3,92.0,92.0,match
+2,cycle4 k=2,Strength,1,2,2,match
+2,cycle4 k=2,Critical ratio,1,0.377,0.377,match
+2,cycle4 k=2,Median T,1,19,19,match
+2,cycle4 k=2,Median T,2,72,72,match
+2,cycle4 k=2,Median T,3,289,289,match
+2,cycle4 k=2,Theorem 4,1,4.8,4.8,match
+2,cycle4 k=2,Theorem 4,2,0.5,0.5,match
+2,cycle4 k=2,Theorem 4,3,0.1,0.1,match
+2,cycle4 k=2,Theorem 3,1,52.6,52.6,match
+2,cycle4 k=2,Theorem 3,2,56.9,56.9,match
+2,cycle4 k=2,Theorem 3,3,55.4,55.4,match
+2,cycle4 k=2,Constant,1,36.8,36.8,match
+2,cycle4 k=2,Constant,2,38.9,38.9,match
+2,cycle4 k=2,Constant,3,38.4,38.4,match
+2,cycle4 k=2,Rank,1,152.6,152.6,match
+2,cycle4 k=2,Rank,2,166.7,166.7,match
+2,cycle4 k=2,Rank,3,165.7,165.7,match
+2,cycle4 k=4,Strength,1,4,4,match
+2,cycle4 k=4,Critical ratio,1,0.221,0.221,match
+2,cycle4 k=4,Median T,1,11,11,match
+2,cycle4 k=4,Median T,2,44,44,match
+2,cycle4 k=4,Median T,3,172,172,match
+2,cycle4 k=4,Theorem 4,1,3.5,3.5,match
+2,cycle4 k=4,Theorem 4,2,3.5,3.5,match
+2,cycle4 k=4,Theorem 4,3,1.2,1.2,match
+2,cycle4 k=4,Theorem 3,1,154.5,154.5,match
+2,cycle4 k=4,Theorem 3,2,147.7,147.7,match
+2,cycle4 k=4,Theorem 3,3,152.9,152.9,match
+2,cycle4 k=4,Constant,1,118.2,118.2,match
+2,cycle4 k=4,Constant,2,113.6,113.6,match
+2,cycle4 k=4,Constant,3,118.9,118.9,match
+2,cycle4 k=4,Rank,1,336.4,336.4,match
+2,cycle4 k=4,Rank,2,336.4,336.4,match
+2,cycle4 k=4,Rank,3,346.5,346.5,match
+3,rank,Location error,1,0,0,match
+3,rank,Peak,1,72,72,match
+3,rank,Peak,2,72,72,match
+3,rank,Slope,1,70,70,match
+3,rank,Slope,2,72,72,match
+3,Fisher,Location error,1,0,0,match
+3,Fisher,Peak,1,72,72,match
+3,Fisher,Peak,2,72,72,match
+3,Fisher,Slope,1,70,70,match
+3,Fisher,Slope,2,72,72,match
+3,pairs,Location error,1,9.1,9.1,match
+3,pairs,Peak,1,72,72,match
+3,pairs,Peak,2,72,72,match
+3,pairs,Slope,1,48,48,match
+3,pairs,Slope,2,72,72,match
+3,nodes,Location error,1,9.1,9.1,match
+3,nodes,Peak,1,72,72,match
+3,nodes,Peak,2,72,72,match
+3,nodes,Slope,1,48,48,match
+3,nodes,Slope,2,72,72,match
+4,4C3,Rank,1,192,192,match
+4,4C3,PCA 16,1,23.17,23.17,match
+4,4C3,Raw 16,1,12.91,12.91,match
+4,4C3,RP 16,1,10.48,10.48,match
+4,4C3,PCA 64,1,13.55,13.55,match
+4,4C3,Raw 64,1,12.53,12.53,match
+4,4C3,RP 64,1,11.46,11.46,match
+4,C12,Rank,1,264,264,match
+4,C12,PCA 16,1,37.23,37.23,match
+4,C12,Raw 16,1,26.48,26.48,match
+4,C12,RP 16,1,33.81,33.81,match
+4,C12,PCA 64,1,31.34,31.34,match
+4,C12,Raw 64,1,25.73,25.73,match
+4,C12,RP 64,1,21.91,21.91,match
+4,2C6,Rank,1,240,240,match
+4,2C6,PCA 16,1,21.25,21.25,match
+4,2C6,Raw 16,1,16.01,16.01,match
+4,2C6,RP 16,1,20.50,20.50,match
+4,2C6,PCA 64,1,16.01,16.01,match
+4,2C6,Raw 64,1,16.37,16.37,match
+4,2C6,RP 64,1,18.91,18.91,match
+4,C3C9,Rank,1,240,240,match
+4,C3C9,PCA 16,1,17.10,17.10,match
+4,C3C9,Raw 16,1,10.04,10.04,match
+4,C3C9,RP 16,1,21.88,21.88,match
+4,C3C9,PCA 64,1,27.40,27.40,match
+4,C3C9,Raw 64,1,12.14,12.14,match
+4,C3C9,RP 64,1,22.10,22.10,match
+5,smooth tau=0.02,Tau,1,0.02,0.02,match
+5,smooth tau=0.02,Ridge min / median / max,1,0.97,0.97,match
+5,smooth tau=0.02,Ridge min / median / max,2,1.34,1.34,match
+5,smooth tau=0.02,Ridge min / median / max,3,2.57,2.57,match
+5,smooth tau=0.02,Bound loss,1,0.6848,0.6848,match
+5,smooth tau=0.02,Tuned loss,1,0.6835,0.6835,match
+5,smooth tau=0.02,Difference [95% interval],1,+0.0012,+0.0012,match
+5,smooth tau=0.02,Difference [95% interval],2,0.0009,0.0009,match
+5,smooth tau=0.02,Difference [95% interval],3,0.0016,0.0016,match
+5,smooth tau=0.05,Tau,1,0.05,0.05,match
+5,smooth tau=0.05,Ridge min / median / max,1,0.61,0.61,match
+5,smooth tau=0.05,Ridge min / median / max,2,0.85,0.85,match
+5,smooth tau=0.05,Ridge min / median / max,3,1.62,1.62,match
+5,smooth tau=0.05,Bound loss,1,0.6831,0.6831,match
+5,smooth tau=0.05,Tuned loss,1,0.6835,0.6835,match
+5,smooth tau=0.05,Difference [95% interval],1,-0.0004,-0.0004,match
+5,smooth tau=0.05,Difference [95% interval],2,-0.0007,-0.0007,match
+5,smooth tau=0.05,Difference [95% interval],3,0.0000,0.0000,match
+5,hard tau=0.02,Tau,1,0.02,0.02,match
+5,hard tau=0.02,Ridge min / median / max,1,1.61,1.61,match
+5,hard tau=0.02,Ridge min / median / max,2,2.23,2.23,match
+5,hard tau=0.02,Ridge min / median / max,3,4.28,4.28,match
+5,hard tau=0.02,Bound loss,1,0.6836,0.6836,match
+5,hard tau=0.02,Tuned loss,1,0.6807,0.6807,match
+5,hard tau=0.02,Difference [95% interval],1,+0.0029,+0.0029,match
+5,hard tau=0.02,Difference [95% interval],2,0.0024,0.0024,match
+5,hard tau=0.02,Difference [95% interval],3,0.0035,0.0035,match
+5,hard tau=0.05,Tau,1,0.05,0.05,match
+5,hard tau=0.05,Ridge min / median / max,1,1.02,1.02,match
+5,hard tau=0.05,Ridge min / median / max,2,1.41,1.41,match
+5,hard tau=0.05,Ridge min / median / max,3,2.70,2.70,match
+5,hard tau=0.05,Bound loss,1,0.6819,0.6819,match
+5,hard tau=0.05,Tuned loss,1,0.6807,0.6807,match
+5,hard tau=0.05,Difference [95% interval],1,+0.0012,+0.0012,match
+5,hard tau=0.05,Difference [95% interval],2,0.0009,0.0009,match
+5,hard tau=0.05,Difference [95% interval],3,0.0016,0.0016,match
+6,0,Cycle probability,1,0,0,match
+6,0,Forecast,1,15,15,match
+6,0,Observed,1,15,15,match
+6,0,Risk peaks,1,14,14,match
+6,0,Risk peaks,2,16,16,match
+6,0,Constant,1,5,5,match
+6,0,Rank,1,9,9,match
+6,1/4,Cycle probability,1,1,1,match
+6,1/4,Cycle probability,2,4,4,match
+6,1/4,Forecast,1,17,17,match
+6,1/4,Observed,1,17,17,match
+6,1/4,Risk peaks,1,16,16,match
+6,1/4,Risk peaks,2,18,18,match
+6,1/4,Constant,1,3,3,match
+6,1/4,Rank,1,7,7,match
+6,3/4,Cycle probability,1,3,3,match
+6,3/4,Cycle probability,2,4,4,match
+6,3/4,Forecast,1,22,22,match
+6,3/4,Observed,1,22,22,match
+6,3/4,Risk peaks,1,22,22,match
+6,3/4,Risk peaks,2,24,24,match
+6,3/4,Constant,1,2,2,match
+6,3/4,Rank,1,2,2,match
+7,8,Width,1,8,8,match
+7,8,PRISM,1,72,72,match
+7,8,PRISM,2,5.2,5.2,match
+7,8,MultiPref,1,8,8,match
+7,8,MultiPref,2,3.5,3.5,match
+7,16,Width,1,16,16,match
+7,16,PRISM,1,975,975,match
+7,16,PRISM,2,69.8,69.8,match
+7,16,MultiPref,1,27,27,match
+7,16,MultiPref,2,11.9,11.9,match
+7,32,Width,1,32,32,match
+7,32,PRISM,1,1326,1326,match
+7,32,PRISM,2,95.0,95.0,match
+7,32,MultiPref,1,42,42,match
+7,32,MultiPref,2,18.5,18.5,match
+7,64,Width,1,64,64,match
+7,64,PRISM,1,471,471,match
+7,64,PRISM,2,33.7,33.7,match
+7,64,MultiPref,1,65,65,match
+7,64,MultiPref,2,28.6,28.6,match
+8,Users with peak,H 05 pure,1,128,128,match
+8,Users with peak,H 05 residual,1,127,127,match
+8,Users with peak,H 15 pure,1,124,124,match
+8,Users with peak,H 15 residual,1,127,127,match
+8,Users with peak,S 05 pure,1,128,128,match
+8,Users with peak,S 05 residual,1,128,128,match
+8,Users with peak,S 15 pure,1,128,128,match
+8,Users with peak,S 15 residual,1,128,128,match
+8,raw Graph rank,H 05 pure,1,69.2,69.2,match
+8,raw Graph rank,H 05 residual,1,66.7,66.7,match
+8,raw Graph rank,H 15 pure,1,66.7,66.7,match
+8,raw Graph rank,H 15 residual,1,66.7,66.7,match
+8,raw Graph rank,S 05 pure,1,0.0,0.0,match
+8,raw Graph rank,S 05 residual,1,0.0,0.0,match
+8,raw Graph rank,S 15 pure,1,0.0,0.0,match
+8,raw Graph rank,S 15 residual,1,0.0,0.0,match
+8,"raw Fisher, first maximum",H 05 pure,1,69.2,69.2,match
+8,"raw Fisher, first maximum",H 05 residual,1,66.7,66.7,match
+8,"raw Fisher, first maximum",H 15 pure,1,66.7,66.7,match
+8,"raw Fisher, first maximum",H 15 residual,1,66.7,66.7,match
+8,"raw Fisher, first maximum",S 05 pure,1,0.0,0.0,match
+8,"raw Fisher, first maximum",S 05 residual,1,0.0,0.0,match
+8,"raw Fisher, first maximum",S 15 pure,1,0.0,0.0,match
+8,"raw Fisher, first maximum",S 15 residual,1,0.0,0.0,match
+8,raw Pairs,H 05 pure,1,69.2,69.2,match
+8,raw Pairs,H 05 residual,1,66.7,66.7,match
+8,raw Pairs,H 15 pure,1,66.7,66.7,match
+8,raw Pairs,H 15 residual,1,66.7,66.7,match
+8,raw Pairs,S 05 pure,1,50.0,50.0,match
+8,raw Pairs,S 05 residual,1,50.0,50.0,match
+8,raw Pairs,S 15 pure,1,50.0,50.0,match
+8,raw Pairs,S 15 residual,1,50.0,50.0,match
+8,raw Nodes,H 05 pure,1,182.8,182.8,match
+8,raw Nodes,H 05 residual,1,171.4,171.4,match
+8,raw Nodes,H 15 pure,1,166.7,166.7,match
+8,raw Nodes,H 15 residual,1,166.7,166.7,match
+8,raw Nodes,S 05 pure,1,65.2,65.2,match
+8,raw Nodes,S 05 residual,1,65.2,65.2,match
+8,raw Nodes,S 15 pure,1,64.7,64.7,match
+8,raw Nodes,S 15 residual,1,64.7,64.7,match
+8,raw Separability,H 05 pure,1,25.0,25.0,match
+8,raw Separability,H 05 residual,1,26.7,26.7,match
+8,raw Separability,H 15 pure,1,27.9,27.9,match
+8,raw Separability,H 15 residual,1,27.0,27.0,match
+8,raw Separability,S 05 pure,1,--,--,match
+8,raw Separability,S 05 residual,1,--,--,match
+8,raw Separability,S 15 pure,1,--,--,match
+8,raw Separability,S 15 residual,1,--,--,match
+8,cal Graph rank,H 05 pure,1,19.4,19.4,match
+8,cal Graph rank,H 05 residual,1,20.7,20.7,match
+8,cal Graph rank,H 15 pure,1,19.4,19.4,match
+8,cal Graph rank,H 15 residual,1,21.8,21.8,match
+8,cal Graph rank,S 05 pure,1,0.0,0.0,match
+8,cal Graph rank,S 05 residual,1,0.0,0.0,match
+8,cal Graph rank,S 15 pure,1,0.0,0.0,match
+8,cal Graph rank,S 15 residual,1,0.0,0.0,match
+8,"cal Fisher, first maximum",H 05 pure,1,19.4,19.4,match
+8,"cal Fisher, first maximum",H 05 residual,1,20.7,20.7,match
+8,"cal Fisher, first maximum",H 15 pure,1,19.4,19.4,match
+8,"cal Fisher, first maximum",H 15 residual,1,21.8,21.8,match
+8,"cal Fisher, first maximum",S 05 pure,1,0.0,0.0,match
+8,"cal Fisher, first maximum",S 05 residual,1,0.0,0.0,match
+8,"cal Fisher, first maximum",S 15 pure,1,0.0,0.0,match
+8,"cal Fisher, first maximum",S 15 residual,1,0.0,0.0,match
+8,cal Pairs,H 05 pure,1,19.4,19.4,match
+8,cal Pairs,H 05 residual,1,20.7,20.7,match
+8,cal Pairs,H 15 pure,1,19.4,19.4,match
+8,cal Pairs,H 15 residual,1,21.8,21.8,match
+8,cal Pairs,S 05 pure,1,8.5,8.5,match
+8,cal Pairs,S 05 residual,1,8.3,8.3,match
+8,cal Pairs,S 15 pure,1,7.8,7.8,match
+8,cal Pairs,S 15 residual,1,7.7,7.7,match
+8,cal Nodes,H 05 pure,1,19.1,19.1,match
+8,cal Nodes,H 05 residual,1,20.0,20.0,match
+8,cal Nodes,H 15 pure,1,21.1,21.1,match
+8,cal Nodes,H 15 residual,1,22.2,22.2,match
+8,cal Nodes,S 05 pure,1,8.7,8.7,match
+8,cal Nodes,S 05 residual,1,5.6,5.6,match
+8,cal Nodes,S 15 pure,1,4.8,4.8,match
+8,cal Nodes,S 15 residual,1,4.8,4.8,match
+8,cal Separability,H 05 pure,1,20.0,20.0,match
+8,cal Separability,H 05 residual,1,22.2,22.2,match
+8,cal Separability,H 15 pure,1,22.2,22.2,match
+8,cal Separability,H 15 residual,1,21.8,21.8,match
+8,cal Separability,S 05 pure,1,--,--,match
+8,cal Separability,S 05 residual,1,--,--,match
+8,cal Separability,S 15 pure,1,--,--,match
+8,cal Separability,S 15 residual,1,--,--,match
+9,iso,Width 0.5B,1,14.3,14.3,match
+9,iso,Width 1.5B,1,16.0,16.0,match
+9,iso,Peak 0.5B,1,25.0,25.0,match
+9,iso,Peak 1.5B,1,27.9,27.9,match
+9,conditional,Width 0.5B,1,14.3,14.3,match
+9,conditional,Width 1.5B,1,14.8,14.8,match
+9,conditional,Peak 0.5B,1,25.8,25.8,match
+9,conditional,Peak 1.5B,1,29.0,29.0,match
+9,pairs_cal,Width 0.5B,1,14.3,14.3,match
+9,pairs_cal,Width 1.5B,1,16.7,16.7,match
+9,pairs_cal,Peak 0.5B,1,19.4,19.4,match
+9,pairs_cal,Peak 1.5B,1,19.4,19.4,match
+9,nodes_cal,Width 0.5B,1,14.3,14.3,match
+9,nodes_cal,Width 1.5B,1,16.7,16.7,match
+9,nodes_cal,Peak 0.5B,1,19.1,19.1,match
+9,nodes_cal,Peak 1.5B,1,21.1,21.1,match
+9,const,Width 0.5B,1,25.0,25.0,match
+9,const,Width 1.5B,1,27.3,27.3,match
+9,const,Peak 0.5B,1,25.0,25.0,match
+9,const,Peak 1.5B,1,31.3,31.2,different
+9,log,Width 0.5B,1,23.1,23.1,match
+9,log,Width 1.5B,1,20.0,20.0,match
+9,log,Peak 0.5B,1,21.1,21.1,match
+9,log,Peak 1.5B,1,22.9,22.9,match
+9,"Measured T, 1e-6",Width 0.5B,1,--,--,match
+9,"Measured T, 1e-6",Width 1.5B,1,--,--,match
+9,"Measured T, 1e-6",Peak 0.5B,1,9.5,9.5,match
+9,"Measured T, 1e-6",Peak 1.5B,1,10.0,10.0,match
+9,"Measured T, 1e-4",Width 0.5B,1,--,--,match
+9,"Measured T, 1e-4",Width 1.5B,1,--,--,match
+9,"Measured T, 1e-4",Peak 0.5B,1,25.0,25.0,match
+9,"Measured T, 1e-4",Peak 1.5B,1,27.3,27.3,match
+9,"Measured T, 1e-2",Width 0.5B,1,--,--,match
+9,"Measured T, 1e-2",Width 1.5B,1,--,--,match
+9,"Measured T, 1e-2",Peak 0.5B,1,68.6,68.6,match
+9,"Measured T, 1e-2",Peak 1.5B,1,66.7,66.7,match
+10,16,Rank,1,16,16,match
+10,16,Peaks,1,16,16,match
+10,16,Peaks,2,12,12,match
+10,16,Soft rank,1,0.0,0.0,match
+10,16,Pairs,1,50.0,50.0,match
+10,16,Fisher,1,0.0,0.0,match
+10,16,Single rank,1,33.3,33.3,match
+10,16,Width,1,16.7,16.7,match
+10,16,Pairs,1,100.0,100.0,match
+10,18,Rank,1,18,18,match
+10,18,Peaks,1,18,18,match
+10,18,Peaks,2,12,12,match
+10,18,Soft rank,1,0.0,0.0,match
+10,18,Pairs,1,33.3,33.3,match
+10,18,Fisher,1,0.0,0.0,match
+10,18,Single rank,1,50.0,50.0,match
+10,18,Width,1,16.7,16.7,match
+10,18,Pairs,1,100.0,100.0,match
+10,20,Rank,1,20,20,match
+10,20,Peaks,1,18,18,match
+10,20,Peaks,2,12,12,match
+10,20,Soft rank,1,11.1,11.1,match
+10,20,Pairs,1,33.3,33.3,match
+10,20,Fisher,1,11.1,11.1,match
+10,20,Single rank,1,66.7,66.7,match
+10,20,Width,1,0.0,0.0,match
+10,20,Pairs,1,100.0,100.0,match
+10,22,Rank,1,22,22,match
+10,22,Peaks,1,22,22,match
+10,22,Peaks,2,14,14,match
+10,22,Soft rank,1,0.0,0.0,match
+10,22,Pairs,1,9.1,9.1,match
+10,22,Fisher,1,0.0,0.0,match
+10,22,Single rank,1,57.1,57.1,match
+10,22,Width,1,14.3,14.3,match
+10,22,Pairs,1,71.4,71.4,match
+10,24,Rank,1,24,24,match
+10,24,Peaks,1,22,22,match
+10,24,Peaks,2,14,14,match
+10,24,Soft rank,1,9.1,9.1,match
+10,24,Pairs,1,9.1,9.1,match
+10,24,Fisher,1,9.1,9.1,match
+10,24,Single rank,1,71.4,71.4,match
+10,24,Width,1,14.3,14.3,match
+10,24,Pairs,1,71.4,71.4,match
+11,05 soft,Peaks,1,18,18,match
+11,05 soft,Peaks,2,22,22,match
+11,05 soft,Rank,1,10.1,10.1,match
+11,05 soft,Width,1,39.4,39.4,match
+11,05 soft,Pairs,1,21.2,21.2,match
+11,05 soft,Nodes,1,61.6,61.6,match
+11,05 soft,Connectivity,1,59.1,59.1,match
+11,05 soft,Fisher,1,10.1,10.1,match
+11,15 soft,Peaks,1,18,18,match
+11,15 soft,Peaks,2,22,22,match
+11,15 soft,Rank,1,10.1,10.1,match
+11,15 soft,Width,1,39.4,39.4,match
+11,15 soft,Pairs,1,21.2,21.2,match
+11,15 soft,Nodes,1,61.6,61.6,match
+11,15 soft,Connectivity,1,10.1,10.1,match
+11,15 soft,Fisher,1,10.1,10.1,match
+11,05 hard,Peaks,1,12,12,match
+11,05 hard,Peaks,2,14,14,match
+11,05 hard,Rank,1,69.0,69.0,match
+11,05 hard,Width,1,7.1,7.1,match
+11,05 hard,Pairs,1,85.7,85.7,match
+11,05 hard,Nodes,1,147.6,147.6,match
+11,05 hard,Connectivity,1,100.0,100.0,match
+11,05 hard,Fisher,1,69.0,69.0,match
+11,15 hard,Peaks,1,14,14,match
+11,15 hard,Peaks,2,14,14,match
+11,15 hard,Rank,1,57.1,57.1,match
+11,15 hard,Width,1,14.3,14.3,match
+11,15 hard,Pairs,1,71.4,71.4,match
+11,15 hard,Nodes,1,128.6,128.6,match
+11,15 hard,Connectivity,1,64.3,64.3,match
+11,15 hard,Fisher,1,57.1,57.1,match

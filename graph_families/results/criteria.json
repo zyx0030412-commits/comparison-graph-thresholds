@@ -1,0 +1,378 @@
+{
+  "n_fits": 13824,
+  "groups": [
+    {
+      "graph": "K4",
+      "law": "fair",
+      "ridge": 0.0001,
+      "q": 36,
+      "candidate": 32,
+      "peak": 32,
+      "prominences": [
+        [
+          6.756336039736542,
+          6.050689015322764,
+          7.811818547504663
+        ],
+        [
+          4.832043733351908,
+          3.9985151851594036,
+          5.755468578200854
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 32,
+      "obs_full_median": null,
+      "n_recession": 48,
+      "n_full": 0,
+      "pred_weak": 28,
+      "rel_error": 0.125,
+      "q_rel_error": 0.125,
+      "lp_pass": true,
+      "weak_pass": false,
+      "strong_pass": null
+    },
+    {
+      "graph": "K4",
+      "law": "fair",
+      "ridge": 0.01,
+      "q": 36,
+      "candidate": 40,
+      "peak": 40,
+      "prominences": [
+        [
+          0.9407287064937178,
+          0.8592051192319081,
+          1.0234964554060642
+        ],
+        [
+          0.35852877136522854,
+          0.3207281629888189,
+          0.40513618912702754
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 32,
+      "obs_full_median": null,
+      "n_recession": 48,
+      "n_full": 0,
+      "pred_weak": 28,
+      "rel_error": null,
+      "q_rel_error": null,
+      "lp_pass": true,
+      "weak_pass": null,
+      "strong_pass": null
+    },
+    {
+      "graph": "K4",
+      "law": "fair",
+      "ridge": 1.0,
+      "q": 36,
+      "candidate": 92,
+      "peak": null,
+      "prominences": [
+        [
+          0.02632855011350338,
+          0.02505128530337386,
+          0.02844558464473612
+        ],
+        [
+          -0.00026880961842729034,
+          -0.00031734408719469033,
+          -0.00017632727609939725
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 32,
+      "obs_full_median": null,
+      "n_recession": 48,
+      "n_full": 0,
+      "pred_weak": 28,
+      "rel_error": null,
+      "q_rel_error": null,
+      "lp_pass": true,
+      "weak_pass": null,
+      "strong_pass": true
+    },
+    {
+      "graph": "K4",
+      "law": "BT",
+      "ridge": 0.0001,
+      "q": 36,
+      "candidate": 28,
+      "peak": 28,
+      "prominences": [
+        [
+          5.947098725103221,
+          4.64729025238785,
+          6.450246302778593
+        ],
+        [
+          4.1671978990760845,
+          2.5833012626835576,
+          4.64566357213783
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 28,
+      "obs_full_median": null,
+      "n_recession": 48,
+      "n_full": 0,
+      "pred_weak": 28,
+      "rel_error": 0.0,
+      "q_rel_error": 0.2857142857142857,
+      "lp_pass": true,
+      "weak_pass": true,
+      "strong_pass": null
+    },
+    {
+      "graph": "K4",
+      "law": "BT",
+      "ridge": 0.01,
+      "q": 36,
+      "candidate": 40,
+      "peak": 40,
+      "prominences": [
+        [
+          0.8111879802459823,
+          0.7462435861538214,
+          0.847154257510822
+        ],
+        [
+          0.2351600406055242,
+          0.1902830254124137,
+          0.2501735810328435
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 28,
+      "obs_full_median": null,
+      "n_recession": 48,
+      "n_full": 0,
+      "pred_weak": 28,
+      "rel_error": null,
+      "q_rel_error": null,
+      "lp_pass": true,
+      "weak_pass": null,
+      "strong_pass": null
+    },
+    {
+      "graph": "K4",
+      "law": "BT",
+      "ridge": 1.0,
+      "q": 36,
+      "candidate": 92,
+      "peak": null,
+      "prominences": [
+        [
+          0.04347136677311175,
+          0.04183539640809786,
+          0.04690637362253558
+        ],
+        [
+          -0.0010177929854685575,
+          -0.001140595755379059,
+          -0.0005770401824208293
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 28,
+      "obs_full_median": null,
+      "n_recession": 48,
+      "n_full": 0,
+      "pred_weak": 28,
+      "rel_error": null,
+      "q_rel_error": null,
+      "lp_pass": true,
+      "weak_pass": null,
+      "strong_pass": true
+    },
+    {
+      "graph": "star",
+      "law": "fair",
+      "ridge": 0.0001,
+      "q": 60,
+      "candidate": 32,
+      "peak": 32,
+      "prominences": [
+        [
+          12.529029227803328,
+          10.470699581056472,
+          13.592248819528242
+        ],
+        [
+          9.502478322102377,
+          7.183660495205572,
+          10.172543482942336
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 32,
+      "obs_full_median": 32,
+      "n_recession": 48,
+      "n_full": 48,
+      "pred_weak": 32,
+      "rel_error": 0.0,
+      "q_rel_error": 0.875,
+      "lp_pass": true,
+      "weak_pass": true,
+      "strong_pass": null
+    },
+    {
+      "graph": "star",
+      "law": "fair",
+      "ridge": 0.01,
+      "q": 60,
+      "candidate": 48,
+      "peak": 48,
+      "prominences": [
+        [
+          1.6282977256952078,
+          1.6200825908931598,
+          1.657858964828484
+        ],
+        [
+          0.45792056987457264,
+          0.4244295190999745,
+          0.4788909523945746
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 32,
+      "obs_full_median": 32,
+      "n_recession": 48,
+      "n_full": 48,
+      "pred_weak": 32,
+      "rel_error": null,
+      "q_rel_error": null,
+      "lp_pass": true,
+      "weak_pass": null,
+      "strong_pass": null
+    },
+    {
+      "graph": "star",
+      "law": "fair",
+      "ridge": 1.0,
+      "q": 60,
+      "candidate": 92,
+      "peak": null,
+      "prominences": [
+        [
+          0.03924112988197376,
+          0.0376630888026972,
+          0.040161347723084884
+        ],
+        [
+          -0.0006951930112668592,
+          -0.0008772264799519203,
+          -0.0006420092897556628
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 32,
+      "obs_full_median": 32,
+      "n_recession": 48,
+      "n_full": 48,
+      "pred_weak": 32,
+      "rel_error": null,
+      "q_rel_error": null,
+      "lp_pass": true,
+      "weak_pass": null,
+      "strong_pass": true
+    },
+    {
+      "graph": "star",
+      "law": "BT",
+      "ridge": 0.0001,
+      "q": 60,
+      "candidate": 28,
+      "peak": 28,
+      "prominences": [
+        [
+          8.434362187475966,
+          6.824713963986758,
+          9.660196597312051
+        ],
+        [
+          6.22329774162092,
+          4.201845844934057,
+          7.227830500366897
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 28,
+      "obs_full_median": 28,
+      "n_recession": 48,
+      "n_full": 48,
+      "pred_weak": 28,
+      "rel_error": 0.0,
+      "q_rel_error": 1.1428571428571428,
+      "lp_pass": true,
+      "weak_pass": true,
+      "strong_pass": null
+    },
+    {
+      "graph": "star",
+      "law": "BT",
+      "ridge": 0.01,
+      "q": 60,
+      "candidate": 44,
+      "peak": 44,
+      "prominences": [
+        [
+          1.2792437853245917,
+          1.2531588770833713,
+          1.341512684454026
+        ],
+        [
+          0.3181024623824269,
+          0.26499659955568267,
+          0.34742189944424595
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 28,
+      "obs_full_median": 28,
+      "n_recession": 48,
+      "n_full": 48,
+      "pred_weak": 28,
+      "rel_error": null,
+      "q_rel_error": null,
+      "lp_pass": true,
+      "weak_pass": null,
+      "strong_pass": null
+    },
+    {
+      "graph": "star",
+      "law": "BT",
+      "ridge": 1.0,
+      "q": 60,
+      "candidate": 92,
+      "peak": null,
+      "prominences": [
+        [
+          0.05185785328430276,
+          0.05020934811216515,
+          0.05407983665790983
+        ],
+        [
+          -0.0012783746585793843,
+          -0.0017099344560134108,
+          -0.0008885642176652275
+        ]
+      ],
+      "pred_lp": 32,
+      "obs_lp": 28,
+      "obs_full_median": 28,
+      "n_recession": 48,
+      "n_full": 48,
+      "pred_weak": 28,
+      "rel_error": null,
+      "q_rel_error": null,
+      "lp_pass": true,
+      "weak_pass": null,
+      "strong_pass": true
+    }
+  ],
+  "max_gradient": 9.999030997210753e-10
+}

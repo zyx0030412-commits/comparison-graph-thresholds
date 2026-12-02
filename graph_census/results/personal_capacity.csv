@@ -1,0 +1,559 @@
+condition,d,regime,participants,total,fraction
+MultiPref · pooled individual votes,8,above,219,227,0.9647577092511013
+MultiPref · pooled individual votes,8,below,0,227,0.0
+MultiPref · pooled individual votes,8,near,8,227,0.03524229074889868
+MultiPref · pooled individual votes,9,above,217,227,0.9559471365638766
+MultiPref · pooled individual votes,9,below,0,227,0.0
+MultiPref · pooled individual votes,9,near,10,227,0.04405286343612335
+MultiPref · pooled individual votes,10,above,214,227,0.9427312775330396
+MultiPref · pooled individual votes,10,below,0,227,0.0
+MultiPref · pooled individual votes,10,near,13,227,0.05726872246696035
+MultiPref · pooled individual votes,11,above,212,227,0.933920704845815
+MultiPref · pooled individual votes,11,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,11,near,14,227,0.06167400881057269
+MultiPref · pooled individual votes,12,above,208,227,0.9162995594713657
+MultiPref · pooled individual votes,12,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,12,near,18,227,0.07929515418502203
+MultiPref · pooled individual votes,13,above,206,227,0.9074889867841409
+MultiPref · pooled individual votes,13,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,13,near,20,227,0.0881057268722467
+MultiPref · pooled individual votes,14,above,202,227,0.8898678414096917
+MultiPref · pooled individual votes,14,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,14,near,24,227,0.10572687224669604
+MultiPref · pooled individual votes,15,above,201,227,0.8854625550660793
+MultiPref · pooled individual votes,15,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,15,near,25,227,0.11013215859030837
+MultiPref · pooled individual votes,16,above,199,227,0.8766519823788547
+MultiPref · pooled individual votes,16,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,16,near,27,227,0.11894273127753303
+MultiPref · pooled individual votes,17,above,198,227,0.8722466960352423
+MultiPref · pooled individual votes,17,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,17,near,28,227,0.12334801762114538
+MultiPref · pooled individual votes,18,above,198,227,0.8722466960352423
+MultiPref · pooled individual votes,18,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,18,near,28,227,0.12334801762114538
+MultiPref · pooled individual votes,19,above,197,227,0.8678414096916299
+MultiPref · pooled individual votes,19,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,19,near,29,227,0.1277533039647577
+MultiPref · pooled individual votes,20,above,196,227,0.8634361233480177
+MultiPref · pooled individual votes,20,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,20,near,30,227,0.13215859030837004
+MultiPref · pooled individual votes,21,above,194,227,0.8546255506607929
+MultiPref · pooled individual votes,21,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,21,near,32,227,0.14096916299559473
+MultiPref · pooled individual votes,22,above,193,227,0.8502202643171806
+MultiPref · pooled individual votes,22,below,1,227,0.004405286343612335
+MultiPref · pooled individual votes,22,near,33,227,0.14537444933920704
+MultiPref · pooled individual votes,23,above,190,227,0.8370044052863436
+MultiPref · pooled individual votes,23,below,3,227,0.013215859030837005
+MultiPref · pooled individual votes,23,near,34,227,0.14977973568281938
+MultiPref · pooled individual votes,24,above,190,227,0.8370044052863436
+MultiPref · pooled individual votes,24,below,3,227,0.013215859030837005
+MultiPref · pooled individual votes,24,near,34,227,0.14977973568281938
+MultiPref · pooled individual votes,25,above,186,227,0.8193832599118943
+MultiPref · pooled individual votes,25,below,3,227,0.013215859030837005
+MultiPref · pooled individual votes,25,near,38,227,0.16740088105726872
+MultiPref · pooled individual votes,26,above,185,227,0.8149779735682819
+MultiPref · pooled individual votes,26,below,3,227,0.013215859030837005
+MultiPref · pooled individual votes,26,near,39,227,0.17180616740088106
+MultiPref · pooled individual votes,27,above,185,227,0.8149779735682819
+MultiPref · pooled individual votes,27,below,5,227,0.022026431718061675
+MultiPref · pooled individual votes,27,near,37,227,0.16299559471365638
+MultiPref · pooled individual votes,28,above,184,227,0.8105726872246696
+MultiPref · pooled individual votes,28,below,5,227,0.022026431718061675
+MultiPref · pooled individual votes,28,near,38,227,0.16740088105726872
+MultiPref · pooled individual votes,29,above,183,227,0.8061674008810573
+MultiPref · pooled individual votes,29,below,6,227,0.02643171806167401
+MultiPref · pooled individual votes,29,near,38,227,0.16740088105726872
+MultiPref · pooled individual votes,30,above,181,227,0.7973568281938326
+MultiPref · pooled individual votes,30,below,6,227,0.02643171806167401
+MultiPref · pooled individual votes,30,near,40,227,0.1762114537444934
+MultiPref · pooled individual votes,31,above,181,227,0.7973568281938326
+MultiPref · pooled individual votes,31,below,6,227,0.02643171806167401
+MultiPref · pooled individual votes,31,near,40,227,0.1762114537444934
+MultiPref · pooled individual votes,32,above,179,227,0.788546255506608
+MultiPref · pooled individual votes,32,below,6,227,0.02643171806167401
+MultiPref · pooled individual votes,32,near,42,227,0.18502202643171806
+MultiPref · pooled individual votes,33,above,174,227,0.7665198237885462
+MultiPref · pooled individual votes,33,below,8,227,0.03524229074889868
+MultiPref · pooled individual votes,33,near,45,227,0.19823788546255505
+MultiPref · pooled individual votes,34,above,173,227,0.762114537444934
+MultiPref · pooled individual votes,34,below,8,227,0.03524229074889868
+MultiPref · pooled individual votes,34,near,46,227,0.2026431718061674
+MultiPref · pooled individual votes,35,above,172,227,0.7577092511013216
+MultiPref · pooled individual votes,35,below,10,227,0.04405286343612335
+MultiPref · pooled individual votes,35,near,45,227,0.19823788546255505
+MultiPref · pooled individual votes,36,above,172,227,0.7577092511013216
+MultiPref · pooled individual votes,36,below,10,227,0.04405286343612335
+MultiPref · pooled individual votes,36,near,45,227,0.19823788546255505
+MultiPref · pooled individual votes,37,above,172,227,0.7577092511013216
+MultiPref · pooled individual votes,37,below,10,227,0.04405286343612335
+MultiPref · pooled individual votes,37,near,45,227,0.19823788546255505
+MultiPref · pooled individual votes,38,above,170,227,0.748898678414097
+MultiPref · pooled individual votes,38,below,10,227,0.04405286343612335
+MultiPref · pooled individual votes,38,near,47,227,0.20704845814977973
+MultiPref · pooled individual votes,39,above,169,227,0.7444933920704846
+MultiPref · pooled individual votes,39,below,12,227,0.05286343612334802
+MultiPref · pooled individual votes,39,near,46,227,0.2026431718061674
+MultiPref · pooled individual votes,40,above,168,227,0.7400881057268722
+MultiPref · pooled individual votes,40,below,12,227,0.05286343612334802
+MultiPref · pooled individual votes,40,near,47,227,0.20704845814977973
+MultiPref · pooled individual votes,41,above,168,227,0.7400881057268722
+MultiPref · pooled individual votes,41,below,13,227,0.05726872246696035
+MultiPref · pooled individual votes,41,near,46,227,0.2026431718061674
+MultiPref · pooled individual votes,42,above,167,227,0.73568281938326
+MultiPref · pooled individual votes,42,below,13,227,0.05726872246696035
+MultiPref · pooled individual votes,42,near,47,227,0.20704845814977973
+MultiPref · pooled individual votes,43,above,167,227,0.73568281938326
+MultiPref · pooled individual votes,43,below,14,227,0.06167400881057269
+MultiPref · pooled individual votes,43,near,46,227,0.2026431718061674
+MultiPref · pooled individual votes,44,above,165,227,0.7268722466960352
+MultiPref · pooled individual votes,44,below,14,227,0.06167400881057269
+MultiPref · pooled individual votes,44,near,48,227,0.21145374449339208
+MultiPref · pooled individual votes,45,above,164,227,0.7224669603524229
+MultiPref · pooled individual votes,45,below,15,227,0.06607929515418502
+MultiPref · pooled individual votes,45,near,48,227,0.21145374449339208
+MultiPref · pooled individual votes,46,above,164,227,0.7224669603524229
+MultiPref · pooled individual votes,46,below,15,227,0.06607929515418502
+MultiPref · pooled individual votes,46,near,48,227,0.21145374449339208
+MultiPref · pooled individual votes,47,above,163,227,0.7180616740088106
+MultiPref · pooled individual votes,47,below,17,227,0.07488986784140969
+MultiPref · pooled individual votes,47,near,47,227,0.20704845814977973
+MultiPref · pooled individual votes,48,above,163,227,0.7180616740088106
+MultiPref · pooled individual votes,48,below,17,227,0.07488986784140969
+MultiPref · pooled individual votes,48,near,47,227,0.20704845814977973
+MultiPref · pooled individual votes,49,above,161,227,0.7092511013215859
+MultiPref · pooled individual votes,49,below,19,227,0.08370044052863436
+MultiPref · pooled individual votes,49,near,47,227,0.20704845814977973
+MultiPref · pooled individual votes,50,above,158,227,0.6960352422907489
+MultiPref · pooled individual votes,50,below,19,227,0.08370044052863436
+MultiPref · pooled individual votes,50,near,50,227,0.22026431718061673
+MultiPref · pooled individual votes,51,above,157,227,0.6916299559471366
+MultiPref · pooled individual votes,51,below,20,227,0.0881057268722467
+MultiPref · pooled individual votes,51,near,50,227,0.22026431718061673
+MultiPref · pooled individual votes,52,above,153,227,0.6740088105726872
+MultiPref · pooled individual votes,52,below,20,227,0.0881057268722467
+MultiPref · pooled individual votes,52,near,54,227,0.23788546255506607
+MultiPref · pooled individual votes,53,above,150,227,0.6607929515418502
+MultiPref · pooled individual votes,53,below,21,227,0.09251101321585903
+MultiPref · pooled individual votes,53,near,56,227,0.24669603524229075
+MultiPref · pooled individual votes,54,above,150,227,0.6607929515418502
+MultiPref · pooled individual votes,54,below,21,227,0.09251101321585903
+MultiPref · pooled individual votes,54,near,56,227,0.24669603524229075
+MultiPref · pooled individual votes,55,above,147,227,0.6475770925110133
+MultiPref · pooled individual votes,55,below,23,227,0.1013215859030837
+MultiPref · pooled individual votes,55,near,57,227,0.2511013215859031
+MultiPref · pooled individual votes,56,above,145,227,0.6387665198237885
+MultiPref · pooled individual votes,56,below,23,227,0.1013215859030837
+MultiPref · pooled individual votes,56,near,59,227,0.2599118942731278
+MultiPref · pooled individual votes,57,above,144,227,0.6343612334801763
+MultiPref · pooled individual votes,57,below,25,227,0.11013215859030837
+MultiPref · pooled individual votes,57,near,58,227,0.2555066079295154
+MultiPref · pooled individual votes,58,above,143,227,0.6299559471365639
+MultiPref · pooled individual votes,58,below,25,227,0.11013215859030837
+MultiPref · pooled individual votes,58,near,59,227,0.2599118942731278
+MultiPref · pooled individual votes,59,above,142,227,0.6255506607929515
+MultiPref · pooled individual votes,59,below,26,227,0.1145374449339207
+MultiPref · pooled individual votes,59,near,59,227,0.2599118942731278
+MultiPref · pooled individual votes,60,above,142,227,0.6255506607929515
+MultiPref · pooled individual votes,60,below,26,227,0.1145374449339207
+MultiPref · pooled individual votes,60,near,59,227,0.2599118942731278
+MultiPref · pooled individual votes,61,above,141,227,0.6211453744493393
+MultiPref · pooled individual votes,61,below,26,227,0.1145374449339207
+MultiPref · pooled individual votes,61,near,60,227,0.2643171806167401
+MultiPref · pooled individual votes,62,above,138,227,0.6079295154185022
+MultiPref · pooled individual votes,62,below,26,227,0.1145374449339207
+MultiPref · pooled individual votes,62,near,63,227,0.2775330396475771
+MultiPref · pooled individual votes,63,above,137,227,0.6035242290748899
+MultiPref · pooled individual votes,63,below,27,227,0.11894273127753303
+MultiPref · pooled individual votes,63,near,63,227,0.2775330396475771
+MultiPref · pooled individual votes,64,above,135,227,0.5947136563876652
+MultiPref · pooled individual votes,64,below,27,227,0.11894273127753303
+MultiPref · pooled individual votes,64,near,65,227,0.28634361233480177
+MultiPref · pooled individual votes,896,above,0,227,0.0
+MultiPref · pooled individual votes,896,below,219,227,0.9647577092511013
+MultiPref · pooled individual votes,896,near,8,227,0.03524229074889868
+MultiPref · pooled individual votes,1536,above,0,227,0.0
+MultiPref · pooled individual votes,1536,below,225,227,0.9911894273127754
+MultiPref · pooled individual votes,1536,near,2,227,0.00881057268722467
+MultiPref · pooled individual votes,2048,above,0,227,0.0
+MultiPref · pooled individual votes,2048,below,227,227,1.0
+MultiPref · pooled individual votes,2048,near,0,227,0.0
+MultiPref · pooled individual votes,3584,above,0,227,0.0
+MultiPref · pooled individual votes,3584,below,227,227,1.0
+MultiPref · pooled individual votes,3584,near,0,227,0.0
+MultiPref · pooled individual votes,4096,above,0,227,0.0
+MultiPref · pooled individual votes,4096,below,227,227,1.0
+MultiPref · pooled individual votes,4096,near,0,227,0.0
+PRISM · score all-pairs,8,above,1321,1396,0.9462750716332379
+PRISM · score all-pairs,8,below,3,1396,0.002148997134670487
+PRISM · score all-pairs,8,near,72,1396,0.05157593123209169
+PRISM · score all-pairs,9,above,1313,1396,0.9405444126074498
+PRISM · score all-pairs,9,below,7,1396,0.00501432664756447
+PRISM · score all-pairs,9,near,76,1396,0.054441260744985676
+PRISM · score all-pairs,10,above,1301,1396,0.9319484240687679
+PRISM · score all-pairs,10,below,7,1396,0.00501432664756447
+PRISM · score all-pairs,10,near,88,1396,0.06303724928366762
+PRISM · score all-pairs,11,above,1252,1396,0.8968481375358166
+PRISM · score all-pairs,11,below,17,1396,0.012177650429799427
+PRISM · score all-pairs,11,near,127,1396,0.09097421203438395
+PRISM · score all-pairs,12,above,1123,1396,0.8044412607449857
+PRISM · score all-pairs,12,below,17,1396,0.012177650429799427
+PRISM · score all-pairs,12,near,256,1396,0.1833810888252149
+PRISM · score all-pairs,13,above,927,1396,0.6640401146131805
+PRISM · score all-pairs,13,below,20,1396,0.014326647564469915
+PRISM · score all-pairs,13,near,449,1396,0.3216332378223496
+PRISM · score all-pairs,14,above,741,1396,0.5308022922636103
+PRISM · score all-pairs,14,below,20,1396,0.014326647564469915
+PRISM · score all-pairs,14,near,635,1396,0.45487106017191975
+PRISM · score all-pairs,15,above,542,1396,0.38825214899713467
+PRISM · score all-pairs,15,below,23,1396,0.0164756446991404
+PRISM · score all-pairs,15,near,831,1396,0.5952722063037249
+PRISM · score all-pairs,16,above,398,1396,0.2851002865329513
+PRISM · score all-pairs,16,below,23,1396,0.0164756446991404
+PRISM · score all-pairs,16,near,975,1396,0.6984240687679083
+PRISM · score all-pairs,17,above,274,1396,0.19627507163323782
+PRISM · score all-pairs,17,below,27,1396,0.019340974212034383
+PRISM · score all-pairs,17,near,1095,1396,0.7843839541547278
+PRISM · score all-pairs,18,above,191,1396,0.13681948424068768
+PRISM · score all-pairs,18,below,27,1396,0.019340974212034383
+PRISM · score all-pairs,18,near,1178,1396,0.8438395415472779
+PRISM · score all-pairs,19,above,125,1396,0.08954154727793696
+PRISM · score all-pairs,19,below,35,1396,0.025071633237822348
+PRISM · score all-pairs,19,near,1236,1396,0.8853868194842407
+PRISM · score all-pairs,20,above,81,1396,0.058022922636103154
+PRISM · score all-pairs,20,below,35,1396,0.025071633237822348
+PRISM · score all-pairs,20,near,1280,1396,0.9169054441260746
+PRISM · score all-pairs,21,above,49,1396,0.03510028653295129
+PRISM · score all-pairs,21,below,37,1396,0.02650429799426934
+PRISM · score all-pairs,21,near,1310,1396,0.9383954154727794
+PRISM · score all-pairs,22,above,33,1396,0.02363896848137536
+PRISM · score all-pairs,22,below,37,1396,0.02650429799426934
+PRISM · score all-pairs,22,near,1326,1396,0.9498567335243553
+PRISM · score all-pairs,23,above,18,1396,0.012893982808022923
+PRISM · score all-pairs,23,below,41,1396,0.029369627507163324
+PRISM · score all-pairs,23,near,1337,1396,0.9577363896848138
+PRISM · score all-pairs,24,above,8,1396,0.0057306590257879654
+PRISM · score all-pairs,24,below,41,1396,0.029369627507163324
+PRISM · score all-pairs,24,near,1347,1396,0.9648997134670487
+PRISM · score all-pairs,25,above,6,1396,0.004297994269340974
+PRISM · score all-pairs,25,below,49,1396,0.03510028653295129
+PRISM · score all-pairs,25,near,1341,1396,0.9606017191977078
+PRISM · score all-pairs,26,above,4,1396,0.0028653295128939827
+PRISM · score all-pairs,26,below,49,1396,0.03510028653295129
+PRISM · score all-pairs,26,near,1343,1396,0.9620343839541547
+PRISM · score all-pairs,27,above,4,1396,0.0028653295128939827
+PRISM · score all-pairs,27,below,61,1396,0.04369627507163324
+PRISM · score all-pairs,27,near,1331,1396,0.9534383954154728
+PRISM · score all-pairs,28,above,4,1396,0.0028653295128939827
+PRISM · score all-pairs,28,below,61,1396,0.04369627507163324
+PRISM · score all-pairs,28,near,1331,1396,0.9534383954154728
+PRISM · score all-pairs,29,above,3,1396,0.002148997134670487
+PRISM · score all-pairs,29,below,66,1396,0.04727793696275072
+PRISM · score all-pairs,29,near,1327,1396,0.9505730659025788
+PRISM · score all-pairs,30,above,1,1396,0.0007163323782234957
+PRISM · score all-pairs,30,below,66,1396,0.04727793696275072
+PRISM · score all-pairs,30,near,1329,1396,0.9520057306590258
+PRISM · score all-pairs,31,above,1,1396,0.0007163323782234957
+PRISM · score all-pairs,31,below,69,1396,0.0494269340974212
+PRISM · score all-pairs,31,near,1326,1396,0.9498567335243553
+PRISM · score all-pairs,32,above,1,1396,0.0007163323782234957
+PRISM · score all-pairs,32,below,69,1396,0.0494269340974212
+PRISM · score all-pairs,32,near,1326,1396,0.9498567335243553
+PRISM · score all-pairs,33,above,1,1396,0.0007163323782234957
+PRISM · score all-pairs,33,below,75,1396,0.053724928366762174
+PRISM · score all-pairs,33,near,1320,1396,0.9455587392550143
+PRISM · score all-pairs,34,above,1,1396,0.0007163323782234957
+PRISM · score all-pairs,34,below,75,1396,0.053724928366762174
+PRISM · score all-pairs,34,near,1320,1396,0.9455587392550143
+PRISM · score all-pairs,35,above,1,1396,0.0007163323782234957
+PRISM · score all-pairs,35,below,78,1396,0.055873925501432664
+PRISM · score all-pairs,35,near,1317,1396,0.9434097421203438
+PRISM · score all-pairs,36,above,1,1396,0.0007163323782234957
+PRISM · score all-pairs,36,below,78,1396,0.055873925501432664
+PRISM · score all-pairs,36,near,1317,1396,0.9434097421203438
+PRISM · score all-pairs,37,above,1,1396,0.0007163323782234957
+PRISM · score all-pairs,37,below,83,1396,0.05945558739255014
+PRISM · score all-pairs,37,near,1312,1396,0.9398280802292264
+PRISM · score all-pairs,38,above,1,1396,0.0007163323782234957
+PRISM · score all-pairs,38,below,83,1396,0.05945558739255014
+PRISM · score all-pairs,38,near,1312,1396,0.9398280802292264
+PRISM · score all-pairs,39,above,0,1396,0.0
+PRISM · score all-pairs,39,below,85,1396,0.06088825214899714
+PRISM · score all-pairs,39,near,1311,1396,0.9391117478510028
+PRISM · score all-pairs,40,above,0,1396,0.0
+PRISM · score all-pairs,40,below,85,1396,0.06088825214899714
+PRISM · score all-pairs,40,near,1311,1396,0.9391117478510028
+PRISM · score all-pairs,41,above,0,1396,0.0
+PRISM · score all-pairs,41,below,95,1396,0.0680515759312321
+PRISM · score all-pairs,41,near,1301,1396,0.9319484240687679
+PRISM · score all-pairs,42,above,0,1396,0.0
+PRISM · score all-pairs,42,below,95,1396,0.0680515759312321
+PRISM · score all-pairs,42,near,1301,1396,0.9319484240687679
+PRISM · score all-pairs,43,above,0,1396,0.0
+PRISM · score all-pairs,43,below,114,1396,0.08166189111747851
+PRISM · score all-pairs,43,near,1282,1396,0.9183381088825215
+PRISM · score all-pairs,44,above,0,1396,0.0
+PRISM · score all-pairs,44,below,114,1396,0.08166189111747851
+PRISM · score all-pairs,44,near,1282,1396,0.9183381088825215
+PRISM · score all-pairs,45,above,0,1396,0.0
+PRISM · score all-pairs,45,below,144,1396,0.10315186246418338
+PRISM · score all-pairs,45,near,1252,1396,0.8968481375358166
+PRISM · score all-pairs,46,above,0,1396,0.0
+PRISM · score all-pairs,46,below,144,1396,0.10315186246418338
+PRISM · score all-pairs,46,near,1252,1396,0.8968481375358166
+PRISM · score all-pairs,47,above,0,1396,0.0
+PRISM · score all-pairs,47,below,207,1396,0.14828080229226362
+PRISM · score all-pairs,47,near,1189,1396,0.8517191977077364
+PRISM · score all-pairs,48,above,0,1396,0.0
+PRISM · score all-pairs,48,below,207,1396,0.14828080229226362
+PRISM · score all-pairs,48,near,1189,1396,0.8517191977077364
+PRISM · score all-pairs,49,above,0,1396,0.0
+PRISM · score all-pairs,49,below,273,1396,0.19555873925501432
+PRISM · score all-pairs,49,near,1123,1396,0.8044412607449857
+PRISM · score all-pairs,50,above,0,1396,0.0
+PRISM · score all-pairs,50,below,273,1396,0.19555873925501432
+PRISM · score all-pairs,50,near,1123,1396,0.8044412607449857
+PRISM · score all-pairs,51,above,0,1396,0.0
+PRISM · score all-pairs,51,below,378,1396,0.2707736389684814
+PRISM · score all-pairs,51,near,1018,1396,0.7292263610315186
+PRISM · score all-pairs,52,above,0,1396,0.0
+PRISM · score all-pairs,52,below,378,1396,0.2707736389684814
+PRISM · score all-pairs,52,near,1018,1396,0.7292263610315186
+PRISM · score all-pairs,53,above,0,1396,0.0
+PRISM · score all-pairs,53,below,469,1396,0.3359598853868195
+PRISM · score all-pairs,53,near,927,1396,0.6640401146131805
+PRISM · score all-pairs,54,above,0,1396,0.0
+PRISM · score all-pairs,54,below,469,1396,0.3359598853868195
+PRISM · score all-pairs,54,near,927,1396,0.6640401146131805
+PRISM · score all-pairs,55,above,0,1396,0.0
+PRISM · score all-pairs,55,below,559,1396,0.4004297994269341
+PRISM · score all-pairs,55,near,837,1396,0.5995702005730659
+PRISM · score all-pairs,56,above,0,1396,0.0
+PRISM · score all-pairs,56,below,559,1396,0.4004297994269341
+PRISM · score all-pairs,56,near,837,1396,0.5995702005730659
+PRISM · score all-pairs,57,above,0,1396,0.0
+PRISM · score all-pairs,57,below,655,1396,0.4691977077363897
+PRISM · score all-pairs,57,near,741,1396,0.5308022922636103
+PRISM · score all-pairs,58,above,0,1396,0.0
+PRISM · score all-pairs,58,below,655,1396,0.4691977077363897
+PRISM · score all-pairs,58,near,741,1396,0.5308022922636103
+PRISM · score all-pairs,59,above,0,1396,0.0
+PRISM · score all-pairs,59,below,757,1396,0.5422636103151862
+PRISM · score all-pairs,59,near,639,1396,0.4577363896848137
+PRISM · score all-pairs,60,above,0,1396,0.0
+PRISM · score all-pairs,60,below,757,1396,0.5422636103151862
+PRISM · score all-pairs,60,near,639,1396,0.4577363896848137
+PRISM · score all-pairs,61,above,0,1396,0.0
+PRISM · score all-pairs,61,below,854,1396,0.6117478510028653
+PRISM · score all-pairs,61,near,542,1396,0.38825214899713467
+PRISM · score all-pairs,62,above,0,1396,0.0
+PRISM · score all-pairs,62,below,854,1396,0.6117478510028653
+PRISM · score all-pairs,62,near,542,1396,0.38825214899713467
+PRISM · score all-pairs,63,above,0,1396,0.0
+PRISM · score all-pairs,63,below,925,1396,0.6626074498567335
+PRISM · score all-pairs,63,near,471,1396,0.33739255014326647
+PRISM · score all-pairs,64,above,0,1396,0.0
+PRISM · score all-pairs,64,below,925,1396,0.6626074498567335
+PRISM · score all-pairs,64,near,471,1396,0.33739255014326647
+PRISM · score all-pairs,896,above,0,1396,0.0
+PRISM · score all-pairs,896,below,1396,1396,1.0
+PRISM · score all-pairs,896,near,0,1396,0.0
+PRISM · score all-pairs,1536,above,0,1396,0.0
+PRISM · score all-pairs,1536,below,1396,1396,1.0
+PRISM · score all-pairs,1536,near,0,1396,0.0
+PRISM · score all-pairs,2048,above,0,1396,0.0
+PRISM · score all-pairs,2048,below,1396,1396,1.0
+PRISM · score all-pairs,2048,near,0,1396,0.0
+PRISM · score all-pairs,3584,above,0,1396,0.0
+PRISM · score all-pairs,3584,below,1396,1396,1.0
+PRISM · score all-pairs,3584,near,0,1396,0.0
+PRISM · score all-pairs,4096,above,0,1396,0.0
+PRISM · score all-pairs,4096,below,1396,1396,1.0
+PRISM · score all-pairs,4096,near,0,1396,0.0
+PRISM · chosen-vs-rest,8,above,1321,1396,0.9462750716332379
+PRISM · chosen-vs-rest,8,below,3,1396,0.002148997134670487
+PRISM · chosen-vs-rest,8,near,72,1396,0.05157593123209169
+PRISM · chosen-vs-rest,9,above,1313,1396,0.9405444126074498
+PRISM · chosen-vs-rest,9,below,7,1396,0.00501432664756447
+PRISM · chosen-vs-rest,9,near,76,1396,0.054441260744985676
+PRISM · chosen-vs-rest,10,above,1301,1396,0.9319484240687679
+PRISM · chosen-vs-rest,10,below,7,1396,0.00501432664756447
+PRISM · chosen-vs-rest,10,near,88,1396,0.06303724928366762
+PRISM · chosen-vs-rest,11,above,1252,1396,0.8968481375358166
+PRISM · chosen-vs-rest,11,below,17,1396,0.012177650429799427
+PRISM · chosen-vs-rest,11,near,127,1396,0.09097421203438395
+PRISM · chosen-vs-rest,12,above,1123,1396,0.8044412607449857
+PRISM · chosen-vs-rest,12,below,17,1396,0.012177650429799427
+PRISM · chosen-vs-rest,12,near,256,1396,0.1833810888252149
+PRISM · chosen-vs-rest,13,above,927,1396,0.6640401146131805
+PRISM · chosen-vs-rest,13,below,20,1396,0.014326647564469915
+PRISM · chosen-vs-rest,13,near,449,1396,0.3216332378223496
+PRISM · chosen-vs-rest,14,above,741,1396,0.5308022922636103
+PRISM · chosen-vs-rest,14,below,20,1396,0.014326647564469915
+PRISM · chosen-vs-rest,14,near,635,1396,0.45487106017191975
+PRISM · chosen-vs-rest,15,above,542,1396,0.38825214899713467
+PRISM · chosen-vs-rest,15,below,23,1396,0.0164756446991404
+PRISM · chosen-vs-rest,15,near,831,1396,0.5952722063037249
+PRISM · chosen-vs-rest,16,above,398,1396,0.2851002865329513
+PRISM · chosen-vs-rest,16,below,23,1396,0.0164756446991404
+PRISM · chosen-vs-rest,16,near,975,1396,0.6984240687679083
+PRISM · chosen-vs-rest,17,above,274,1396,0.19627507163323782
+PRISM · chosen-vs-rest,17,below,27,1396,0.019340974212034383
+PRISM · chosen-vs-rest,17,near,1095,1396,0.7843839541547278
+PRISM · chosen-vs-rest,18,above,191,1396,0.13681948424068768
+PRISM · chosen-vs-rest,18,below,27,1396,0.019340974212034383
+PRISM · chosen-vs-rest,18,near,1178,1396,0.8438395415472779
+PRISM · chosen-vs-rest,19,above,125,1396,0.08954154727793696
+PRISM · chosen-vs-rest,19,below,35,1396,0.025071633237822348
+PRISM · chosen-vs-rest,19,near,1236,1396,0.8853868194842407
+PRISM · chosen-vs-rest,20,above,81,1396,0.058022922636103154
+PRISM · chosen-vs-rest,20,below,35,1396,0.025071633237822348
+PRISM · chosen-vs-rest,20,near,1280,1396,0.9169054441260746
+PRISM · chosen-vs-rest,21,above,49,1396,0.03510028653295129
+PRISM · chosen-vs-rest,21,below,37,1396,0.02650429799426934
+PRISM · chosen-vs-rest,21,near,1310,1396,0.9383954154727794
+PRISM · chosen-vs-rest,22,above,33,1396,0.02363896848137536
+PRISM · chosen-vs-rest,22,below,37,1396,0.02650429799426934
+PRISM · chosen-vs-rest,22,near,1326,1396,0.9498567335243553
+PRISM · chosen-vs-rest,23,above,18,1396,0.012893982808022923
+PRISM · chosen-vs-rest,23,below,41,1396,0.029369627507163324
+PRISM · chosen-vs-rest,23,near,1337,1396,0.9577363896848138
+PRISM · chosen-vs-rest,24,above,8,1396,0.0057306590257879654
+PRISM · chosen-vs-rest,24,below,41,1396,0.029369627507163324
+PRISM · chosen-vs-rest,24,near,1347,1396,0.9648997134670487
+PRISM · chosen-vs-rest,25,above,6,1396,0.004297994269340974
+PRISM · chosen-vs-rest,25,below,49,1396,0.03510028653295129
+PRISM · chosen-vs-rest,25,near,1341,1396,0.9606017191977078
+PRISM · chosen-vs-rest,26,above,4,1396,0.0028653295128939827
+PRISM · chosen-vs-rest,26,below,49,1396,0.03510028653295129
+PRISM · chosen-vs-rest,26,near,1343,1396,0.9620343839541547
+PRISM · chosen-vs-rest,27,above,4,1396,0.0028653295128939827
+PRISM · chosen-vs-rest,27,below,61,1396,0.04369627507163324
+PRISM · chosen-vs-rest,27,near,1331,1396,0.9534383954154728
+PRISM · chosen-vs-rest,28,above,4,1396,0.0028653295128939827
+PRISM · chosen-vs-rest,28,below,61,1396,0.04369627507163324
+PRISM · chosen-vs-rest,28,near,1331,1396,0.9534383954154728
+PRISM · chosen-vs-rest,29,above,3,1396,0.002148997134670487
+PRISM · chosen-vs-rest,29,below,66,1396,0.04727793696275072
+PRISM · chosen-vs-rest,29,near,1327,1396,0.9505730659025788
+PRISM · chosen-vs-rest,30,above,1,1396,0.0007163323782234957
+PRISM · chosen-vs-rest,30,below,66,1396,0.04727793696275072
+PRISM · chosen-vs-rest,30,near,1329,1396,0.9520057306590258
+PRISM · chosen-vs-rest,31,above,1,1396,0.0007163323782234957
+PRISM · chosen-vs-rest,31,below,69,1396,0.0494269340974212
+PRISM · chosen-vs-rest,31,near,1326,1396,0.9498567335243553
+PRISM · chosen-vs-rest,32,above,1,1396,0.0007163323782234957
+PRISM · chosen-vs-rest,32,below,69,1396,0.0494269340974212
+PRISM · chosen-vs-rest,32,near,1326,1396,0.9498567335243553
+PRISM · chosen-vs-rest,33,above,1,1396,0.0007163323782234957
+PRISM · chosen-vs-rest,33,below,75,1396,0.053724928366762174
+PRISM · chosen-vs-rest,33,near,1320,1396,0.9455587392550143
+PRISM · chosen-vs-rest,34,above,1,1396,0.0007163323782234957
+PRISM · chosen-vs-rest,34,below,75,1396,0.053724928366762174
+PRISM · chosen-vs-rest,34,near,1320,1396,0.9455587392550143
+PRISM · chosen-vs-rest,35,above,1,1396,0.0007163323782234957
+PRISM · chosen-vs-rest,35,below,78,1396,0.055873925501432664
+PRISM · chosen-vs-rest,35,near,1317,1396,0.9434097421203438
+PRISM · chosen-vs-rest,36,above,1,1396,0.0007163323782234957
+PRISM · chosen-vs-rest,36,below,78,1396,0.055873925501432664
+PRISM · chosen-vs-rest,36,near,1317,1396,0.9434097421203438
+PRISM · chosen-vs-rest,37,above,1,1396,0.0007163323782234957
+PRISM · chosen-vs-rest,37,below,83,1396,0.05945558739255014
+PRISM · chosen-vs-rest,37,near,1312,1396,0.9398280802292264
+PRISM · chosen-vs-rest,38,above,1,1396,0.0007163323782234957
+PRISM · chosen-vs-rest,38,below,83,1396,0.05945558739255014
+PRISM · chosen-vs-rest,38,near,1312,1396,0.9398280802292264
+PRISM · chosen-vs-rest,39,above,0,1396,0.0
+PRISM · chosen-vs-rest,39,below,85,1396,0.06088825214899714
+PRISM · chosen-vs-rest,39,near,1311,1396,0.9391117478510028
+PRISM · chosen-vs-rest,40,above,0,1396,0.0
+PRISM · chosen-vs-rest,40,below,85,1396,0.06088825214899714
+PRISM · chosen-vs-rest,40,near,1311,1396,0.9391117478510028
+PRISM · chosen-vs-rest,41,above,0,1396,0.0
+PRISM · chosen-vs-rest,41,below,95,1396,0.0680515759312321
+PRISM · chosen-vs-rest,41,near,1301,1396,0.9319484240687679
+PRISM · chosen-vs-rest,42,above,0,1396,0.0
+PRISM · chosen-vs-rest,42,below,95,1396,0.0680515759312321
+PRISM · chosen-vs-rest,42,near,1301,1396,0.9319484240687679
+PRISM · chosen-vs-rest,43,above,0,1396,0.0
+PRISM · chosen-vs-rest,43,below,114,1396,0.08166189111747851
+PRISM · chosen-vs-rest,43,near,1282,1396,0.9183381088825215
+PRISM · chosen-vs-rest,44,above,0,1396,0.0
+PRISM · chosen-vs-rest,44,below,114,1396,0.08166189111747851
+PRISM · chosen-vs-rest,44,near,1282,1396,0.9183381088825215
+PRISM · chosen-vs-rest,45,above,0,1396,0.0
+PRISM · chosen-vs-rest,45,below,144,1396,0.10315186246418338
+PRISM · chosen-vs-rest,45,near,1252,1396,0.8968481375358166
+PRISM · chosen-vs-rest,46,above,0,1396,0.0
+PRISM · chosen-vs-rest,46,below,144,1396,0.10315186246418338
+PRISM · chosen-vs-rest,46,near,1252,1396,0.8968481375358166
+PRISM · chosen-vs-rest,47,above,0,1396,0.0
+PRISM · chosen-vs-rest,47,below,207,1396,0.14828080229226362
+PRISM · chosen-vs-rest,47,near,1189,1396,0.8517191977077364
+PRISM · chosen-vs-rest,48,above,0,1396,0.0
+PRISM · chosen-vs-rest,48,below,207,1396,0.14828080229226362
+PRISM · chosen-vs-rest,48,near,1189,1396,0.8517191977077364
+PRISM · chosen-vs-rest,49,above,0,1396,0.0
+PRISM · chosen-vs-rest,49,below,273,1396,0.19555873925501432
+PRISM · chosen-vs-rest,49,near,1123,1396,0.8044412607449857
+PRISM · chosen-vs-rest,50,above,0,1396,0.0
+PRISM · chosen-vs-rest,50,below,273,1396,0.19555873925501432
+PRISM · chosen-vs-rest,50,near,1123,1396,0.8044412607449857
+PRISM · chosen-vs-rest,51,above,0,1396,0.0
+PRISM · chosen-vs-rest,51,below,378,1396,0.2707736389684814
+PRISM · chosen-vs-rest,51,near,1018,1396,0.7292263610315186
+PRISM · chosen-vs-rest,52,above,0,1396,0.0
+PRISM · chosen-vs-rest,52,below,378,1396,0.2707736389684814
+PRISM · chosen-vs-rest,52,near,1018,1396,0.7292263610315186
+PRISM · chosen-vs-rest,53,above,0,1396,0.0
+PRISM · chosen-vs-rest,53,below,469,1396,0.3359598853868195
+PRISM · chosen-vs-rest,53,near,927,1396,0.6640401146131805
+PRISM · chosen-vs-rest,54,above,0,1396,0.0
+PRISM · chosen-vs-rest,54,below,469,1396,0.3359598853868195
+PRISM · chosen-vs-rest,54,near,927,1396,0.6640401146131805
+PRISM · chosen-vs-rest,55,above,0,1396,0.0
+PRISM · chosen-vs-rest,55,below,559,1396,0.4004297994269341
+PRISM · chosen-vs-rest,55,near,837,1396,0.5995702005730659
+PRISM · chosen-vs-rest,56,above,0,1396,0.0
+PRISM · chosen-vs-rest,56,below,559,1396,0.4004297994269341
+PRISM · chosen-vs-rest,56,near,837,1396,0.5995702005730659
+PRISM · chosen-vs-rest,57,above,0,1396,0.0
+PRISM · chosen-vs-rest,57,below,655,1396,0.4691977077363897
+PRISM · chosen-vs-rest,57,near,741,1396,0.5308022922636103
+PRISM · chosen-vs-rest,58,above,0,1396,0.0
+PRISM · chosen-vs-rest,58,below,655,1396,0.4691977077363897
+PRISM · chosen-vs-rest,58,near,741,1396,0.5308022922636103
+PRISM · chosen-vs-rest,59,above,0,1396,0.0
+PRISM · chosen-vs-rest,59,below,757,1396,0.5422636103151862
+PRISM · chosen-vs-rest,59,near,639,1396,0.4577363896848137
+PRISM · chosen-vs-rest,60,above,0,1396,0.0
+PRISM · chosen-vs-rest,60,below,757,1396,0.5422636103151862
+PRISM · chosen-vs-rest,60,near,639,1396,0.4577363896848137
+PRISM · chosen-vs-rest,61,above,0,1396,0.0
+PRISM · chosen-vs-rest,61,below,854,1396,0.6117478510028653
+PRISM · chosen-vs-rest,61,near,542,1396,0.38825214899713467
+PRISM · chosen-vs-rest,62,above,0,1396,0.0
+PRISM · chosen-vs-rest,62,below,854,1396,0.6117478510028653
+PRISM · chosen-vs-rest,62,near,542,1396,0.38825214899713467
+PRISM · chosen-vs-rest,63,above,0,1396,0.0
+PRISM · chosen-vs-rest,63,below,925,1396,0.6626074498567335
+PRISM · chosen-vs-rest,63,near,471,1396,0.33739255014326647
+PRISM · chosen-vs-rest,64,above,0,1396,0.0
+PRISM · chosen-vs-rest,64,below,925,1396,0.6626074498567335
+PRISM · chosen-vs-rest,64,near,471,1396,0.33739255014326647
+PRISM · chosen-vs-rest,896,above,0,1396,0.0
+PRISM · chosen-vs-rest,896,below,1396,1396,1.0
+PRISM · chosen-vs-rest,896,near,0,1396,0.0
+PRISM · chosen-vs-rest,1536,above,0,1396,0.0
+PRISM · chosen-vs-rest,1536,below,1396,1396,1.0
+PRISM · chosen-vs-rest,1536,near,0,1396,0.0
+PRISM · chosen-vs-rest,2048,above,0,1396,0.0
+PRISM · chosen-vs-rest,2048,below,1396,1396,1.0
+PRISM · chosen-vs-rest,2048,near,0,1396,0.0
+PRISM · chosen-vs-rest,3584,above,0,1396,0.0
+PRISM · chosen-vs-rest,3584,below,1396,1396,1.0
+PRISM · chosen-vs-rest,3584,near,0,1396,0.0
+PRISM · chosen-vs-rest,4096,above,0,1396,0.0
+PRISM · chosen-vs-rest,4096,below,1396,1396,1.0
+PRISM · chosen-vs-rest,4096,near,0,1396,0.0

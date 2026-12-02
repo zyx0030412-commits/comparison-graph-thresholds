@@ -1,0 +1,15 @@
+{
+  "attempts": [],
+  "files": [
+    {
+      "bytes": 19580984,
+      "name": "data/train-00000-of-00001.parquet",
+      "path": "data/multi/data/train-00000-of-00001.parquet",
+      "sha256": "14dfd204e4e25e426a49904e738e1edd5269bc5fcd5fc3b2b9344864c3569d87",
+      "via": "benchmark B cache"
+    }
+  ],
+  "repo": "%61%6C%6C%65%6E%61%69/multipref",
+  "revision": "12910233a0238a997ebe425656e9dfed7b0ff031",
+  "status": "complete"
+}

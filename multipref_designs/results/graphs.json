@@ -1,0 +1,77 @@
+[
+  {
+    "q": 16,
+    "pairs": 24,
+    "nodes": 32,
+    "active_nodes": 24,
+    "components": 16,
+    "reach": 0.5,
+    "degree_hist": [
+      8,
+      0,
+      24,
+      0
+    ],
+    "motifs": "TTTTTTTT"
+  },
+  {
+    "q": 18,
+    "pairs": 24,
+    "nodes": 32,
+    "active_nodes": 32,
+    "components": 14,
+    "reach": 0.5,
+    "degree_hist": [
+      0,
+      24,
+      0,
+      8
+    ],
+    "motifs": "MMMKMMMK"
+  },
+  {
+    "q": 20,
+    "pairs": 24,
+    "nodes": 32,
+    "active_nodes": 32,
+    "components": 12,
+    "reach": 0.6666666666666666,
+    "degree_hist": [
+      0,
+      16,
+      16,
+      0
+    ],
+    "motifs": "MCMCMCMC"
+  },
+  {
+    "q": 22,
+    "pairs": 24,
+    "nodes": 32,
+    "active_nodes": 32,
+    "components": 10,
+    "reach": 0.8333333333333334,
+    "degree_hist": [
+      0,
+      16,
+      16,
+      0
+    ],
+    "motifs": "MCPPMCPP"
+  },
+  {
+    "q": 24,
+    "pairs": 24,
+    "nodes": 32,
+    "active_nodes": 32,
+    "components": 8,
+    "reach": 1.0,
+    "degree_hist": [
+      0,
+      16,
+      16,
+      0
+    ],
+    "motifs": "PPPPPPPP"
+  }
+]

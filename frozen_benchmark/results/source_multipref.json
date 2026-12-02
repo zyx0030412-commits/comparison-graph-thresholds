@@ -1,0 +1,9 @@
+{
+ "repo": "%61%6C%6C%65%6E%61%69/multipref",
+ "revision": "12910233a0238a997ebe425656e9dfed7b0ff031",
+ "sha256": {
+  "MultiPref-Train.jsonl": "027072c52e39300c55ebc34265dda5ef2cfb1682edbc22b1a7d978c94776aaca",
+  "README.md": "0b1b1fb91a2039a3a19c82cd257888ce8d3e37129c4c57d2cf911ab230e735c2",
+  "data/train-00000-of-00001.parquet": "14dfd204e4e25e426a49904e738e1edd5269bc5fcd5fc3b2b9344864c3569d87"
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-22T15:53:08.471674+00:00",
+  "human": {
+    "prompts": 5323,
+    "n": 18687,
+    "m": 10459,
+    "c": 8228,
+    "q": 10459,
+    "cycles": 0,
+    "anyshared": 2231,
+    "cyclic_prompts": 0,
+    "both_shared": 0,
+    "eligible_edges": 0,
+    "eligible_prompts": 0,
+    "topology_hist": {
+      "n3_m2_q2": 2231,
+      "n4_m2_q2": 2905,
+      "n2_m1_q1": 187
+    }
+  },
+  "human_input": {
+    "rows": 10461,
+    "raw_votes": 41844,
+    "ties": 10997,
+    "self_or_empty": 2,
+    "unique_raters": 227,
+    "unique_comparison_ids": 10459
+  },
+  "uf_native384": {
+    "prompts": 320,
+    "n": 1280,
+    "m": 1920,
+    "c": 320,
+    "q": 960,
+    "cycles": 960,
+    "anyshared": 320,
+    "cyclic_prompts": 320,
+    "both_shared": 1920,
+    "eligible_edges": 1802,
+    "eligible_prompts": 319,
+    "topology_hist": {
+      "n4_m6_q3": 320
+    }
+  }
+}

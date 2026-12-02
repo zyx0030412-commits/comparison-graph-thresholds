@@ -1,0 +1,4098 @@
+[
+  {
+    "u": "058664a3b65d83a555d1398ddd22d83bb450c6ec36d1d2f64e06e0ab84ea8a3a",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 5,
+    "nll32": 3.690190267301267,
+    "acc32": 0.375
+  },
+  {
+    "u": "058664a3b65d83a555d1398ddd22d83bb450c6ec36d1d2f64e06e0ab84ea8a3a",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 5,
+    "nll32": 3.5772919211965126,
+    "acc32": 0.375
+  },
+  {
+    "u": "058664a3b65d83a555d1398ddd22d83bb450c6ec36d1d2f64e06e0ab84ea8a3a",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 5,
+    "nll32": 0.7154471705060261,
+    "acc32": 0.5
+  },
+  {
+    "u": "058664a3b65d83a555d1398ddd22d83bb450c6ec36d1d2f64e06e0ab84ea8a3a",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 4,
+    "nll32": 0.6806445361481734,
+    "acc32": 0.625
+  },
+  {
+    "u": "05a2d646766a78672b9ab8c18f75129ad4e792eab7ab798b781ec33c7f04ce9a",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 11,
+    "nll32": 2.273628996200199,
+    "acc32": 0.6875
+  },
+  {
+    "u": "05a2d646766a78672b9ab8c18f75129ad4e792eab7ab798b781ec33c7f04ce9a",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 11,
+    "nll32": 2.1655104846082076,
+    "acc32": 0.6875
+  },
+  {
+    "u": "05a2d646766a78672b9ab8c18f75129ad4e792eab7ab798b781ec33c7f04ce9a",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 1.3558227001220227,
+    "acc32": 0.75
+  },
+  {
+    "u": "05a2d646766a78672b9ab8c18f75129ad4e792eab7ab798b781ec33c7f04ce9a",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 1.2383922036675121,
+    "acc32": 0.625
+  },
+  {
+    "u": "05b654d921ff2cafdb6b92025a95357ac69e85fe9b3f001ae2b1b5d793c23b44",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 3.2203554163555856,
+    "acc32": 0.5
+  },
+  {
+    "u": "05b654d921ff2cafdb6b92025a95357ac69e85fe9b3f001ae2b1b5d793c23b44",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 3.1426447317078052,
+    "acc32": 0.5
+  },
+  {
+    "u": "05b654d921ff2cafdb6b92025a95357ac69e85fe9b3f001ae2b1b5d793c23b44",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 1.05752774400201,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "05b654d921ff2cafdb6b92025a95357ac69e85fe9b3f001ae2b1b5d793c23b44",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 1.0254004763377569,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "05b9a4d9dcf5e1add3c39699a395013955e7f07965297fdc0f0f57855798a5c7",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 2.9308816615632374,
+    "acc32": 0.46153846153846156
+  },
+  {
+    "u": "05b9a4d9dcf5e1add3c39699a395013955e7f07965297fdc0f0f57855798a5c7",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 2.9175571206613187,
+    "acc32": 0.46153846153846156
+  },
+  {
+    "u": "05b9a4d9dcf5e1add3c39699a395013955e7f07965297fdc0f0f57855798a5c7",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 24,
+    "nll32": 0.7241634125277485,
+    "acc32": 0.5384615384615385
+  },
+  {
+    "u": "05b9a4d9dcf5e1add3c39699a395013955e7f07965297fdc0f0f57855798a5c7",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 24,
+    "nll32": 0.7449532158677015,
+    "acc32": 0.5
+  },
+  {
+    "u": "05bd82d5cb9e5c0fcd5be253d48f581bfc3a03426f74634e04af2b1c088a6ada",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 8,
+    "nll32": 1.6259628954164542,
+    "acc32": 0.5
+  },
+  {
+    "u": "05bd82d5cb9e5c0fcd5be253d48f581bfc3a03426f74634e04af2b1c088a6ada",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 8,
+    "nll32": 1.479118503627627,
+    "acc32": 0.5
+  },
+  {
+    "u": "05bd82d5cb9e5c0fcd5be253d48f581bfc3a03426f74634e04af2b1c088a6ada",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 0.7102211280787412,
+    "acc32": 0.6666666666666667
+  },
+  {
+    "u": "05bd82d5cb9e5c0fcd5be253d48f581bfc3a03426f74634e04af2b1c088a6ada",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 14,
+    "nll32": 0.6530304451696751,
+    "acc32": 0.75
+  },
+  {
+    "u": "0620bf6938ac7123d62fcc871ab6a2c1413017ff521f5e3799a587e103608d70",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 8,
+    "nll32": 1.8484409882423005,
+    "acc32": 0.46153846153846156
+  },
+  {
+    "u": "0620bf6938ac7123d62fcc871ab6a2c1413017ff521f5e3799a587e103608d70",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 8,
+    "nll32": 1.7495997807250088,
+    "acc32": 0.5
+  },
+  {
+    "u": "0620bf6938ac7123d62fcc871ab6a2c1413017ff521f5e3799a587e103608d70",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 1.1006272297229274,
+    "acc32": 0.576923076923077
+  },
+  {
+    "u": "0620bf6938ac7123d62fcc871ab6a2c1413017ff521f5e3799a587e103608d70",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 1.0657568928314332,
+    "acc32": 0.576923076923077
+  },
+  {
+    "u": "06460ee322d97abc40c4c8fa6095859ef2fb1bf2e5f7f88537700dce6c0e8c2e",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 4.665084386197666,
+    "acc32": 0.42857142857142855
+  },
+  {
+    "u": "06460ee322d97abc40c4c8fa6095859ef2fb1bf2e5f7f88537700dce6c0e8c2e",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 4.748149180819862,
+    "acc32": 0.3571428571428571
+  },
+  {
+    "u": "06460ee322d97abc40c4c8fa6095859ef2fb1bf2e5f7f88537700dce6c0e8c2e",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 1.186785735074268,
+    "acc32": 0.5
+  },
+  {
+    "u": "06460ee322d97abc40c4c8fa6095859ef2fb1bf2e5f7f88537700dce6c0e8c2e",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 20,
+    "nll32": 1.168908257097292,
+    "acc32": 0.5
+  },
+  {
+    "u": "070c3072656e3ad269bdda2526135f8a12da503f8bdcc85fe20f666adb6abd4b",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 1.4058715347630266,
+    "acc32": 0.7222222222222222
+  },
+  {
+    "u": "070c3072656e3ad269bdda2526135f8a12da503f8bdcc85fe20f666adb6abd4b",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 1.440077916679461,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "070c3072656e3ad269bdda2526135f8a12da503f8bdcc85fe20f666adb6abd4b",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 0.9618253878442301,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "070c3072656e3ad269bdda2526135f8a12da503f8bdcc85fe20f666adb6abd4b",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 0.9583057219143525,
+    "acc32": 0.6111111111111112
+  },
+  {
+    "u": "0804385c27546a0de683eb86df0847252d628bfa29b350bd2819a946c6c3f725",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 5.078813946207328,
+    "acc32": 0.5
+  },
+  {
+    "u": "0804385c27546a0de683eb86df0847252d628bfa29b350bd2819a946c6c3f725",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 5.148752930636501,
+    "acc32": 0.5
+  },
+  {
+    "u": "0804385c27546a0de683eb86df0847252d628bfa29b350bd2819a946c6c3f725",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 32,
+    "nll32": 4.6371880315374705,
+    "acc32": 0.34615384615384615
+  },
+  {
+    "u": "0804385c27546a0de683eb86df0847252d628bfa29b350bd2819a946c6c3f725",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 32,
+    "nll32": 4.637187999745571,
+    "acc32": 0.34615384615384615
+  },
+  {
+    "u": "0841981423e2f0ca5fa689c2f7346bfe47a777818e5a05f1d3b4e923635d0b19",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 7,
+    "nll32": 3.9935593609508118,
+    "acc32": 0.41666666666666663
+  },
+  {
+    "u": "0841981423e2f0ca5fa689c2f7346bfe47a777818e5a05f1d3b4e923635d0b19",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 4.073960019679878,
+    "acc32": 0.41666666666666663
+  },
+  {
+    "u": "0841981423e2f0ca5fa689c2f7346bfe47a777818e5a05f1d3b4e923635d0b19",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 2.32256592433007,
+    "acc32": 0.33333333333333337
+  },
+  {
+    "u": "0841981423e2f0ca5fa689c2f7346bfe47a777818e5a05f1d3b4e923635d0b19",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 20,
+    "nll32": 2.41735601296853,
+    "acc32": 0.33333333333333337
+  },
+  {
+    "u": "0844a12ead747a9b22bb6f613c16a01650a0183d81ef52d24b960d6e2447c4c9",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 7,
+    "nll32": 1.2902348547198275,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "0844a12ead747a9b22bb6f613c16a01650a0183d81ef52d24b960d6e2447c4c9",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 7,
+    "nll32": 1.2830972457943561,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "0844a12ead747a9b22bb6f613c16a01650a0183d81ef52d24b960d6e2447c4c9",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 0.7467949247287303,
+    "acc32": 0.5
+  },
+  {
+    "u": "0844a12ead747a9b22bb6f613c16a01650a0183d81ef52d24b960d6e2447c4c9",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 0.7305422299901041,
+    "acc32": 0.5
+  },
+  {
+    "u": "08b62f20a90111f1bb153aed1a643263ebe5c5c29fb23634c7028a7b2839da50",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 2.7866108958609397,
+    "acc32": 0.375
+  },
+  {
+    "u": "08b62f20a90111f1bb153aed1a643263ebe5c5c29fb23634c7028a7b2839da50",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 2.8101892904826586,
+    "acc32": 0.3125
+  },
+  {
+    "u": "08b62f20a90111f1bb153aed1a643263ebe5c5c29fb23634c7028a7b2839da50",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 0.9019678922943817,
+    "acc32": 0.5625
+  },
+  {
+    "u": "08b62f20a90111f1bb153aed1a643263ebe5c5c29fb23634c7028a7b2839da50",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 0.9070528027347275,
+    "acc32": 0.5625
+  },
+  {
+    "u": "08fdef1fa3d9de8779ce85523ff4555a54278a801fd484f988ca5a4b3c557bc5",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 1.7305090427547316,
+    "acc32": 0.6666666666666667
+  },
+  {
+    "u": "08fdef1fa3d9de8779ce85523ff4555a54278a801fd484f988ca5a4b3c557bc5",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 1.7153068543848289,
+    "acc32": 0.6666666666666667
+  },
+  {
+    "u": "08fdef1fa3d9de8779ce85523ff4555a54278a801fd484f988ca5a4b3c557bc5",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 1.5206841257102295,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "08fdef1fa3d9de8779ce85523ff4555a54278a801fd484f988ca5a4b3c557bc5",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 20,
+    "nll32": 1.5687098387517888,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "0906940646f38e6e00d499ce857dd39208e65f3181f9eb25d7bdd695ad251e26",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 5,
+    "nll32": 0.5900014690946271,
+    "acc32": 0.75
+  },
+  {
+    "u": "0906940646f38e6e00d499ce857dd39208e65f3181f9eb25d7bdd695ad251e26",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 5,
+    "nll32": 0.516648418384996,
+    "acc32": 0.75
+  },
+  {
+    "u": "0906940646f38e6e00d499ce857dd39208e65f3181f9eb25d7bdd695ad251e26",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 1.8892757303506675,
+    "acc32": 0.375
+  },
+  {
+    "u": "0906940646f38e6e00d499ce857dd39208e65f3181f9eb25d7bdd695ad251e26",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 1.8341172966298374,
+    "acc32": 0.375
+  },
+  {
+    "u": "092cb2418f440f37d329029a3ba33afbda1401da18d45dcf1447cfec61219148",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 2.3563454064185274,
+    "acc32": 0.5
+  },
+  {
+    "u": "092cb2418f440f37d329029a3ba33afbda1401da18d45dcf1447cfec61219148",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 2.3269258205671184,
+    "acc32": 0.5
+  },
+  {
+    "u": "092cb2418f440f37d329029a3ba33afbda1401da18d45dcf1447cfec61219148",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 24,
+    "nll32": 0.6954676991570858,
+    "acc32": 0.5833333333333334
+  },
+  {
+    "u": "092cb2418f440f37d329029a3ba33afbda1401da18d45dcf1447cfec61219148",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 24,
+    "nll32": 0.7041377911466994,
+    "acc32": 0.5833333333333334
+  },
+  {
+    "u": "094257f314bd7675d1d0eebe596716ea914ce183b7ec24cd375e175ad60e5927",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 2.7031188124907093,
+    "acc32": 0.5769230769230769
+  },
+  {
+    "u": "094257f314bd7675d1d0eebe596716ea914ce183b7ec24cd375e175ad60e5927",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 2.7019505864381728,
+    "acc32": 0.5384615384615384
+  },
+  {
+    "u": "094257f314bd7675d1d0eebe596716ea914ce183b7ec24cd375e175ad60e5927",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 31,
+    "nll32": 1.3955579583729454,
+    "acc32": 0.42307692307692313
+  },
+  {
+    "u": "094257f314bd7675d1d0eebe596716ea914ce183b7ec24cd375e175ad60e5927",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 31,
+    "nll32": 1.387466723136526,
+    "acc32": 0.38461538461538464
+  },
+  {
+    "u": "09590e7ce433790dbbb82147f3cb98c565da281506971586623a4c00f31a1265",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 7,
+    "nll32": 1.21426360787519,
+    "acc32": 0.6923076923076923
+  },
+  {
+    "u": "09590e7ce433790dbbb82147f3cb98c565da281506971586623a4c00f31a1265",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 7,
+    "nll32": 1.2157040267303967,
+    "acc32": 0.7307692307692308
+  },
+  {
+    "u": "09590e7ce433790dbbb82147f3cb98c565da281506971586623a4c00f31a1265",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 2.0548297693103117,
+    "acc32": 0.5384615384615384
+  },
+  {
+    "u": "09590e7ce433790dbbb82147f3cb98c565da281506971586623a4c00f31a1265",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 1.995859540104425,
+    "acc32": 0.5384615384615384
+  },
+  {
+    "u": "0959dc03031231e52f26486da599cb6dbd71f63fc579d575070abb8c45e1399b",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 11,
+    "nll32": 1.2739423370644811,
+    "acc32": 0.6875
+  },
+  {
+    "u": "0959dc03031231e52f26486da599cb6dbd71f63fc579d575070abb8c45e1399b",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 11,
+    "nll32": 1.2262723376420872,
+    "acc32": 0.6875
+  },
+  {
+    "u": "0959dc03031231e52f26486da599cb6dbd71f63fc579d575070abb8c45e1399b",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 0.5819255552532795,
+    "acc32": 0.6875
+  },
+  {
+    "u": "0959dc03031231e52f26486da599cb6dbd71f63fc579d575070abb8c45e1399b",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 0.5712525482646116,
+    "acc32": 0.75
+  },
+  {
+    "u": "099da79c828a1a15e1759892d3c9c4d93b496ee0b9122d4450a0da6c5d67082a",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 2.477984056055197,
+    "acc32": 0.46153846153846156
+  },
+  {
+    "u": "099da79c828a1a15e1759892d3c9c4d93b496ee0b9122d4450a0da6c5d67082a",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 14,
+    "nll32": 2.5144156912052233,
+    "acc32": 0.46153846153846156
+  },
+  {
+    "u": "099da79c828a1a15e1759892d3c9c4d93b496ee0b9122d4450a0da6c5d67082a",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 23,
+    "nll32": 1.0305389343316067,
+    "acc32": 0.5384615384615384
+  },
+  {
+    "u": "099da79c828a1a15e1759892d3c9c4d93b496ee0b9122d4450a0da6c5d67082a",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 23,
+    "nll32": 1.0438470659820123,
+    "acc32": 0.46153846153846156
+  },
+  {
+    "u": "09aae8d7dce80762ec534245f656d5c2a45f766d54f99abea0557cfbd050ea5d",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 4.132314643794112,
+    "acc32": 0.4375
+  },
+  {
+    "u": "09aae8d7dce80762ec534245f656d5c2a45f766d54f99abea0557cfbd050ea5d",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 4.113904909899125,
+    "acc32": 0.46875
+  },
+  {
+    "u": "09aae8d7dce80762ec534245f656d5c2a45f766d54f99abea0557cfbd050ea5d",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 25,
+    "nll32": 1.2733040552273804,
+    "acc32": 0.4375
+  },
+  {
+    "u": "09aae8d7dce80762ec534245f656d5c2a45f766d54f99abea0557cfbd050ea5d",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 25,
+    "nll32": 1.2694525533261323,
+    "acc32": 0.40625
+  },
+  {
+    "u": "09aeef2cd5941da06e3c5f1adbaa98308c99fe479894cd95d3378a48d5052a15",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 2.3000836820843182,
+    "acc32": 0.5
+  },
+  {
+    "u": "09aeef2cd5941da06e3c5f1adbaa98308c99fe479894cd95d3378a48d5052a15",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 13,
+    "nll32": 2.28786768019942,
+    "acc32": 0.5714285714285714
+  },
+  {
+    "u": "09aeef2cd5941da06e3c5f1adbaa98308c99fe479894cd95d3378a48d5052a15",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 0.6934586202578221,
+    "acc32": 0.6428571428571428
+  },
+  {
+    "u": "09aeef2cd5941da06e3c5f1adbaa98308c99fe479894cd95d3378a48d5052a15",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 20,
+    "nll32": 0.732251520655507,
+    "acc32": 0.6428571428571428
+  },
+  {
+    "u": "09b96cd55f50ef534472d809fe900b0c6e54aa0a2f0ee31758c0bc8ffcaca03e",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 3.1811782102786688,
+    "acc32": 0.44999999999999996
+  },
+  {
+    "u": "09b96cd55f50ef534472d809fe900b0c6e54aa0a2f0ee31758c0bc8ffcaca03e",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 3.0992563104260147,
+    "acc32": 0.44999999999999996
+  },
+  {
+    "u": "09b96cd55f50ef534472d809fe900b0c6e54aa0a2f0ee31758c0bc8ffcaca03e",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 25,
+    "nll32": 1.269121205713788,
+    "acc32": 0.55
+  },
+  {
+    "u": "09b96cd55f50ef534472d809fe900b0c6e54aa0a2f0ee31758c0bc8ffcaca03e",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 25,
+    "nll32": 1.219182759873183,
+    "acc32": 0.55
+  },
+  {
+    "u": "09c4b5dfafb4f35fc805cfca3bb95a4442126f41de270713ad0c44c319031005",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 1.580027286156748,
+    "acc32": 0.5833333333333333
+  },
+  {
+    "u": "09c4b5dfafb4f35fc805cfca3bb95a4442126f41de270713ad0c44c319031005",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 1.5432248121341052,
+    "acc32": 0.5833333333333333
+  },
+  {
+    "u": "09c4b5dfafb4f35fc805cfca3bb95a4442126f41de270713ad0c44c319031005",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.6075016574892823,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "09c4b5dfafb4f35fc805cfca3bb95a4442126f41de270713ad0c44c319031005",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.5896418288673804,
+    "acc32": 0.5833333333333334
+  },
+  {
+    "u": "09ffb0d157a81bed93b67f11dae31681dd51e32118cbdf8a637df58b81e9e0f3",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 3.479091577209705,
+    "acc32": 0.5
+  },
+  {
+    "u": "09ffb0d157a81bed93b67f11dae31681dd51e32118cbdf8a637df58b81e9e0f3",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 3.3845680967639264,
+    "acc32": 0.5
+  },
+  {
+    "u": "09ffb0d157a81bed93b67f11dae31681dd51e32118cbdf8a637df58b81e9e0f3",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 0.8222486801508779,
+    "acc32": 0.5714285714285714
+  },
+  {
+    "u": "09ffb0d157a81bed93b67f11dae31681dd51e32118cbdf8a637df58b81e9e0f3",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 0.7457599671852742,
+    "acc32": 0.6428571428571428
+  },
+  {
+    "u": "0a0059a48a803f38885eeb6521fd132f767d81c39de09823fbeeb4bbe125b5d0",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 2.307623162219993,
+    "acc32": 0.5
+  },
+  {
+    "u": "0a0059a48a803f38885eeb6521fd132f767d81c39de09823fbeeb4bbe125b5d0",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 14,
+    "nll32": 2.3458721610184314,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "0a0059a48a803f38885eeb6521fd132f767d81c39de09823fbeeb4bbe125b5d0",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 1.5945985713954056,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "0a0059a48a803f38885eeb6521fd132f767d81c39de09823fbeeb4bbe125b5d0",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 1.6194644945631524,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "0a17b745c09354ddfcb5bbd044b03d023c2da3cd891059a811bf02121330d0ae",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 0.8509144707372615,
+    "acc32": 0.6875
+  },
+  {
+    "u": "0a17b745c09354ddfcb5bbd044b03d023c2da3cd891059a811bf02121330d0ae",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 0.7421087070141521,
+    "acc32": 0.75
+  },
+  {
+    "u": "0a17b745c09354ddfcb5bbd044b03d023c2da3cd891059a811bf02121330d0ae",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.6103645255082418,
+    "acc32": 0.75
+  },
+  {
+    "u": "0a17b745c09354ddfcb5bbd044b03d023c2da3cd891059a811bf02121330d0ae",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.5940129911500683,
+    "acc32": 0.8125
+  },
+  {
+    "u": "0aaaf5bd5b8e25981c4a2c806eb8eb46c485dd7d8416f09dd9528de33cbf95f5",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 3.1882651071569654,
+    "acc32": 0.5
+  },
+  {
+    "u": "0aaaf5bd5b8e25981c4a2c806eb8eb46c485dd7d8416f09dd9528de33cbf95f5",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 3.0907592702988707,
+    "acc32": 0.5
+  },
+  {
+    "u": "0aaaf5bd5b8e25981c4a2c806eb8eb46c485dd7d8416f09dd9528de33cbf95f5",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 32,
+    "nll32": 5.240065005808442,
+    "acc32": 0.4473684210526315
+  },
+  {
+    "u": "0aaaf5bd5b8e25981c4a2c806eb8eb46c485dd7d8416f09dd9528de33cbf95f5",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 32,
+    "nll32": 5.24006500587665,
+    "acc32": 0.4473684210526315
+  },
+  {
+    "u": "0aceddbf99bd216f3d2bf820bbd8536a7a0ad0a1dbdcb14d03ef88b065aa9d24",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 8,
+    "nll32": 2.8123534517200217,
+    "acc32": 0.53125
+  },
+  {
+    "u": "0aceddbf99bd216f3d2bf820bbd8536a7a0ad0a1dbdcb14d03ef88b065aa9d24",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 8,
+    "nll32": 2.8308827552719933,
+    "acc32": 0.53125
+  },
+  {
+    "u": "0aceddbf99bd216f3d2bf820bbd8536a7a0ad0a1dbdcb14d03ef88b065aa9d24",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 27,
+    "nll32": 1.5986612480750997,
+    "acc32": 0.5
+  },
+  {
+    "u": "0aceddbf99bd216f3d2bf820bbd8536a7a0ad0a1dbdcb14d03ef88b065aa9d24",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 27,
+    "nll32": 1.6002598614448673,
+    "acc32": 0.5
+  },
+  {
+    "u": "0b068e83079d70353f28925b9f4102d751aa132f3a64b2678320e1d57fce8c40",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 1.8033429033161503,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "0b068e83079d70353f28925b9f4102d751aa132f3a64b2678320e1d57fce8c40",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 1.8633393108894147,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "0b068e83079d70353f28925b9f4102d751aa132f3a64b2678320e1d57fce8c40",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 0.8331859128015169,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "0b068e83079d70353f28925b9f4102d751aa132f3a64b2678320e1d57fce8c40",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 13,
+    "nll32": 0.8251579693567938,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "0b304feb28d4f630c911c87c7a21022ee3b153ecde3c399e26e9e39081de638d",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 2.9085512809201317,
+    "acc32": 0.6
+  },
+  {
+    "u": "0b304feb28d4f630c911c87c7a21022ee3b153ecde3c399e26e9e39081de638d",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 2.857507701409487,
+    "acc32": 0.55
+  },
+  {
+    "u": "0b304feb28d4f630c911c87c7a21022ee3b153ecde3c399e26e9e39081de638d",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.8391106351983739,
+    "acc32": 0.6499999999999999
+  },
+  {
+    "u": "0b304feb28d4f630c911c87c7a21022ee3b153ecde3c399e26e9e39081de638d",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 0.8372270460587501,
+    "acc32": 0.6499999999999999
+  },
+  {
+    "u": "0b4f614f2b3feca552d51975d942aacea3ca859db49596224f00d1774b69110b",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 8,
+    "nll32": 0.7122156117460372,
+    "acc32": 0.6875
+  },
+  {
+    "u": "0b4f614f2b3feca552d51975d942aacea3ca859db49596224f00d1774b69110b",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 8,
+    "nll32": 0.45969681025027154,
+    "acc32": 0.75
+  },
+  {
+    "u": "0b4f614f2b3feca552d51975d942aacea3ca859db49596224f00d1774b69110b",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 15,
+    "nll32": 0.9089883773942413,
+    "acc32": 0.25
+  },
+  {
+    "u": "0b4f614f2b3feca552d51975d942aacea3ca859db49596224f00d1774b69110b",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 0.8861777670793883,
+    "acc32": 0.25
+  },
+  {
+    "u": "0b6e7779444acf201c44cbebc25c50a734659d65f5e874121c1692da96ffe8ca",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 2.0673504644592438,
+    "acc32": 0.6923076923076923
+  },
+  {
+    "u": "0b6e7779444acf201c44cbebc25c50a734659d65f5e874121c1692da96ffe8ca",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 2.0951322555816647,
+    "acc32": 0.6923076923076923
+  },
+  {
+    "u": "0b6e7779444acf201c44cbebc25c50a734659d65f5e874121c1692da96ffe8ca",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 25,
+    "nll32": 2.3936287661677498,
+    "acc32": 0.42307692307692313
+  },
+  {
+    "u": "0b6e7779444acf201c44cbebc25c50a734659d65f5e874121c1692da96ffe8ca",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 25,
+    "nll32": 2.3541713175222627,
+    "acc32": 0.42307692307692313
+  },
+  {
+    "u": "0b8b01bff1a65fb6050ccf356a46fca7ea77e98ec6981e344701c8782e75d893",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 4.427489563326177,
+    "acc32": 0.5333333333333333
+  },
+  {
+    "u": "0b8b01bff1a65fb6050ccf356a46fca7ea77e98ec6981e344701c8782e75d893",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 4.456109634216365,
+    "acc32": 0.5333333333333333
+  },
+  {
+    "u": "0b8b01bff1a65fb6050ccf356a46fca7ea77e98ec6981e344701c8782e75d893",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 25,
+    "nll32": 0.8404836917173969,
+    "acc32": 0.5
+  },
+  {
+    "u": "0b8b01bff1a65fb6050ccf356a46fca7ea77e98ec6981e344701c8782e75d893",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 22,
+    "nll32": 0.8678885508103678,
+    "acc32": 0.43333333333333335
+  },
+  {
+    "u": "0b8e49555402e007f7f060a95c0316935272e6bc765df1c3d5129b1825edf554",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 2.609139466928323,
+    "acc32": 0.6818181818181819
+  },
+  {
+    "u": "0b8e49555402e007f7f060a95c0316935272e6bc765df1c3d5129b1825edf554",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 13,
+    "nll32": 2.5400868615658125,
+    "acc32": 0.6818181818181819
+  },
+  {
+    "u": "0b8e49555402e007f7f060a95c0316935272e6bc765df1c3d5129b1825edf554",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 26,
+    "nll32": 1.2955745729566983,
+    "acc32": 0.5909090909090909
+  },
+  {
+    "u": "0b8e49555402e007f7f060a95c0316935272e6bc765df1c3d5129b1825edf554",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 26,
+    "nll32": 1.2470651271283586,
+    "acc32": 0.5909090909090909
+  },
+  {
+    "u": "0bae482c11cb06a31f23d91ecf2c8739360315454612859d90508c1638e79444",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 2.1674571292704203,
+    "acc32": 0.4375
+  },
+  {
+    "u": "0bae482c11cb06a31f23d91ecf2c8739360315454612859d90508c1638e79444",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 14,
+    "nll32": 2.3135216875726416,
+    "acc32": 0.4375
+  },
+  {
+    "u": "0bae482c11cb06a31f23d91ecf2c8739360315454612859d90508c1638e79444",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 0.5864262797412745,
+    "acc32": 0.625
+  },
+  {
+    "u": "0bae482c11cb06a31f23d91ecf2c8739360315454612859d90508c1638e79444",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 0.5920725523376311,
+    "acc32": 0.5625
+  },
+  {
+    "u": "0bb4426e29f156b8dd5134432758825835ae73c6287c0ff19396f136a3c511f0",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 0.5127465378995371,
+    "acc32": 0.75
+  },
+  {
+    "u": "0bb4426e29f156b8dd5134432758825835ae73c6287c0ff19396f136a3c511f0",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 0.4883898465011889,
+    "acc32": 0.75
+  },
+  {
+    "u": "0bb4426e29f156b8dd5134432758825835ae73c6287c0ff19396f136a3c511f0",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 0.45654890955945193,
+    "acc32": 0.8125
+  },
+  {
+    "u": "0bb4426e29f156b8dd5134432758825835ae73c6287c0ff19396f136a3c511f0",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 0.47550319658671986,
+    "acc32": 0.8125
+  },
+  {
+    "u": "0bea59b3e5d4665a3da6587e5e0dd73b6c6cb9f6209823977c9ac52eeeb808dc",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 7,
+    "nll32": 6.658898104258865,
+    "acc32": 0.4
+  },
+  {
+    "u": "0bea59b3e5d4665a3da6587e5e0dd73b6c6cb9f6209823977c9ac52eeeb808dc",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 7,
+    "nll32": 6.666380987574679,
+    "acc32": 0.4
+  },
+  {
+    "u": "0bea59b3e5d4665a3da6587e5e0dd73b6c6cb9f6209823977c9ac52eeeb808dc",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 2.4000556906872212,
+    "acc32": 0.3
+  },
+  {
+    "u": "0bea59b3e5d4665a3da6587e5e0dd73b6c6cb9f6209823977c9ac52eeeb808dc",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 2.4249845591248693,
+    "acc32": 0.3
+  },
+  {
+    "u": "0c189673407f6263f7dd1d4260cbbe28044373325756a477fab07d0320af3422",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 11,
+    "nll32": 1.7010198607932794,
+    "acc32": 0.6666666666666667
+  },
+  {
+    "u": "0c189673407f6263f7dd1d4260cbbe28044373325756a477fab07d0320af3422",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 11,
+    "nll32": 1.7494649456877351,
+    "acc32": 0.6666666666666667
+  },
+  {
+    "u": "0c189673407f6263f7dd1d4260cbbe28044373325756a477fab07d0320af3422",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.6769126000024648,
+    "acc32": 0.7222222222222222
+  },
+  {
+    "u": "0c189673407f6263f7dd1d4260cbbe28044373325756a477fab07d0320af3422",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.6739763914698865,
+    "acc32": 0.7222222222222222
+  },
+  {
+    "u": "0c1e42ba2e7e9ba43c639ac4ecdca0615d1b7881aa5a25a109a1af290e5c5cc2",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 4.898482690528574,
+    "acc32": 0.5
+  },
+  {
+    "u": "0c1e42ba2e7e9ba43c639ac4ecdca0615d1b7881aa5a25a109a1af290e5c5cc2",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 4.813212705686579,
+    "acc32": 0.5
+  },
+  {
+    "u": "0c1e42ba2e7e9ba43c639ac4ecdca0615d1b7881aa5a25a109a1af290e5c5cc2",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 1.0028469878294999,
+    "acc32": 0.5625
+  },
+  {
+    "u": "0c1e42ba2e7e9ba43c639ac4ecdca0615d1b7881aa5a25a109a1af290e5c5cc2",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 0.937863878485858,
+    "acc32": 0.6875
+  },
+  {
+    "u": "0c62d358cfbd2ffa1e79d3c865d37d9707d78d62d7e3705f47a9a866e12a029a",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 3.7216848152457516,
+    "acc32": 0.4
+  },
+  {
+    "u": "0c62d358cfbd2ffa1e79d3c865d37d9707d78d62d7e3705f47a9a866e12a029a",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 14,
+    "nll32": 3.722028821104325,
+    "acc32": 0.44999999999999996
+  },
+  {
+    "u": "0c62d358cfbd2ffa1e79d3c865d37d9707d78d62d7e3705f47a9a866e12a029a",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 22,
+    "nll32": 0.9292237863952266,
+    "acc32": 0.6499999999999999
+  },
+  {
+    "u": "0c62d358cfbd2ffa1e79d3c865d37d9707d78d62d7e3705f47a9a866e12a029a",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 22,
+    "nll32": 0.9162222076525295,
+    "acc32": 0.6499999999999999
+  },
+  {
+    "u": "0c84c483b304a53dc1a9dbac608428e518ac948b2411fea28d1c2f90fa8cec22",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 2.078816938297501,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "0c84c483b304a53dc1a9dbac608428e518ac948b2411fea28d1c2f90fa8cec22",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 1.9967441465320315,
+    "acc32": 0.6111111111111112
+  },
+  {
+    "u": "0c84c483b304a53dc1a9dbac608428e518ac948b2411fea28d1c2f90fa8cec22",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 1.1733137849258026,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "0c84c483b304a53dc1a9dbac608428e518ac948b2411fea28d1c2f90fa8cec22",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 1.1019436703714995,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "0cd1be81b072efac4b40380d7d122972abed5a0c1479ff809b2fb8bfad68e57b",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 80,
+    "nll32": 1.125381503122219,
+    "acc32": 0.4
+  },
+  {
+    "u": "0cd1be81b072efac4b40380d7d122972abed5a0c1479ff809b2fb8bfad68e57b",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 80,
+    "nll32": 0.9868689121184231,
+    "acc32": 0.4
+  },
+  {
+    "u": "0cd1be81b072efac4b40380d7d122972abed5a0c1479ff809b2fb8bfad68e57b",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 0.732097107811243,
+    "acc32": 0.4
+  },
+  {
+    "u": "0cd1be81b072efac4b40380d7d122972abed5a0c1479ff809b2fb8bfad68e57b",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 0.6647073390337845,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d07e4ece14aab87b4738afe5b1957815f40cc1c0d8746575d8132be52b0dad8",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 8,
+    "nll32": 2.9675802962002833,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d07e4ece14aab87b4738afe5b1957815f40cc1c0d8746575d8132be52b0dad8",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 8,
+    "nll32": 2.906673825062513,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d07e4ece14aab87b4738afe5b1957815f40cc1c0d8746575d8132be52b0dad8",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.8822096508190904,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d07e4ece14aab87b4738afe5b1957815f40cc1c0d8746575d8132be52b0dad8",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.8930451250107215,
+    "acc32": 0.42857142857142855
+  },
+  {
+    "u": "0d0e3c37b5d039f3a527cd1dc1947e104eb2536c067c883c9f7b0396f898bfb8",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 7,
+    "nll32": 3.3496874025110053,
+    "acc32": 0.3125
+  },
+  {
+    "u": "0d0e3c37b5d039f3a527cd1dc1947e104eb2536c067c883c9f7b0396f898bfb8",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 7,
+    "nll32": 3.3420217577278613,
+    "acc32": 0.3125
+  },
+  {
+    "u": "0d0e3c37b5d039f3a527cd1dc1947e104eb2536c067c883c9f7b0396f898bfb8",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 15,
+    "nll32": 0.9140441980179395,
+    "acc32": 0.3125
+  },
+  {
+    "u": "0d0e3c37b5d039f3a527cd1dc1947e104eb2536c067c883c9f7b0396f898bfb8",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 0.9324414250871713,
+    "acc32": 0.3125
+  },
+  {
+    "u": "0d0e6b2d4f4bba097a60a715bb832a0a096406e2bea96ace4e77d7c4ad394a95",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 5,
+    "nll32": 2.5464396826834994,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d0e6b2d4f4bba097a60a715bb832a0a096406e2bea96ace4e77d7c4ad394a95",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 5,
+    "nll32": 2.584509555728046,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d0e6b2d4f4bba097a60a715bb832a0a096406e2bea96ace4e77d7c4ad394a95",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 0.8944204802656177,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d0e6b2d4f4bba097a60a715bb832a0a096406e2bea96ace4e77d7c4ad394a95",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 0.896789180832295,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d0eeafb7a74f7112648588214df679e18ced2be6375cf9528cde36f1baaaed7",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": null,
+    "nll32": 1.8303050153860168,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d0eeafb7a74f7112648588214df679e18ced2be6375cf9528cde36f1baaaed7",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": null,
+    "nll32": 1.8513358827507285,
+    "acc32": 0.5625
+  },
+  {
+    "u": "0d0eeafb7a74f7112648588214df679e18ced2be6375cf9528cde36f1baaaed7",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 1.3654466031770807,
+    "acc32": 0.4375
+  },
+  {
+    "u": "0d0eeafb7a74f7112648588214df679e18ced2be6375cf9528cde36f1baaaed7",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 1.358283193657301,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d1eec69ccb2e418a03b546d59bb2817b6ddf35aad20d1a77f0ca90e8de13e1f",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 1.3864501636708757,
+    "acc32": 0.625
+  },
+  {
+    "u": "0d1eec69ccb2e418a03b546d59bb2817b6ddf35aad20d1a77f0ca90e8de13e1f",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 1.3707444111572935,
+    "acc32": 0.625
+  },
+  {
+    "u": "0d1eec69ccb2e418a03b546d59bb2817b6ddf35aad20d1a77f0ca90e8de13e1f",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 0.6844298154834514,
+    "acc32": 0.59375
+  },
+  {
+    "u": "0d1eec69ccb2e418a03b546d59bb2817b6ddf35aad20d1a77f0ca90e8de13e1f",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 0.7029639045033179,
+    "acc32": 0.59375
+  },
+  {
+    "u": "0d3dc08a460c9007831a30dd65c9e7e6748c214434d1b87a961e883fa9367eda",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 6.126601685732675,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "0d3dc08a460c9007831a30dd65c9e7e6748c214434d1b87a961e883fa9367eda",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 13,
+    "nll32": 6.345785669694621,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "0d3dc08a460c9007831a30dd65c9e7e6748c214434d1b87a961e883fa9367eda",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 2.3146029529490164,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "0d3dc08a460c9007831a30dd65c9e7e6748c214434d1b87a961e883fa9367eda",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 2.355042903095426,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d57cbcb109b601cc50508fa2d87b5f6b3c512532f6f4a80b548351aa0b753e2",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 3.7975918598365848,
+    "acc32": 0.5
+  },
+  {
+    "u": "0d57cbcb109b601cc50508fa2d87b5f6b3c512532f6f4a80b548351aa0b753e2",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 3.76539167345211,
+    "acc32": 0.45
+  },
+  {
+    "u": "0d57cbcb109b601cc50508fa2d87b5f6b3c512532f6f4a80b548351aa0b753e2",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 26,
+    "nll32": 1.8276339876775494,
+    "acc32": 0.6
+  },
+  {
+    "u": "0d57cbcb109b601cc50508fa2d87b5f6b3c512532f6f4a80b548351aa0b753e2",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 26,
+    "nll32": 1.7986565833722468,
+    "acc32": 0.6
+  },
+  {
+    "u": "0dba4594c89e63cea06b8571e160101ea74759939f12e1a65894736566101092",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": null,
+    "nll32": 2.024065587266902,
+    "acc32": 0.7222222222222222
+  },
+  {
+    "u": "0dba4594c89e63cea06b8571e160101ea74759939f12e1a65894736566101092",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 14,
+    "nll32": 2.0100440465236615,
+    "acc32": 0.7222222222222222
+  },
+  {
+    "u": "0dba4594c89e63cea06b8571e160101ea74759939f12e1a65894736566101092",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.5000600022533457,
+    "acc32": 0.7222222222222222
+  },
+  {
+    "u": "0dba4594c89e63cea06b8571e160101ea74759939f12e1a65894736566101092",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.4776226168176125,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "0dc94134669683bc9bf82cf3e14f2a0516ab1f8f1f887c572cfaf9483c30e1b2",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 4.524114695708581,
+    "acc32": 0.40909090909090906
+  },
+  {
+    "u": "0dc94134669683bc9bf82cf3e14f2a0516ab1f8f1f887c572cfaf9483c30e1b2",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 20,
+    "nll32": 4.505705888332186,
+    "acc32": 0.40909090909090906
+  },
+  {
+    "u": "0dc94134669683bc9bf82cf3e14f2a0516ab1f8f1f887c572cfaf9483c30e1b2",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 1.8215657594533883,
+    "acc32": 0.36363636363636365
+  },
+  {
+    "u": "0dc94134669683bc9bf82cf3e14f2a0516ab1f8f1f887c572cfaf9483c30e1b2",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 1.8503789600228944,
+    "acc32": 0.36363636363636365
+  },
+  {
+    "u": "0e051b599d2cdc056209c341b216c23863ce0f74d336095ea66b302916e0b055",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 3.729977766710382,
+    "acc32": 0.4166666666666667
+  },
+  {
+    "u": "0e051b599d2cdc056209c341b216c23863ce0f74d336095ea66b302916e0b055",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 3.74056748050201,
+    "acc32": 0.4166666666666667
+  },
+  {
+    "u": "0e051b599d2cdc056209c341b216c23863ce0f74d336095ea66b302916e0b055",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 23,
+    "nll32": 1.6873484910169003,
+    "acc32": 0.375
+  },
+  {
+    "u": "0e051b599d2cdc056209c341b216c23863ce0f74d336095ea66b302916e0b055",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 23,
+    "nll32": 1.7232520209738418,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "0e69f128bda18e4830e018ca16f5c43ce02cc1f0a4e6e921b4ae5ad064dbe26f",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 2.55206169187017,
+    "acc32": 0.5625
+  },
+  {
+    "u": "0e69f128bda18e4830e018ca16f5c43ce02cc1f0a4e6e921b4ae5ad064dbe26f",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 2.7100643713926478,
+    "acc32": 0.5625
+  },
+  {
+    "u": "0e69f128bda18e4830e018ca16f5c43ce02cc1f0a4e6e921b4ae5ad064dbe26f",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 0.6022970183914141,
+    "acc32": 0.5625
+  },
+  {
+    "u": "0e69f128bda18e4830e018ca16f5c43ce02cc1f0a4e6e921b4ae5ad064dbe26f",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 20,
+    "nll32": 0.6736079661797458,
+    "acc32": 0.625
+  },
+  {
+    "u": "0e84e7c38cebf5a1d2354ff0c4dbcdf4795f8c356ab0a062adb32532742b8f07",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 3,
+    "nll32": 3.5138370709538997,
+    "acc32": 0.375
+  },
+  {
+    "u": "0e84e7c38cebf5a1d2354ff0c4dbcdf4795f8c356ab0a062adb32532742b8f07",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 3,
+    "nll32": 3.1148688457486076,
+    "acc32": 0.5
+  },
+  {
+    "u": "0e84e7c38cebf5a1d2354ff0c4dbcdf4795f8c356ab0a062adb32532742b8f07",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 8,
+    "nll32": 0.7887503818307572,
+    "acc32": 0.5
+  },
+  {
+    "u": "0e84e7c38cebf5a1d2354ff0c4dbcdf4795f8c356ab0a062adb32532742b8f07",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 8,
+    "nll32": 0.7115697439982094,
+    "acc32": 0.5
+  },
+  {
+    "u": "0eda920713763bd68bcd5bca9bc12001fbe8198baccd91e3b3b0f03173591a66",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 1.5341465601748374,
+    "acc32": 0.625
+  },
+  {
+    "u": "0eda920713763bd68bcd5bca9bc12001fbe8198baccd91e3b3b0f03173591a66",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 4,
+    "nll32": 1.4171220435703127,
+    "acc32": 0.625
+  },
+  {
+    "u": "0eda920713763bd68bcd5bca9bc12001fbe8198baccd91e3b3b0f03173591a66",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 1.2513848743210723,
+    "acc32": 0.125
+  },
+  {
+    "u": "0eda920713763bd68bcd5bca9bc12001fbe8198baccd91e3b3b0f03173591a66",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 1.17622944919129,
+    "acc32": 0.125
+  },
+  {
+    "u": "0f23b1f2f3774392e7a85b28e73604e22293a70155a22cfc40f3216dafc62b68",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 6.732592021643802,
+    "acc32": 0.375
+  },
+  {
+    "u": "0f23b1f2f3774392e7a85b28e73604e22293a70155a22cfc40f3216dafc62b68",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 6.565702294339651,
+    "acc32": 0.375
+  },
+  {
+    "u": "0f23b1f2f3774392e7a85b28e73604e22293a70155a22cfc40f3216dafc62b68",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 1.05294077750687,
+    "acc32": 0.45833333333333337
+  },
+  {
+    "u": "0f23b1f2f3774392e7a85b28e73604e22293a70155a22cfc40f3216dafc62b68",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 0.9721263948204024,
+    "acc32": 0.5416666666666667
+  },
+  {
+    "u": "0f68259c825a595e57a9163e40f97a6f771174640e6e533653fc6f57d03f2778",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 5.164622198789067,
+    "acc32": 0.3125
+  },
+  {
+    "u": "0f68259c825a595e57a9163e40f97a6f771174640e6e533653fc6f57d03f2778",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 26,
+    "nll32": 5.337587001037923,
+    "acc32": 0.3125
+  },
+  {
+    "u": "0f68259c825a595e57a9163e40f97a6f771174640e6e533653fc6f57d03f2778",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 1.8447396150440651,
+    "acc32": 0.3125
+  },
+  {
+    "u": "0f68259c825a595e57a9163e40f97a6f771174640e6e533653fc6f57d03f2778",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 1.8611627186446562,
+    "acc32": 0.3125
+  },
+  {
+    "u": "0f7f71642295d30023ce0ec22c7de968d51e99d5f72fb412f91869dd379af678",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 8,
+    "nll32": 2.0247310769490525,
+    "acc32": 0.6111111111111112
+  },
+  {
+    "u": "0f7f71642295d30023ce0ec22c7de968d51e99d5f72fb412f91869dd379af678",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 8,
+    "nll32": 2.080959638778853,
+    "acc32": 0.6111111111111112
+  },
+  {
+    "u": "0f7f71642295d30023ce0ec22c7de968d51e99d5f72fb412f91869dd379af678",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 0.8616412486307087,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "0f7f71642295d30023ce0ec22c7de968d51e99d5f72fb412f91869dd379af678",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 20,
+    "nll32": 0.8735926634831279,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "0f8566f83f890f83fe71a2b1182ea621b083610d334a9a2c5481f866829a58d6",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 5.223929233203693,
+    "acc32": 0.47058823529411764
+  },
+  {
+    "u": "0f8566f83f890f83fe71a2b1182ea621b083610d334a9a2c5481f866829a58d6",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 5.248211630013552,
+    "acc32": 0.5
+  },
+  {
+    "u": "0f8566f83f890f83fe71a2b1182ea621b083610d334a9a2c5481f866829a58d6",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 22,
+    "nll32": 3.058379651283093,
+    "acc32": 0.3529411764705882
+  },
+  {
+    "u": "0f8566f83f890f83fe71a2b1182ea621b083610d334a9a2c5481f866829a58d6",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 22,
+    "nll32": 3.071094348122779,
+    "acc32": 0.3529411764705882
+  },
+  {
+    "u": "0fb46e687a01dc37806eaa0f183af81b7321c5bff1eb32ec3f31c97b9e5c9752",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 1.9242293501730405,
+    "acc32": 0.5909090909090908
+  },
+  {
+    "u": "0fb46e687a01dc37806eaa0f183af81b7321c5bff1eb32ec3f31c97b9e5c9752",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 1.945078593752652,
+    "acc32": 0.5909090909090908
+  },
+  {
+    "u": "0fb46e687a01dc37806eaa0f183af81b7321c5bff1eb32ec3f31c97b9e5c9752",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 0.8888734144022432,
+    "acc32": 0.5
+  },
+  {
+    "u": "0fb46e687a01dc37806eaa0f183af81b7321c5bff1eb32ec3f31c97b9e5c9752",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 0.8964341728399733,
+    "acc32": 0.5
+  },
+  {
+    "u": "0fb4e4d08bcfa400a280dfaf2f55602af116baa4f59b63e027cc6b7555541382",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 1.7254339488064194,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "0fb4e4d08bcfa400a280dfaf2f55602af116baa4f59b63e027cc6b7555541382",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 1.72049819644077,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "0fb4e4d08bcfa400a280dfaf2f55602af116baa4f59b63e027cc6b7555541382",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 22,
+    "nll32": 0.9790844980679314,
+    "acc32": 0.5
+  },
+  {
+    "u": "0fb4e4d08bcfa400a280dfaf2f55602af116baa4f59b63e027cc6b7555541382",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 22,
+    "nll32": 0.9575377937706119,
+    "acc32": 0.5
+  },
+  {
+    "u": "0fd89b4dfad0a9979ee6f476c318e363198bfcc843586bbb61699337f96be815",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 2.7029579605240204,
+    "acc32": 0.43333333333333335
+  },
+  {
+    "u": "0fd89b4dfad0a9979ee6f476c318e363198bfcc843586bbb61699337f96be815",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 2.675414639127947,
+    "acc32": 0.43333333333333335
+  },
+  {
+    "u": "0fd89b4dfad0a9979ee6f476c318e363198bfcc843586bbb61699337f96be815",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 0.9389819634854537,
+    "acc32": 0.4
+  },
+  {
+    "u": "0fd89b4dfad0a9979ee6f476c318e363198bfcc843586bbb61699337f96be815",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 31,
+    "nll32": 0.9113868728591293,
+    "acc32": 0.4
+  },
+  {
+    "u": "1008f514b4e826ee0276140d311dc1b5f13685bc59768ec9d4485ef73c96929a",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 64,
+    "nll32": 4.557951556542775,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "1008f514b4e826ee0276140d311dc1b5f13685bc59768ec9d4485ef73c96929a",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 64,
+    "nll32": 4.449242052659747,
+    "acc32": 0.5
+  },
+  {
+    "u": "1008f514b4e826ee0276140d311dc1b5f13685bc59768ec9d4485ef73c96929a",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 1.1812746433084673,
+    "acc32": 0.5
+  },
+  {
+    "u": "1008f514b4e826ee0276140d311dc1b5f13685bc59768ec9d4485ef73c96929a",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 1.1004678069686977,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "1031047f2f7ed5e3d96cfd6a4c3e23d7b904e25e8c0729d0d1bd5efda5fbd87b",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 27,
+    "nll32": 2.576376016776608,
+    "acc32": 0.8
+  },
+  {
+    "u": "1031047f2f7ed5e3d96cfd6a4c3e23d7b904e25e8c0729d0d1bd5efda5fbd87b",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 44,
+    "nll32": 2.6051560715998034,
+    "acc32": 0.8
+  },
+  {
+    "u": "1031047f2f7ed5e3d96cfd6a4c3e23d7b904e25e8c0729d0d1bd5efda5fbd87b",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 22,
+    "nll32": 1.382410872852199,
+    "acc32": 0.6
+  },
+  {
+    "u": "1031047f2f7ed5e3d96cfd6a4c3e23d7b904e25e8c0729d0d1bd5efda5fbd87b",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 22,
+    "nll32": 1.4140506220233435,
+    "acc32": 0.6
+  },
+  {
+    "u": "10415a22f6ed5e05fc09368f9c12f53f4c9d20a390302519ad5c639017acef1c",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 0.7430096997419705,
+    "acc32": 0.8125
+  },
+  {
+    "u": "10415a22f6ed5e05fc09368f9c12f53f4c9d20a390302519ad5c639017acef1c",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 0.7199577395904202,
+    "acc32": 0.8125
+  },
+  {
+    "u": "10415a22f6ed5e05fc09368f9c12f53f4c9d20a390302519ad5c639017acef1c",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 23,
+    "nll32": 1.398488544752847,
+    "acc32": 0.625
+  },
+  {
+    "u": "10415a22f6ed5e05fc09368f9c12f53f4c9d20a390302519ad5c639017acef1c",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 23,
+    "nll32": 1.3599286699967896,
+    "acc32": 0.6875
+  },
+  {
+    "u": "10524844d8be18404650c5dc4709a14fac9ec50ff87190a4f7e5d9907409fb57",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 8,
+    "nll32": 1.7731081291166937,
+    "acc32": 0.625
+  },
+  {
+    "u": "10524844d8be18404650c5dc4709a14fac9ec50ff87190a4f7e5d9907409fb57",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 8,
+    "nll32": 1.760998060071315,
+    "acc32": 0.625
+  },
+  {
+    "u": "10524844d8be18404650c5dc4709a14fac9ec50ff87190a4f7e5d9907409fb57",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.9376397545135549,
+    "acc32": 0.4375
+  },
+  {
+    "u": "10524844d8be18404650c5dc4709a14fac9ec50ff87190a4f7e5d9907409fb57",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.9305014375887506,
+    "acc32": 0.4375
+  },
+  {
+    "u": "10976047980b4b79e90c28feac9948189d10c6fbe4bbb20196efe7eac54291be",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 2.439898228034641,
+    "acc32": 0.375
+  },
+  {
+    "u": "10976047980b4b79e90c28feac9948189d10c6fbe4bbb20196efe7eac54291be",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 2.491623784677571,
+    "acc32": 0.3125
+  },
+  {
+    "u": "10976047980b4b79e90c28feac9948189d10c6fbe4bbb20196efe7eac54291be",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.7216565451717496,
+    "acc32": 0.5
+  },
+  {
+    "u": "10976047980b4b79e90c28feac9948189d10c6fbe4bbb20196efe7eac54291be",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.7361586987834204,
+    "acc32": 0.5
+  },
+  {
+    "u": "10a3f43a0ae0ac5ec60586e1d2100438ac740dc43cf6e26dffbf5b6c6e854079",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.45396983680390113,
+    "acc32": 0.7777777777777778
+  },
+  {
+    "u": "10a3f43a0ae0ac5ec60586e1d2100438ac740dc43cf6e26dffbf5b6c6e854079",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 0.4107026986216508,
+    "acc32": 0.7777777777777778
+  },
+  {
+    "u": "10a3f43a0ae0ac5ec60586e1d2100438ac740dc43cf6e26dffbf5b6c6e854079",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.6073785804399057,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "10a3f43a0ae0ac5ec60586e1d2100438ac740dc43cf6e26dffbf5b6c6e854079",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.5929272938713628,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "10d1c6c8510936f16139658ac5c56ae4ab681525d13b1fd597ed4d895939edd5",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 4,
+    "nll32": 3.7910255743588657,
+    "acc32": 0.375
+  },
+  {
+    "u": "10d1c6c8510936f16139658ac5c56ae4ab681525d13b1fd597ed4d895939edd5",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 4,
+    "nll32": 3.6524626654615986,
+    "acc32": 0.5
+  },
+  {
+    "u": "10d1c6c8510936f16139658ac5c56ae4ab681525d13b1fd597ed4d895939edd5",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 1.3485776049080123,
+    "acc32": 0.375
+  },
+  {
+    "u": "10d1c6c8510936f16139658ac5c56ae4ab681525d13b1fd597ed4d895939edd5",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 13,
+    "nll32": 1.3614035804450166,
+    "acc32": 0.4375
+  },
+  {
+    "u": "10f286146a762758f5e60a83cb06602d619c4bad6b3a22f304140a40b099b09d",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 2.438537382092046,
+    "acc32": 0.5909090909090909
+  },
+  {
+    "u": "10f286146a762758f5e60a83cb06602d619c4bad6b3a22f304140a40b099b09d",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 2.3018869953195877,
+    "acc32": 0.6363636363636364
+  },
+  {
+    "u": "10f286146a762758f5e60a83cb06602d619c4bad6b3a22f304140a40b099b09d",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 1.6319449623962674,
+    "acc32": 0.40909090909090906
+  },
+  {
+    "u": "10f286146a762758f5e60a83cb06602d619c4bad6b3a22f304140a40b099b09d",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 1.3572433262903552,
+    "acc32": 0.40909090909090906
+  },
+  {
+    "u": "112d17759bdce262ce88b99af61f050df3cfe08e3056dda163f9c1b20d7a1d55",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 7,
+    "nll32": 1.4829112849971846,
+    "acc32": 0.6875
+  },
+  {
+    "u": "112d17759bdce262ce88b99af61f050df3cfe08e3056dda163f9c1b20d7a1d55",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 7,
+    "nll32": 1.4709703971783403,
+    "acc32": 0.75
+  },
+  {
+    "u": "112d17759bdce262ce88b99af61f050df3cfe08e3056dda163f9c1b20d7a1d55",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.8086026261130688,
+    "acc32": 0.5625
+  },
+  {
+    "u": "112d17759bdce262ce88b99af61f050df3cfe08e3056dda163f9c1b20d7a1d55",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.8443360957067108,
+    "acc32": 0.5625
+  },
+  {
+    "u": "11352150729dea82a28ca790d857f01eafd29b1ab1b7a985473c864c07ad064a",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 4.135481391610103,
+    "acc32": 0.2777777777777778
+  },
+  {
+    "u": "11352150729dea82a28ca790d857f01eafd29b1ab1b7a985473c864c07ad064a",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 4.245698704191632,
+    "acc32": 0.2777777777777778
+  },
+  {
+    "u": "11352150729dea82a28ca790d857f01eafd29b1ab1b7a985473c864c07ad064a",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.8604878385680338,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "11352150729dea82a28ca790d857f01eafd29b1ab1b7a985473c864c07ad064a",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.9038181622811123,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "11abce6107db08398ce34ba9e0fc895c05137263d90f76826fe45ed877351b32",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 2.981030851271756,
+    "acc32": 0.5
+  },
+  {
+    "u": "11abce6107db08398ce34ba9e0fc895c05137263d90f76826fe45ed877351b32",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 2.9362240322533464,
+    "acc32": 0.5
+  },
+  {
+    "u": "11abce6107db08398ce34ba9e0fc895c05137263d90f76826fe45ed877351b32",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 1.0357658196856063,
+    "acc32": 0.55
+  },
+  {
+    "u": "11abce6107db08398ce34ba9e0fc895c05137263d90f76826fe45ed877351b32",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.9702257062733759,
+    "acc32": 0.55
+  },
+  {
+    "u": "11b0955c043ef688646ec75ab07bef592cbba34dac5fec791c90870b2e518e0b",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 2.242137072444798,
+    "acc32": 0.45833333333333337
+  },
+  {
+    "u": "11b0955c043ef688646ec75ab07bef592cbba34dac5fec791c90870b2e518e0b",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 2.187688951689321,
+    "acc32": 0.5416666666666666
+  },
+  {
+    "u": "11b0955c043ef688646ec75ab07bef592cbba34dac5fec791c90870b2e518e0b",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 1.6787791455492982,
+    "acc32": 0.375
+  },
+  {
+    "u": "11b0955c043ef688646ec75ab07bef592cbba34dac5fec791c90870b2e518e0b",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 1.6391937796892402,
+    "acc32": 0.375
+  },
+  {
+    "u": "11d0ace2dd6b8b3be34f457a6dc9a4e86e1c18d801630ce46b2076deac3f009b",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 11,
+    "nll32": 1.5907016207474682,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "11d0ace2dd6b8b3be34f457a6dc9a4e86e1c18d801630ce46b2076deac3f009b",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 11,
+    "nll32": 1.5616615387207764,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "11d0ace2dd6b8b3be34f457a6dc9a4e86e1c18d801630ce46b2076deac3f009b",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 1.0030094608263609,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "11d0ace2dd6b8b3be34f457a6dc9a4e86e1c18d801630ce46b2076deac3f009b",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 20,
+    "nll32": 0.9988977625170177,
+    "acc32": 0.5
+  },
+  {
+    "u": "11fe19a21ab40ce78df1db5eab1f85ea53dc3221cecb5f778761a8eb03d52635",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 3.3624775735045827,
+    "acc32": 0.5454545454545454
+  },
+  {
+    "u": "11fe19a21ab40ce78df1db5eab1f85ea53dc3221cecb5f778761a8eb03d52635",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 3.31359706831564,
+    "acc32": 0.5909090909090908
+  },
+  {
+    "u": "11fe19a21ab40ce78df1db5eab1f85ea53dc3221cecb5f778761a8eb03d52635",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 0.6856546670491224,
+    "acc32": 0.6818181818181818
+  },
+  {
+    "u": "11fe19a21ab40ce78df1db5eab1f85ea53dc3221cecb5f778761a8eb03d52635",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 0.6762605277769439,
+    "acc32": 0.7272727272727273
+  },
+  {
+    "u": "1260341aa7778571281660c2335d1dde614564b4e3157e4a3105b0c5b242154b",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 1.6471780790386559,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "1260341aa7778571281660c2335d1dde614564b4e3157e4a3105b0c5b242154b",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 1.543078430780784,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "1260341aa7778571281660c2335d1dde614564b4e3157e4a3105b0c5b242154b",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 1.8091526061098713,
+    "acc32": 0.5
+  },
+  {
+    "u": "1260341aa7778571281660c2335d1dde614564b4e3157e4a3105b0c5b242154b",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 1.7532309145109015,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "126ae9be6beb76677cdd882f01b3575f45beafeae09523b70c7cf0d287e70310",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 7.0257614053112585,
+    "acc32": 0.3125
+  },
+  {
+    "u": "126ae9be6beb76677cdd882f01b3575f45beafeae09523b70c7cf0d287e70310",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 6.867267523632613,
+    "acc32": 0.375
+  },
+  {
+    "u": "126ae9be6beb76677cdd882f01b3575f45beafeae09523b70c7cf0d287e70310",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 15,
+    "nll32": 1.286314853306264,
+    "acc32": 0.5
+  },
+  {
+    "u": "126ae9be6beb76677cdd882f01b3575f45beafeae09523b70c7cf0d287e70310",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 1.3266128211300208,
+    "acc32": 0.5
+  },
+  {
+    "u": "126f0617d1093da9dc671fb8653ad8c8335cfebc25182c1a4527669519938cd4",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 15,
+    "nll32": 2.984306716758999,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "126f0617d1093da9dc671fb8653ad8c8335cfebc25182c1a4527669519938cd4",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 2.958298567436649,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "126f0617d1093da9dc671fb8653ad8c8335cfebc25182c1a4527669519938cd4",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 28,
+    "nll32": 1.2937830422954204,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "126f0617d1093da9dc671fb8653ad8c8335cfebc25182c1a4527669519938cd4",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 28,
+    "nll32": 1.2749253332047141,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "1276deff13c16684da48eb1cf2a1334154757024ff1c1fc7128250465a6c8d72",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 64,
+    "nll32": 3.1185936555069467,
+    "acc32": 0.4375
+  },
+  {
+    "u": "1276deff13c16684da48eb1cf2a1334154757024ff1c1fc7128250465a6c8d72",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 64,
+    "nll32": 2.8964943372975984,
+    "acc32": 0.4375
+  },
+  {
+    "u": "1276deff13c16684da48eb1cf2a1334154757024ff1c1fc7128250465a6c8d72",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 0.7305134357177125,
+    "acc32": 0.5
+  },
+  {
+    "u": "1276deff13c16684da48eb1cf2a1334154757024ff1c1fc7128250465a6c8d72",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 0.6919992175898794,
+    "acc32": 0.5625
+  },
+  {
+    "u": "127a034281b454a2e1ac52c6adeee2ce0b7edede35c6f6c37fad78f67710a481",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 3.318805946977606,
+    "acc32": 0.55
+  },
+  {
+    "u": "127a034281b454a2e1ac52c6adeee2ce0b7edede35c6f6c37fad78f67710a481",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 13,
+    "nll32": 3.2610311073080194,
+    "acc32": 0.55
+  },
+  {
+    "u": "127a034281b454a2e1ac52c6adeee2ce0b7edede35c6f6c37fad78f67710a481",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 25,
+    "nll32": 3.2475779553970443,
+    "acc32": 0.55
+  },
+  {
+    "u": "127a034281b454a2e1ac52c6adeee2ce0b7edede35c6f6c37fad78f67710a481",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 25,
+    "nll32": 3.229670336885137,
+    "acc32": 0.6000000000000001
+  },
+  {
+    "u": "128309775c21c80bf3db7675a6397fdd3202775045c5f545cb42e26dfb747d47",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 3.1780132322773964,
+    "acc32": 0.5294117647058824
+  },
+  {
+    "u": "128309775c21c80bf3db7675a6397fdd3202775045c5f545cb42e26dfb747d47",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 3.2139039790993844,
+    "acc32": 0.5
+  },
+  {
+    "u": "128309775c21c80bf3db7675a6397fdd3202775045c5f545cb42e26dfb747d47",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 26,
+    "nll32": 2.1735338196843195,
+    "acc32": 0.5588235294117647
+  },
+  {
+    "u": "128309775c21c80bf3db7675a6397fdd3202775045c5f545cb42e26dfb747d47",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 26,
+    "nll32": 2.175630384922937,
+    "acc32": 0.5588235294117647
+  },
+  {
+    "u": "128a2acde78735fcf14ab2d02884f1233f32b9f66d9a8fdb9556243ba3a63c37",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 41,
+    "nll32": 2.3626414346128946,
+    "acc32": 0.6000000000000001
+  },
+  {
+    "u": "128a2acde78735fcf14ab2d02884f1233f32b9f66d9a8fdb9556243ba3a63c37",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 41,
+    "nll32": 2.3735064660565985,
+    "acc32": 0.6000000000000001
+  },
+  {
+    "u": "128a2acde78735fcf14ab2d02884f1233f32b9f66d9a8fdb9556243ba3a63c37",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 26,
+    "nll32": 1.1946135508592965,
+    "acc32": 0.55
+  },
+  {
+    "u": "128a2acde78735fcf14ab2d02884f1233f32b9f66d9a8fdb9556243ba3a63c37",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 26,
+    "nll32": 1.2184944482244755,
+    "acc32": 0.55
+  },
+  {
+    "u": "129f87a1b5daa5e2e4fcbbe68183e7c5257c3970506e23a9083410a4702224a7",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 15,
+    "nll32": 1.6339763416738526,
+    "acc32": 0.5625
+  },
+  {
+    "u": "129f87a1b5daa5e2e4fcbbe68183e7c5257c3970506e23a9083410a4702224a7",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 1.4691050983412333,
+    "acc32": 0.5625
+  },
+  {
+    "u": "129f87a1b5daa5e2e4fcbbe68183e7c5257c3970506e23a9083410a4702224a7",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 0.7387245275171712,
+    "acc32": 0.5625
+  },
+  {
+    "u": "129f87a1b5daa5e2e4fcbbe68183e7c5257c3970506e23a9083410a4702224a7",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 0.7244606371921067,
+    "acc32": 0.625
+  },
+  {
+    "u": "12a09b3f3315fc2ec4473720ed32922f67899917353a2e9a15170412f1432bc1",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 7,
+    "nll32": 5.056654741961094,
+    "acc32": 0.5
+  },
+  {
+    "u": "12a09b3f3315fc2ec4473720ed32922f67899917353a2e9a15170412f1432bc1",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 7,
+    "nll32": 4.310725278618138,
+    "acc32": 0.5
+  },
+  {
+    "u": "12a09b3f3315fc2ec4473720ed32922f67899917353a2e9a15170412f1432bc1",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 1.7730840964913628,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "12a09b3f3315fc2ec4473720ed32922f67899917353a2e9a15170412f1432bc1",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 1.5446602411930892,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "12abccce683b58a75361a7747fda1c7e662d7770639adb3fca261005e5d0ec3f",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 2.5272513853258207,
+    "acc32": 0.45454545454545453
+  },
+  {
+    "u": "12abccce683b58a75361a7747fda1c7e662d7770639adb3fca261005e5d0ec3f",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 2.5027787609862937,
+    "acc32": 0.45454545454545453
+  },
+  {
+    "u": "12abccce683b58a75361a7747fda1c7e662d7770639adb3fca261005e5d0ec3f",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 0.5261749623007612,
+    "acc32": 0.8181818181818182
+  },
+  {
+    "u": "12abccce683b58a75361a7747fda1c7e662d7770639adb3fca261005e5d0ec3f",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 0.5403717179982027,
+    "acc32": 0.8181818181818182
+  },
+  {
+    "u": "12c62a37d5c2d57e09cbb5e90366f548fa45907b5174d48851a183f702ac9713",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 4.850923261426802,
+    "acc32": 0.375
+  },
+  {
+    "u": "12c62a37d5c2d57e09cbb5e90366f548fa45907b5174d48851a183f702ac9713",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 4.908039524665552,
+    "acc32": 0.375
+  },
+  {
+    "u": "12c62a37d5c2d57e09cbb5e90366f548fa45907b5174d48851a183f702ac9713",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 24,
+    "nll32": 2.6362170866184047,
+    "acc32": 0.5
+  },
+  {
+    "u": "12c62a37d5c2d57e09cbb5e90366f548fa45907b5174d48851a183f702ac9713",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 24,
+    "nll32": 2.6996322615588095,
+    "acc32": 0.5
+  },
+  {
+    "u": "12d8603e3662a33ce9e471a169a2e86208f31b79ea49db742168c666bb23794a",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 3.3814910643391647,
+    "acc32": 0.45454545454545453
+  },
+  {
+    "u": "12d8603e3662a33ce9e471a169a2e86208f31b79ea49db742168c666bb23794a",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 14,
+    "nll32": 3.5286563206716313,
+    "acc32": 0.45454545454545453
+  },
+  {
+    "u": "12d8603e3662a33ce9e471a169a2e86208f31b79ea49db742168c666bb23794a",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 24,
+    "nll32": 0.5911109469992637,
+    "acc32": 0.5909090909090908
+  },
+  {
+    "u": "12d8603e3662a33ce9e471a169a2e86208f31b79ea49db742168c666bb23794a",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 24,
+    "nll32": 0.6041765815534543,
+    "acc32": 0.5909090909090908
+  },
+  {
+    "u": "12dd0e46f5314f6cf3f6b40d30e1e61d522de49806a5f9021448d38d37fefb52",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 1.2029006041463541,
+    "acc32": 0.7083333333333333
+  },
+  {
+    "u": "12dd0e46f5314f6cf3f6b40d30e1e61d522de49806a5f9021448d38d37fefb52",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 1.2490777682835954,
+    "acc32": 0.7083333333333333
+  },
+  {
+    "u": "12dd0e46f5314f6cf3f6b40d30e1e61d522de49806a5f9021448d38d37fefb52",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 26,
+    "nll32": 0.5860303980963084,
+    "acc32": 0.75
+  },
+  {
+    "u": "12dd0e46f5314f6cf3f6b40d30e1e61d522de49806a5f9021448d38d37fefb52",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 26,
+    "nll32": 0.5872243418998038,
+    "acc32": 0.75
+  },
+  {
+    "u": "13231e43be1276ef2a4dc88f422489ac5ca103b4cea93c5ce1706c516fa563f4",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 15,
+    "nll32": 4.2504288361064315,
+    "acc32": 0.45
+  },
+  {
+    "u": "13231e43be1276ef2a4dc88f422489ac5ca103b4cea93c5ce1706c516fa563f4",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 4.245032802413238,
+    "acc32": 0.5
+  },
+  {
+    "u": "13231e43be1276ef2a4dc88f422489ac5ca103b4cea93c5ce1706c516fa563f4",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 1.1086116217794149,
+    "acc32": 0.5
+  },
+  {
+    "u": "13231e43be1276ef2a4dc88f422489ac5ca103b4cea93c5ce1706c516fa563f4",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 1.0576686487801534,
+    "acc32": 0.5
+  },
+  {
+    "u": "1369d4637143b23c6e737e9c597ad44feb10bf769093423b105448d0e0879018",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 3.0049092447515413,
+    "acc32": 0.5
+  },
+  {
+    "u": "1369d4637143b23c6e737e9c597ad44feb10bf769093423b105448d0e0879018",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 2.940150630132921,
+    "acc32": 0.5416666666666666
+  },
+  {
+    "u": "1369d4637143b23c6e737e9c597ad44feb10bf769093423b105448d0e0879018",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 23,
+    "nll32": 0.8245158495690297,
+    "acc32": 0.7083333333333334
+  },
+  {
+    "u": "1369d4637143b23c6e737e9c597ad44feb10bf769093423b105448d0e0879018",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 23,
+    "nll32": 0.8080130233154226,
+    "acc32": 0.75
+  },
+  {
+    "u": "13c4e5224115e2ed0eb3f98d372c012b6c5361723de01e012efdfbda939da035",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 1.8556314343017126,
+    "acc32": 0.625
+  },
+  {
+    "u": "13c4e5224115e2ed0eb3f98d372c012b6c5361723de01e012efdfbda939da035",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 13,
+    "nll32": 1.8579978592523168,
+    "acc32": 0.625
+  },
+  {
+    "u": "13c4e5224115e2ed0eb3f98d372c012b6c5361723de01e012efdfbda939da035",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 23,
+    "nll32": 0.34846465709042834,
+    "acc32": 0.9375
+  },
+  {
+    "u": "13c4e5224115e2ed0eb3f98d372c012b6c5361723de01e012efdfbda939da035",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 23,
+    "nll32": 0.3569853586333682,
+    "acc32": 0.9375
+  },
+  {
+    "u": "13f09842e0b61da35ccc6629a88a1fb5f1957772301eee7784c14cb6dc827f3c",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 2.47085830056505,
+    "acc32": 0.40909090909090906
+  },
+  {
+    "u": "13f09842e0b61da35ccc6629a88a1fb5f1957772301eee7784c14cb6dc827f3c",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 13,
+    "nll32": 2.405488976357245,
+    "acc32": 0.40909090909090906
+  },
+  {
+    "u": "13f09842e0b61da35ccc6629a88a1fb5f1957772301eee7784c14cb6dc827f3c",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 1.116394895448241,
+    "acc32": 0.2727272727272727
+  },
+  {
+    "u": "13f09842e0b61da35ccc6629a88a1fb5f1957772301eee7784c14cb6dc827f3c",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 1.1251001713593967,
+    "acc32": 0.3181818181818182
+  },
+  {
+    "u": "1435064871ad692d3acef73467d1bc67e23c242a37df3981a50e7a0ef5b0cd10",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 3.4272230949430007,
+    "acc32": 0.375
+  },
+  {
+    "u": "1435064871ad692d3acef73467d1bc67e23c242a37df3981a50e7a0ef5b0cd10",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 3.4844711128641035,
+    "acc32": 0.3125
+  },
+  {
+    "u": "1435064871ad692d3acef73467d1bc67e23c242a37df3981a50e7a0ef5b0cd10",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 28,
+    "nll32": 3.3297142993623154,
+    "acc32": 0.375
+  },
+  {
+    "u": "1435064871ad692d3acef73467d1bc67e23c242a37df3981a50e7a0ef5b0cd10",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 28,
+    "nll32": 3.350228568895345,
+    "acc32": 0.375
+  },
+  {
+    "u": "147e9bdd90de6a2f4ea2b8220a775dafc10ac664dab1b8fee1c177ea04aef566",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 3,
+    "nll32": 0.6172392714225534,
+    "acc32": 0.625
+  },
+  {
+    "u": "147e9bdd90de6a2f4ea2b8220a775dafc10ac664dab1b8fee1c177ea04aef566",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 3,
+    "nll32": 0.8298955986938223,
+    "acc32": 0.625
+  },
+  {
+    "u": "147e9bdd90de6a2f4ea2b8220a775dafc10ac664dab1b8fee1c177ea04aef566",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 5,
+    "nll32": 0.4608165653614008,
+    "acc32": 0.875
+  },
+  {
+    "u": "147e9bdd90de6a2f4ea2b8220a775dafc10ac664dab1b8fee1c177ea04aef566",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 5,
+    "nll32": 0.5702063757353342,
+    "acc32": 0.625
+  },
+  {
+    "u": "1496b66adbd7e9e93164083a8b218c52d876105a8b04f7e1a7ab657facde1c05",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 2.2414438208062943,
+    "acc32": 0.6
+  },
+  {
+    "u": "1496b66adbd7e9e93164083a8b218c52d876105a8b04f7e1a7ab657facde1c05",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 2.3192100584167,
+    "acc32": 0.6
+  },
+  {
+    "u": "1496b66adbd7e9e93164083a8b218c52d876105a8b04f7e1a7ab657facde1c05",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 23,
+    "nll32": 1.598238627504938,
+    "acc32": 0.5
+  },
+  {
+    "u": "1496b66adbd7e9e93164083a8b218c52d876105a8b04f7e1a7ab657facde1c05",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 23,
+    "nll32": 1.60050006332172,
+    "acc32": 0.43333333333333335
+  },
+  {
+    "u": "152b1596c64da2dd9eb8cc486675daadd47c8cd758246d62a2507a45cb381085",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 1.5474045855504182,
+    "acc32": 0.6333333333333333
+  },
+  {
+    "u": "152b1596c64da2dd9eb8cc486675daadd47c8cd758246d62a2507a45cb381085",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 20,
+    "nll32": 1.5785233591248597,
+    "acc32": 0.6
+  },
+  {
+    "u": "152b1596c64da2dd9eb8cc486675daadd47c8cd758246d62a2507a45cb381085",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 26,
+    "nll32": 1.5282296667884736,
+    "acc32": 0.4
+  },
+  {
+    "u": "152b1596c64da2dd9eb8cc486675daadd47c8cd758246d62a2507a45cb381085",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 26,
+    "nll32": 1.5401456664817417,
+    "acc32": 0.4
+  },
+  {
+    "u": "153c6d20cc8a5c178252651222ad69284d951eea6fee91c33e958312e427983e",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 2.531387461871217,
+    "acc32": 0.5714285714285714
+  },
+  {
+    "u": "153c6d20cc8a5c178252651222ad69284d951eea6fee91c33e958312e427983e",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 13,
+    "nll32": 2.5902735417533616,
+    "acc32": 0.5714285714285714
+  },
+  {
+    "u": "153c6d20cc8a5c178252651222ad69284d951eea6fee91c33e958312e427983e",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 0.7660776007769909,
+    "acc32": 0.5714285714285714
+  },
+  {
+    "u": "153c6d20cc8a5c178252651222ad69284d951eea6fee91c33e958312e427983e",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 0.799712880800397,
+    "acc32": 0.5714285714285714
+  },
+  {
+    "u": "154ac244c587bf5dcdd3c731b1163eefe5a0b6c9cf238fb7caef40efd0b08cbf",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 7,
+    "nll32": 4.059047748709,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "154ac244c587bf5dcdd3c731b1163eefe5a0b6c9cf238fb7caef40efd0b08cbf",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 7,
+    "nll32": 4.009576079144109,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "154ac244c587bf5dcdd3c731b1163eefe5a0b6c9cf238fb7caef40efd0b08cbf",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 2.0963680739411914,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "154ac244c587bf5dcdd3c731b1163eefe5a0b6c9cf238fb7caef40efd0b08cbf",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 14,
+    "nll32": 2.072999434745836,
+    "acc32": 0.41666666666666663
+  },
+  {
+    "u": "155b2c04335bd58542e16aa07e2b5a6d542f1b9e09b2b128c81dda3396101f53",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 1.9558847111538462,
+    "acc32": 0.5
+  },
+  {
+    "u": "155b2c04335bd58542e16aa07e2b5a6d542f1b9e09b2b128c81dda3396101f53",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 2.011306654865672,
+    "acc32": 0.4666666666666667
+  },
+  {
+    "u": "155b2c04335bd58542e16aa07e2b5a6d542f1b9e09b2b128c81dda3396101f53",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 1.053972631251539,
+    "acc32": 0.3
+  },
+  {
+    "u": "155b2c04335bd58542e16aa07e2b5a6d542f1b9e09b2b128c81dda3396101f53",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 1.057262866710138,
+    "acc32": 0.3
+  },
+  {
+    "u": "15a8c24e2a849353dc0c8abb70f817eceae3c8cb20b1674abb7e8e1197bc3222",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 23,
+    "nll32": 2.0122373325633425,
+    "acc32": 0.6875
+  },
+  {
+    "u": "15a8c24e2a849353dc0c8abb70f817eceae3c8cb20b1674abb7e8e1197bc3222",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 23,
+    "nll32": 1.8663710961518745,
+    "acc32": 0.6875
+  },
+  {
+    "u": "15a8c24e2a849353dc0c8abb70f817eceae3c8cb20b1674abb7e8e1197bc3222",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 24,
+    "nll32": 0.7775301937509931,
+    "acc32": 0.5
+  },
+  {
+    "u": "15a8c24e2a849353dc0c8abb70f817eceae3c8cb20b1674abb7e8e1197bc3222",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 0.689862082226552,
+    "acc32": 0.625
+  },
+  {
+    "u": "15e0997f6956cac7aee8bb7e8955337a4dad077317379629d0bf4de522b1bf3f",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 11,
+    "nll32": 2.2506220364580396,
+    "acc32": 0.5454545454545454
+  },
+  {
+    "u": "15e0997f6956cac7aee8bb7e8955337a4dad077317379629d0bf4de522b1bf3f",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 11,
+    "nll32": 2.298986427238033,
+    "acc32": 0.5454545454545454
+  },
+  {
+    "u": "15e0997f6956cac7aee8bb7e8955337a4dad077317379629d0bf4de522b1bf3f",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 1.073129963103609,
+    "acc32": 0.6363636363636364
+  },
+  {
+    "u": "15e0997f6956cac7aee8bb7e8955337a4dad077317379629d0bf4de522b1bf3f",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 1.0848957125616647,
+    "acc32": 0.6363636363636364
+  },
+  {
+    "u": "15fbdad05b598fb769f0d2911485018fc36ca7040b6d2c3c56ead07b4f3d17ce",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 1.8144301131329448,
+    "acc32": 0.5769230769230769
+  },
+  {
+    "u": "15fbdad05b598fb769f0d2911485018fc36ca7040b6d2c3c56ead07b4f3d17ce",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 1.8516269708577389,
+    "acc32": 0.5769230769230769
+  },
+  {
+    "u": "15fbdad05b598fb769f0d2911485018fc36ca7040b6d2c3c56ead07b4f3d17ce",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 0.49865497124321145,
+    "acc32": 0.6153846153846154
+  },
+  {
+    "u": "15fbdad05b598fb769f0d2911485018fc36ca7040b6d2c3c56ead07b4f3d17ce",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 0.5153751613066714,
+    "acc32": 0.6153846153846154
+  },
+  {
+    "u": "160e09276d557c62cb89846e49f7754de109672ed7c2ba68adaad00a19413a1b",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 25,
+    "nll32": 3.050987107164432,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "160e09276d557c62cb89846e49f7754de109672ed7c2ba68adaad00a19413a1b",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 25,
+    "nll32": 3.1338480510179236,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "160e09276d557c62cb89846e49f7754de109672ed7c2ba68adaad00a19413a1b",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 0.6836460026520963,
+    "acc32": 0.6666666666666666
+  },
+  {
+    "u": "160e09276d557c62cb89846e49f7754de109672ed7c2ba68adaad00a19413a1b",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 0.6686526656259486,
+    "acc32": 0.7222222222222222
+  },
+  {
+    "u": "1627995121c139461d919943a994b7c1ec99736aa2d210fcf967fee8a0b0aa0f",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 38,
+    "nll32": 2.267918414691607,
+    "acc32": 0.625
+  },
+  {
+    "u": "1627995121c139461d919943a994b7c1ec99736aa2d210fcf967fee8a0b0aa0f",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 38,
+    "nll32": 2.1903242310183426,
+    "acc32": 0.625
+  },
+  {
+    "u": "1627995121c139461d919943a994b7c1ec99736aa2d210fcf967fee8a0b0aa0f",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 0.6738225459342344,
+    "acc32": 0.625
+  },
+  {
+    "u": "1627995121c139461d919943a994b7c1ec99736aa2d210fcf967fee8a0b0aa0f",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 0.674855251242027,
+    "acc32": 0.625
+  },
+  {
+    "u": "16396bd3476ea084787bf85325e28268aacb9030c86961f59c6474ffa53d6104",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 15,
+    "nll32": 2.5702452218480256,
+    "acc32": 0.6
+  },
+  {
+    "u": "16396bd3476ea084787bf85325e28268aacb9030c86961f59c6474ffa53d6104",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 2.562794211734088,
+    "acc32": 0.6
+  },
+  {
+    "u": "16396bd3476ea084787bf85325e28268aacb9030c86961f59c6474ffa53d6104",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 30,
+    "nll32": 5.575071303712675,
+    "acc32": 0.44999999999999996
+  },
+  {
+    "u": "16396bd3476ea084787bf85325e28268aacb9030c86961f59c6474ffa53d6104",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 30,
+    "nll32": 5.559616163745082,
+    "acc32": 0.44999999999999996
+  },
+  {
+    "u": "1644020b24666f240f3905aa68d60d421cd6a4903a5ed80522d0c81ef77b6232",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 1.4741466267547039,
+    "acc32": 0.65625
+  },
+  {
+    "u": "1644020b24666f240f3905aa68d60d421cd6a4903a5ed80522d0c81ef77b6232",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 1.4414077974982404,
+    "acc32": 0.625
+  },
+  {
+    "u": "1644020b24666f240f3905aa68d60d421cd6a4903a5ed80522d0c81ef77b6232",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 25,
+    "nll32": 1.0609358681749272,
+    "acc32": 0.59375
+  },
+  {
+    "u": "1644020b24666f240f3905aa68d60d421cd6a4903a5ed80522d0c81ef77b6232",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 25,
+    "nll32": 1.0543026134125126,
+    "acc32": 0.5625
+  },
+  {
+    "u": "16632074d5373fc4517c3682b8542363d38edfed616390186a9510d91b6e6530",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 5.135457486060096,
+    "acc32": 0.2857142857142857
+  },
+  {
+    "u": "16632074d5373fc4517c3682b8542363d38edfed616390186a9510d91b6e6530",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 4.924670457020825,
+    "acc32": 0.21428571428571427
+  },
+  {
+    "u": "16632074d5373fc4517c3682b8542363d38edfed616390186a9510d91b6e6530",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 15,
+    "nll32": 2.0281233665506195,
+    "acc32": 0.14285714285714285
+  },
+  {
+    "u": "16632074d5373fc4517c3682b8542363d38edfed616390186a9510d91b6e6530",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 1.874089553884204,
+    "acc32": 0.14285714285714285
+  },
+  {
+    "u": "16cd4921cd833ebeb764787e31dd2482d2e0d8aae7a87773ec8361e739916eda",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 1.816454377791259,
+    "acc32": 0.5454545454545454
+  },
+  {
+    "u": "16cd4921cd833ebeb764787e31dd2482d2e0d8aae7a87773ec8361e739916eda",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 1.7598001235471226,
+    "acc32": 0.5454545454545454
+  },
+  {
+    "u": "16cd4921cd833ebeb764787e31dd2482d2e0d8aae7a87773ec8361e739916eda",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 27,
+    "nll32": 1.3877546470922786,
+    "acc32": 0.6363636363636364
+  },
+  {
+    "u": "16cd4921cd833ebeb764787e31dd2482d2e0d8aae7a87773ec8361e739916eda",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 27,
+    "nll32": 1.3723894139572694,
+    "acc32": 0.6363636363636364
+  },
+  {
+    "u": "16d3c9259f2305e96caa5ca9e1f186dcc5be14b688394f69a0f2548193caac8f",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 3.8468855383656457,
+    "acc32": 0.5625
+  },
+  {
+    "u": "16d3c9259f2305e96caa5ca9e1f186dcc5be14b688394f69a0f2548193caac8f",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 3.790514305188773,
+    "acc32": 0.5625
+  },
+  {
+    "u": "16d3c9259f2305e96caa5ca9e1f186dcc5be14b688394f69a0f2548193caac8f",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 27,
+    "nll32": 1.274673852417616,
+    "acc32": 0.5625
+  },
+  {
+    "u": "16d3c9259f2305e96caa5ca9e1f186dcc5be14b688394f69a0f2548193caac8f",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 27,
+    "nll32": 1.2674995577181822,
+    "acc32": 0.5625
+  },
+  {
+    "u": "1706d5699833982fe98b0f76962524ebc9997ff7cd8e83798167aeb353c747ae",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 3.809257641075606,
+    "acc32": 0.5
+  },
+  {
+    "u": "1706d5699833982fe98b0f76962524ebc9997ff7cd8e83798167aeb353c747ae",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 3.7876841105499874,
+    "acc32": 0.5
+  },
+  {
+    "u": "1706d5699833982fe98b0f76962524ebc9997ff7cd8e83798167aeb353c747ae",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 10,
+    "nll32": 0.9858220408864649,
+    "acc32": 0.5
+  },
+  {
+    "u": "1706d5699833982fe98b0f76962524ebc9997ff7cd8e83798167aeb353c747ae",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 10,
+    "nll32": 0.9448367993892874,
+    "acc32": 0.5625
+  },
+  {
+    "u": "17b84b91ecb5c39bba5b37d14a1dee54e9459b516257c77723693e5e21a5a4b3",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 6,
+    "nll32": 4.717548976701117,
+    "acc32": 0.45833333333333337
+  },
+  {
+    "u": "17b84b91ecb5c39bba5b37d14a1dee54e9459b516257c77723693e5e21a5a4b3",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 6,
+    "nll32": 4.718398123749161,
+    "acc32": 0.375
+  },
+  {
+    "u": "17b84b91ecb5c39bba5b37d14a1dee54e9459b516257c77723693e5e21a5a4b3",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 1.2167022744003053,
+    "acc32": 0.5
+  },
+  {
+    "u": "17b84b91ecb5c39bba5b37d14a1dee54e9459b516257c77723693e5e21a5a4b3",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 14,
+    "nll32": 1.2206969079928567,
+    "acc32": 0.5
+  },
+  {
+    "u": "17c468fd2ee311b5bf68629351bf9e91447b48d79b509deab1cef68e3f811d82",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 6.241198686158274,
+    "acc32": 0.25
+  },
+  {
+    "u": "17c468fd2ee311b5bf68629351bf9e91447b48d79b509deab1cef68e3f811d82",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 6.001462361757595,
+    "acc32": 0.25
+  },
+  {
+    "u": "17c468fd2ee311b5bf68629351bf9e91447b48d79b509deab1cef68e3f811d82",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 3.8883060936257547,
+    "acc32": 0.25
+  },
+  {
+    "u": "17c468fd2ee311b5bf68629351bf9e91447b48d79b509deab1cef68e3f811d82",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 3.7352516321696143,
+    "acc32": 0.25
+  },
+  {
+    "u": "17f732fb936d8642a8b9ce25248f5a0dcd885472e8bf37188c707785552fed0a",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 2.902540638164006,
+    "acc32": 0.3333333333333333
+  },
+  {
+    "u": "17f732fb936d8642a8b9ce25248f5a0dcd885472e8bf37188c707785552fed0a",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 3.1382717614404356,
+    "acc32": 0.2777777777777778
+  },
+  {
+    "u": "17f732fb936d8642a8b9ce25248f5a0dcd885472e8bf37188c707785552fed0a",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 0.8396799757697608,
+    "acc32": 0.6111111111111112
+  },
+  {
+    "u": "17f732fb936d8642a8b9ce25248f5a0dcd885472e8bf37188c707785552fed0a",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 19,
+    "nll32": 0.8806762792428819,
+    "acc32": 0.5
+  },
+  {
+    "u": "1804f313cd7f7da14053b5071f9b4acce1c77446e39cc6c4db4e78a21697dc0a",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": null,
+    "nll32": 1.4103658071826546,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "1804f313cd7f7da14053b5071f9b4acce1c77446e39cc6c4db4e78a21697dc0a",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 8,
+    "nll32": 1.4534787205178983,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "1804f313cd7f7da14053b5071f9b4acce1c77446e39cc6c4db4e78a21697dc0a",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 23,
+    "nll32": 0.6337809367935039,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "1804f313cd7f7da14053b5071f9b4acce1c77446e39cc6c4db4e78a21697dc0a",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 23,
+    "nll32": 0.6675601886061155,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "1830bd179759fd586f236e94cea5d44d4e0044f9f0ba58e10ff4a9ecce2562ab",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 15,
+    "nll32": 1.260246403860276,
+    "acc32": 0.5714285714285714
+  },
+  {
+    "u": "1830bd179759fd586f236e94cea5d44d4e0044f9f0ba58e10ff4a9ecce2562ab",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 1.275873996841308,
+    "acc32": 0.5357142857142857
+  },
+  {
+    "u": "1830bd179759fd586f236e94cea5d44d4e0044f9f0ba58e10ff4a9ecce2562ab",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 18,
+    "nll32": 0.8619217302722975,
+    "acc32": 0.5
+  },
+  {
+    "u": "1830bd179759fd586f236e94cea5d44d4e0044f9f0ba58e10ff4a9ecce2562ab",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 18,
+    "nll32": 0.8813029431977877,
+    "acc32": 0.5
+  },
+  {
+    "u": "185bf780571b37cec5dd6fd49bacfee760f578fd2a562337a42f3caee24da0c0",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 13,
+    "nll32": 0.9698970960884248,
+    "acc32": 0.625
+  },
+  {
+    "u": "185bf780571b37cec5dd6fd49bacfee760f578fd2a562337a42f3caee24da0c0",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 13,
+    "nll32": 1.1578497475306584,
+    "acc32": 0.6875
+  },
+  {
+    "u": "185bf780571b37cec5dd6fd49bacfee760f578fd2a562337a42f3caee24da0c0",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 16,
+    "nll32": 0.5483154750286168,
+    "acc32": 0.625
+  },
+  {
+    "u": "185bf780571b37cec5dd6fd49bacfee760f578fd2a562337a42f3caee24da0c0",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 0.5283109200719277,
+    "acc32": 0.625
+  },
+  {
+    "u": "18d8d44baf60f728cf99dca040fba583ba39cf6a6e0036aabecdad0253db7262",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 1.5252045211685297,
+    "acc32": 0.6538461538461539
+  },
+  {
+    "u": "18d8d44baf60f728cf99dca040fba583ba39cf6a6e0036aabecdad0253db7262",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 1.553987582643514,
+    "acc32": 0.5769230769230769
+  },
+  {
+    "u": "18d8d44baf60f728cf99dca040fba583ba39cf6a6e0036aabecdad0253db7262",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 24,
+    "nll32": 0.913654295291383,
+    "acc32": 0.5
+  },
+  {
+    "u": "18d8d44baf60f728cf99dca040fba583ba39cf6a6e0036aabecdad0253db7262",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 24,
+    "nll32": 0.9183097241893483,
+    "acc32": 0.4230769230769231
+  },
+  {
+    "u": "18f69939d6c842a7999591a084238e5025e8db42841666f378aa73475c08cfe7",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 33,
+    "nll32": 9.505702912963116,
+    "acc32": 0.6499999999999999
+  },
+  {
+    "u": "18f69939d6c842a7999591a084238e5025e8db42841666f378aa73475c08cfe7",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 33,
+    "nll32": 10.118794159401903,
+    "acc32": 0.6
+  },
+  {
+    "u": "18f69939d6c842a7999591a084238e5025e8db42841666f378aa73475c08cfe7",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 1.2264140304598765,
+    "acc32": 0.6
+  },
+  {
+    "u": "18f69939d6c842a7999591a084238e5025e8db42841666f378aa73475c08cfe7",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 1.3258950447325506,
+    "acc32": 0.55
+  },
+  {
+    "u": "1911324504aea1243edd47704878393e1bc936d6b0a1b74b10a513ae032feac4",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 28,
+    "nll32": 4.226548305604446,
+    "acc32": 0.65
+  },
+  {
+    "u": "1911324504aea1243edd47704878393e1bc936d6b0a1b74b10a513ae032feac4",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 28,
+    "nll32": 4.203232123873498,
+    "acc32": 0.65
+  },
+  {
+    "u": "1911324504aea1243edd47704878393e1bc936d6b0a1b74b10a513ae032feac4",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 21,
+    "nll32": 0.6554566755912423,
+    "acc32": 0.65
+  },
+  {
+    "u": "1911324504aea1243edd47704878393e1bc936d6b0a1b74b10a513ae032feac4",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 21,
+    "nll32": 0.6635237023338443,
+    "acc32": 0.6000000000000001
+  },
+  {
+    "u": "1949ee6487b55941c7eb33af50df5f3fe56af73e55d2a180530a32a10473c6b5",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 26,
+    "nll32": 4.646288938283749,
+    "acc32": 0.5
+  },
+  {
+    "u": "1949ee6487b55941c7eb33af50df5f3fe56af73e55d2a180530a32a10473c6b5",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 26,
+    "nll32": 4.758787986992768,
+    "acc32": 0.45454545454545453
+  },
+  {
+    "u": "1949ee6487b55941c7eb33af50df5f3fe56af73e55d2a180530a32a10473c6b5",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 1.4622741120002853,
+    "acc32": 0.5
+  },
+  {
+    "u": "1949ee6487b55941c7eb33af50df5f3fe56af73e55d2a180530a32a10473c6b5",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 1.448595055016364,
+    "acc32": 0.5
+  },
+  {
+    "u": "1961f1f5d24f6b286180012b5da9159bcd50e9eb4b1349b1ce31cc0c3d178964",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 15,
+    "nll32": 2.785498722206846,
+    "acc32": 0.6363636363636364
+  },
+  {
+    "u": "1961f1f5d24f6b286180012b5da9159bcd50e9eb4b1349b1ce31cc0c3d178964",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 15,
+    "nll32": 2.758441973978113,
+    "acc32": 0.6818181818181819
+  },
+  {
+    "u": "1961f1f5d24f6b286180012b5da9159bcd50e9eb4b1349b1ce31cc0c3d178964",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 25,
+    "nll32": 2.372962039875218,
+    "acc32": 0.5909090909090908
+  },
+  {
+    "u": "1961f1f5d24f6b286180012b5da9159bcd50e9eb4b1349b1ce31cc0c3d178964",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 25,
+    "nll32": 2.4093887843205097,
+    "acc32": 0.5909090909090908
+  },
+  {
+    "u": "196a225f94a6f42effb37ed1f6b63364239c7e09e4ec8d8ac5a470371d599ee6",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 12,
+    "nll32": 2.9741386709109086,
+    "acc32": 0.5454545454545454
+  },
+  {
+    "u": "196a225f94a6f42effb37ed1f6b63364239c7e09e4ec8d8ac5a470371d599ee6",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 2.9689414847615336,
+    "acc32": 0.5454545454545454
+  },
+  {
+    "u": "196a225f94a6f42effb37ed1f6b63364239c7e09e4ec8d8ac5a470371d599ee6",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 20,
+    "nll32": 1.1683170776643752,
+    "acc32": 0.6818181818181819
+  },
+  {
+    "u": "196a225f94a6f42effb37ed1f6b63364239c7e09e4ec8d8ac5a470371d599ee6",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 20,
+    "nll32": 1.1661910383112042,
+    "acc32": 0.6818181818181819
+  },
+  {
+    "u": "196aaa36646ba65a525d9e59d97b6ef1b4cc2c3ae8e2faa46f1fecc81d999f8d",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 3.077110639358826,
+    "acc32": 0.375
+  },
+  {
+    "u": "196aaa36646ba65a525d9e59d97b6ef1b4cc2c3ae8e2faa46f1fecc81d999f8d",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 3.0987196808513184,
+    "acc32": 0.375
+  },
+  {
+    "u": "196aaa36646ba65a525d9e59d97b6ef1b4cc2c3ae8e2faa46f1fecc81d999f8d",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 17,
+    "nll32": 0.9672426856934087,
+    "acc32": 0.375
+  },
+  {
+    "u": "196aaa36646ba65a525d9e59d97b6ef1b4cc2c3ae8e2faa46f1fecc81d999f8d",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 0.8964972072830062,
+    "acc32": 0.375
+  },
+  {
+    "u": "1976a28228de0fac0a6580f79e5532168fca65b7fa0abcb97e5b0850d129ece1",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 1.2946381671907476,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "1976a28228de0fac0a6580f79e5532168fca65b7fa0abcb97e5b0850d129ece1",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 1.3444969429033236,
+    "acc32": 0.5555555555555556
+  },
+  {
+    "u": "1976a28228de0fac0a6580f79e5532168fca65b7fa0abcb97e5b0850d129ece1",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 31,
+    "nll32": 0.9991086050361015,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "1976a28228de0fac0a6580f79e5532168fca65b7fa0abcb97e5b0850d129ece1",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 16,
+    "nll32": 0.9526840717052616,
+    "acc32": 0.4444444444444444
+  },
+  {
+    "u": "1999a8235f8c6771e4971d23d7c2ca5225c1363a383e6ee20cb4d9e9616c9558",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 9,
+    "nll32": 0.7337684945482656,
+    "acc32": 0.75
+  },
+  {
+    "u": "1999a8235f8c6771e4971d23d7c2ca5225c1363a383e6ee20cb4d9e9616c9558",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 9,
+    "nll32": 0.735365472498104,
+    "acc32": 0.8125
+  },
+  {
+    "u": "1999a8235f8c6771e4971d23d7c2ca5225c1363a383e6ee20cb4d9e9616c9558",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 14,
+    "nll32": 0.8352776851916079,
+    "acc32": 0.3125
+  },
+  {
+    "u": "1999a8235f8c6771e4971d23d7c2ca5225c1363a383e6ee20cb4d9e9616c9558",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 14,
+    "nll32": 0.8047534717488416,
+    "acc32": 0.375
+  },
+  {
+    "u": "1a1cb506762beafa153eabba8e27e5953e9cc90a7413049a12d8969e1a090e11",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": null,
+    "nll32": 3.3768019467020656,
+    "acc32": 0.5
+  },
+  {
+    "u": "1a1cb506762beafa153eabba8e27e5953e9cc90a7413049a12d8969e1a090e11",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 12,
+    "nll32": 3.3446105429733892,
+    "acc32": 0.5
+  },
+  {
+    "u": "1a1cb506762beafa153eabba8e27e5953e9cc90a7413049a12d8969e1a090e11",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 27,
+    "nll32": 2.8305626965062154,
+    "acc32": 0.5
+  },
+  {
+    "u": "1a1cb506762beafa153eabba8e27e5953e9cc90a7413049a12d8969e1a090e11",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 27,
+    "nll32": 2.814690454638173,
+    "acc32": 0.5
+  },
+  {
+    "u": "1a2116970a472c81a0aa56ccc34ca03410d38493eabceac9ffcd0161f621128d",
+    "protocol": "H",
+    "mode": "pure",
+    "peak": 11,
+    "nll32": 3.719669336423877,
+    "acc32": 0.5
+  },
+  {
+    "u": "1a2116970a472c81a0aa56ccc34ca03410d38493eabceac9ffcd0161f621128d",
+    "protocol": "H",
+    "mode": "residual",
+    "peak": 11,
+    "nll32": 3.6974543261264348,
+    "acc32": 0.5
+  },
+  {
+    "u": "1a2116970a472c81a0aa56ccc34ca03410d38493eabceac9ffcd0161f621128d",
+    "protocol": "S",
+    "mode": "pure",
+    "peak": 19,
+    "nll32": 1.2288795909549324,
+    "acc32": 0.5625
+  },
+  {
+    "u": "1a2116970a472c81a0aa56ccc34ca03410d38493eabceac9ffcd0161f621128d",
+    "protocol": "S",
+    "mode": "residual",
+    "peak": 17,
+    "nll32": 1.2260839440919575,
+    "acc32": 0.5625
+  }
+]

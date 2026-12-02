@@ -1,0 +1,1048 @@
+{
+ "scales": {
+  "H/pure/pair": 0.55,
+  "H/pure/node": 0.35,
+  "H/pure/han": 0.525,
+  "H/residual/pair": 0.55,
+  "H/residual/node": 0.35,
+  "H/residual/han": 0.5,
+  "A/pure/pair": 1.0,
+  "A/pure/node": 1.0,
+  "A/pure/han": 1.0,
+  "A/residual/pair": 1.0,
+  "A/residual/node": 1.0,
+  "A/residual/han": 1.0,
+  "S/pure/pair": 0.625,
+  "S/pure/node": 0.65,
+  "S/pure/han": 0.95,
+  "S/residual/pair": 0.625,
+  "S/residual/node": 0.625,
+  "S/residual/han": 0.875
+ },
+ "development": [
+  {
+   "u": "00010b0d757e1d197034d68ca8e26054aef62bb232563da57a37ad733bee5fa2",
+   "protocol": "H",
+   "obs": [
+    30,
+    30
+   ],
+   "q": 17,
+   "m": 17,
+   "n": 27,
+   "cone": 8,
+   "proposed": 8,
+   "pair": 17,
+   "node": 27,
+   "han": 26
+  },
+  {
+   "u": "00010b0d757e1d197034d68ca8e26054aef62bb232563da57a37ad733bee5fa2",
+   "protocol": "S",
+   "obs": [
+    17,
+    17
+   ],
+   "q": 17,
+   "m": 27,
+   "n": 27,
+   "cone": null,
+   "proposed": 17,
+   "pair": 27,
+   "node": 27,
+   "han": 17
+  },
+  {
+   "u": "001524f64b98884171260af2072def62d2d2156838ec3785337903dfe8eef1fb",
+   "protocol": "H",
+   "obs": [
+    15,
+    15
+   ],
+   "q": 19,
+   "m": 19,
+   "n": 30,
+   "cone": 8,
+   "proposed": 8,
+   "pair": 19,
+   "node": 30,
+   "han": 28
+  },
+  {
+   "u": "001524f64b98884171260af2072def62d2d2156838ec3785337903dfe8eef1fb",
+   "protocol": "S",
+   "obs": [
+    19,
+    19
+   ],
+   "q": 19,
+   "m": 31,
+   "n": 30,
+   "cone": null,
+   "proposed": 19,
+   "pair": 31,
+   "node": 30,
+   "han": 19
+  },
+  {
+   "u": "00ba4f458566414361cd8caa8fb660b5b32843c33fdc9e68b8f613eb410636f3",
+   "protocol": "H",
+   "obs": [
+    12,
+    12
+   ],
+   "q": 21,
+   "m": 21,
+   "n": 34,
+   "cone": 9,
+   "proposed": 9,
+   "pair": 21,
+   "node": 34,
+   "han": 48
+  },
+  {
+   "u": "00ba4f458566414361cd8caa8fb660b5b32843c33fdc9e68b8f613eb410636f3",
+   "protocol": "S",
+   "obs": [
+    17,
+    17
+   ],
+   "q": 21,
+   "m": 33,
+   "n": 34,
+   "cone": null,
+   "proposed": 21,
+   "pair": 33,
+   "node": 34,
+   "han": 45
+  },
+  {
+   "u": "00c85f266cf1932ed0a520b8b52c328289b3640a4de04fc50acc3a88dd4e68a7",
+   "protocol": "H",
+   "obs": [
+    23,
+    23
+   ],
+   "q": 19,
+   "m": 19,
+   "n": 31,
+   "cone": 9,
+   "proposed": 9,
+   "pair": 19,
+   "node": 31,
+   "han": 25
+  },
+  {
+   "u": "00c85f266cf1932ed0a520b8b52c328289b3640a4de04fc50acc3a88dd4e68a7",
+   "protocol": "S",
+   "obs": [
+    19,
+    19
+   ],
+   "q": 19,
+   "m": 29,
+   "n": 31,
+   "cone": null,
+   "proposed": 19,
+   "pair": 29,
+   "node": 31,
+   "han": 19
+  },
+  {
+   "u": "00d07c9e6f31d67e95eeedc84923440e4f7ddbc8115e9d2404ddfe489cd3525f",
+   "protocol": "H",
+   "obs": [
+    9,
+    9
+   ],
+   "q": 15,
+   "m": 15,
+   "n": 23,
+   "cone": 7,
+   "proposed": 7,
+   "pair": 15,
+   "node": 23,
+   "han": 80
+  },
+  {
+   "u": "00d07c9e6f31d67e95eeedc84923440e4f7ddbc8115e9d2404ddfe489cd3525f",
+   "protocol": "S",
+   "obs": [
+    15,
+    15
+   ],
+   "q": 15,
+   "m": 25,
+   "n": 23,
+   "cone": null,
+   "proposed": 15,
+   "pair": 25,
+   "node": 23,
+   "han": 15
+  },
+  {
+   "u": "00d10ad7c1856acddc75145501e4121a015371eeadbecf4ae5d5e8a8d2a58269",
+   "protocol": "H",
+   "obs": [
+    7,
+    7
+   ],
+   "q": 13,
+   "m": 13,
+   "n": 21,
+   "cone": 6,
+   "proposed": 6,
+   "pair": 13,
+   "node": 21,
+   "han": 19
+  },
+  {
+   "u": "00d10ad7c1856acddc75145501e4121a015371eeadbecf4ae5d5e8a8d2a58269",
+   "protocol": "S",
+   "obs": [
+    13,
+    13
+   ],
+   "q": 13,
+   "m": 19,
+   "n": 21,
+   "cone": null,
+   "proposed": 13,
+   "pair": 19,
+   "node": 21,
+   "han": 14
+  },
+  {
+   "u": "00d713b73af4cb754515091a6491431c7c33e7e4f38c8aed824c8108421f8252",
+   "protocol": "H",
+   "obs": [
+    11,
+    11
+   ],
+   "q": 19,
+   "m": 19,
+   "n": 30,
+   "cone": 8,
+   "proposed": 8,
+   "pair": 19,
+   "node": 30,
+   "han": 19
+  },
+  {
+   "u": "00d713b73af4cb754515091a6491431c7c33e7e4f38c8aed824c8108421f8252",
+   "protocol": "S",
+   "obs": [
+    19,
+    19
+   ],
+   "q": 19,
+   "m": 31,
+   "n": 30,
+   "cone": null,
+   "proposed": 19,
+   "pair": 31,
+   "node": 30,
+   "han": 80
+  },
+  {
+   "u": "00db63e829aa09400ad6a2d296f2a2cf2b9a3f0511f34d7f639c07777d8cc885",
+   "protocol": "H",
+   "obs": [
+    10,
+    10
+   ],
+   "q": 19,
+   "m": 19,
+   "n": 30,
+   "cone": 8,
+   "proposed": 8,
+   "pair": 19,
+   "node": 30,
+   "han": 25
+  },
+  {
+   "u": "00db63e829aa09400ad6a2d296f2a2cf2b9a3f0511f34d7f639c07777d8cc885",
+   "protocol": "S",
+   "obs": [
+    16,
+    16
+   ],
+   "q": 19,
+   "m": 31,
+   "n": 30,
+   "cone": null,
+   "proposed": 19,
+   "pair": 31,
+   "node": 30,
+   "han": 27
+  },
+  {
+   "u": "021b5127fc210bdfea63e4207a6cf8c2091fcec44536cb0deed008d6f7e0cb15",
+   "protocol": "H",
+   "obs": [
+    17,
+    17
+   ],
+   "q": 28,
+   "m": 28,
+   "n": 51,
+   "cone": 14,
+   "proposed": 14,
+   "pair": 28,
+   "node": 51,
+   "han": 31
+  },
+  {
+   "u": "021b5127fc210bdfea63e4207a6cf8c2091fcec44536cb0deed008d6f7e0cb15",
+   "protocol": "S",
+   "obs": [
+    28,
+    28
+   ],
+   "q": 28,
+   "m": 35,
+   "n": 51,
+   "cone": null,
+   "proposed": 28,
+   "pair": 35,
+   "node": 51,
+   "han": 31
+  },
+  {
+   "u": "024a8c85408cfce9296092f4ae1708da747df6856b078b11d74f476e75997c67",
+   "protocol": "H",
+   "obs": [
+    12,
+    12
+   ],
+   "q": 20,
+   "m": 20,
+   "n": 33,
+   "cone": 9,
+   "proposed": 9,
+   "pair": 20,
+   "node": 33,
+   "han": 20
+  },
+  {
+   "u": "024a8c85408cfce9296092f4ae1708da747df6856b078b11d74f476e75997c67",
+   "protocol": "S",
+   "obs": [
+    20,
+    21
+   ],
+   "q": 20,
+   "m": 30,
+   "n": 33,
+   "cone": null,
+   "proposed": 20,
+   "pair": 30,
+   "node": 33,
+   "han": 56
+  },
+  {
+   "u": "025779780d4f320bb418c4b253275d80ead00e3dbe5fffbedc19439446996553",
+   "protocol": "H",
+   "obs": [
+    8,
+    8
+   ],
+   "q": 14,
+   "m": 14,
+   "n": 22,
+   "cone": 6,
+   "proposed": 6,
+   "pair": 14,
+   "node": 22,
+   "han": 24
+  },
+  {
+   "u": "025779780d4f320bb418c4b253275d80ead00e3dbe5fffbedc19439446996553",
+   "protocol": "S",
+   "obs": [
+    14,
+    14
+   ],
+   "q": 14,
+   "m": 22,
+   "n": 22,
+   "cone": null,
+   "proposed": 14,
+   "pair": 22,
+   "node": 22,
+   "han": 33
+  },
+  {
+   "u": "027b2a658e5ac7f77e442916f6b0a036e930ff5d16acbbd700b64999ca70d983",
+   "protocol": "H",
+   "obs": [
+    7,
+    7
+   ],
+   "q": 17,
+   "m": 17,
+   "n": 29,
+   "cone": 8,
+   "proposed": 8,
+   "pair": 17,
+   "node": 29,
+   "han": 19
+  },
+  {
+   "u": "027b2a658e5ac7f77e442916f6b0a036e930ff5d16acbbd700b64999ca70d983",
+   "protocol": "S",
+   "obs": [
+    17,
+    17
+   ],
+   "q": 17,
+   "m": 24,
+   "n": 29,
+   "cone": null,
+   "proposed": 17,
+   "pair": 24,
+   "node": 29,
+   "han": 17
+  },
+  {
+   "u": "0284513eb43c81bcd9cf73edb25fc03ecdb30c4aae9c59d7f2fece30e3da94a6",
+   "protocol": "H",
+   "obs": [
+    18,
+    18
+   ],
+   "q": 13,
+   "m": 13,
+   "n": 21,
+   "cone": 6,
+   "proposed": 6,
+   "pair": 13,
+   "node": 21,
+   "han": 43
+  },
+  {
+   "u": "0284513eb43c81bcd9cf73edb25fc03ecdb30c4aae9c59d7f2fece30e3da94a6",
+   "protocol": "S",
+   "obs": [
+    12,
+    12
+   ],
+   "q": 13,
+   "m": 20,
+   "n": 21,
+   "cone": null,
+   "proposed": 13,
+   "pair": 20,
+   "node": 21,
+   "han": 41
+  },
+  {
+   "u": "028d9ecff205f05b97b9439d503d121352c4d96ecedf12915999493eb10af336",
+   "protocol": "H",
+   "obs": [
+    14,
+    14
+   ],
+   "q": 20,
+   "m": 20,
+   "n": 32,
+   "cone": 9,
+   "proposed": 9,
+   "pair": 20,
+   "node": 32,
+   "han": 20
+  },
+  {
+   "u": "028d9ecff205f05b97b9439d503d121352c4d96ecedf12915999493eb10af336",
+   "protocol": "S",
+   "obs": [
+    20,
+    20
+   ],
+   "q": 20,
+   "m": 32,
+   "n": 32,
+   "cone": null,
+   "proposed": 20,
+   "pair": 32,
+   "node": 32,
+   "han": 36
+  },
+  {
+   "u": "029e5febb4e59012e675f861d43b73c5fa81123b73460d6e3aa484f53e83cb71",
+   "protocol": "H",
+   "obs": [
+    24,
+    24
+   ],
+   "q": 19,
+   "m": 19,
+   "n": 30,
+   "cone": 8,
+   "proposed": 8,
+   "pair": 19,
+   "node": 30,
+   "han": 28
+  },
+  {
+   "u": "029e5febb4e59012e675f861d43b73c5fa81123b73460d6e3aa484f53e83cb71",
+   "protocol": "S",
+   "obs": [
+    18,
+    18
+   ],
+   "q": 19,
+   "m": 31,
+   "n": 30,
+   "cone": null,
+   "proposed": 19,
+   "pair": 31,
+   "node": 30,
+   "han": 22
+  },
+  {
+   "u": "03169c4a5e2a13f86b11d03af5fa3924da9e3ad3a7fbd2b1966fd8b7a8ed0433",
+   "protocol": "H",
+   "obs": [
+    12,
+    12
+   ],
+   "q": 21,
+   "m": 21,
+   "n": 36,
+   "cone": 10,
+   "proposed": 10,
+   "pair": 21,
+   "node": 36,
+   "han": 21
+  },
+  {
+   "u": "03169c4a5e2a13f86b11d03af5fa3924da9e3ad3a7fbd2b1966fd8b7a8ed0433",
+   "protocol": "S",
+   "obs": [
+    21,
+    21
+   ],
+   "q": 21,
+   "m": 29,
+   "n": 36,
+   "cone": null,
+   "proposed": 21,
+   "pair": 29,
+   "node": 36,
+   "han": 21
+  },
+  {
+   "u": "031717995d40dadc2aac714c95cf1bc4c98f2e1da58406a8e34ac59153fee2e5",
+   "protocol": "H",
+   "obs": [
+    12,
+    12
+   ],
+   "q": 21,
+   "m": 21,
+   "n": 34,
+   "cone": 9,
+   "proposed": 9,
+   "pair": 21,
+   "node": 34,
+   "han": 21
+  },
+  {
+   "u": "031717995d40dadc2aac714c95cf1bc4c98f2e1da58406a8e34ac59153fee2e5",
+   "protocol": "S",
+   "obs": [
+    21,
+    21
+   ],
+   "q": 21,
+   "m": 33,
+   "n": 34,
+   "cone": null,
+   "proposed": 21,
+   "pair": 33,
+   "node": 34,
+   "han": 30
+  },
+  {
+   "u": "03553fc4c054d3094b7b6d2acf8e9d2e8729fb623062bb33e2114481398448fb",
+   "protocol": "H",
+   "obs": [
+    12,
+    12
+   ],
+   "q": 19,
+   "m": 19,
+   "n": 30,
+   "cone": 8,
+   "proposed": 8,
+   "pair": 19,
+   "node": 30,
+   "han": 19
+  },
+  {
+   "u": "03553fc4c054d3094b7b6d2acf8e9d2e8729fb623062bb33e2114481398448fb",
+   "protocol": "S",
+   "obs": [
+    13,
+    13
+   ],
+   "q": 19,
+   "m": 31,
+   "n": 30,
+   "cone": null,
+   "proposed": 19,
+   "pair": 31,
+   "node": 30,
+   "han": 21
+  },
+  {
+   "u": "0382efe666545158471e36c8ae12e23c5d57470a58d20c14f7c424f009be098e",
+   "protocol": "H",
+   "obs": [
+    21,
+    21
+   ],
+   "q": 18,
+   "m": 18,
+   "n": 28,
+   "cone": 8,
+   "proposed": 8,
+   "pair": 18,
+   "node": 28,
+   "han": 19
+  },
+  {
+   "u": "0382efe666545158471e36c8ae12e23c5d57470a58d20c14f7c424f009be098e",
+   "protocol": "S",
+   "obs": [
+    18,
+    18
+   ],
+   "q": 18,
+   "m": 30,
+   "n": 28,
+   "cone": null,
+   "proposed": 18,
+   "pair": 30,
+   "node": 28,
+   "han": 22
+  },
+  {
+   "u": "038e2d72055d461b8a7b239245aa891186e60be5d3a769325c08ed13801de0ea",
+   "protocol": "H",
+   "obs": [
+    11,
+    11
+   ],
+   "q": 21,
+   "m": 21,
+   "n": 34,
+   "cone": 9,
+   "proposed": 9,
+   "pair": 21,
+   "node": 34,
+   "han": 64
+  },
+  {
+   "u": "038e2d72055d461b8a7b239245aa891186e60be5d3a769325c08ed13801de0ea",
+   "protocol": "S",
+   "obs": [
+    21,
+    19
+   ],
+   "q": 21,
+   "m": 33,
+   "n": 34,
+   "cone": null,
+   "proposed": 21,
+   "pair": 33,
+   "node": 34,
+   "han": 47
+  },
+  {
+   "u": "03aa9fb1d3c9216b1f55b89a593ec0c049e7993331b8ae732fcf5378cbf44880",
+   "protocol": "H",
+   "obs": [
+    11,
+    11
+   ],
+   "q": 28,
+   "m": 28,
+   "n": 48,
+   "cone": 13,
+   "proposed": 13,
+   "pair": 28,
+   "node": 48,
+   "han": 38
+  },
+  {
+   "u": "03aa9fb1d3c9216b1f55b89a593ec0c049e7993331b8ae732fcf5378cbf44880",
+   "protocol": "S",
+   "obs": [
+    26,
+    26
+   ],
+   "q": 28,
+   "m": 40,
+   "n": 48,
+   "cone": null,
+   "proposed": 28,
+   "pair": 40,
+   "node": 48,
+   "han": 32
+  },
+  {
+   "u": "03deb92dffe20aec1f1cf0894a3f7b6e80492bad230d663c1a5fd8a548222ca4",
+   "protocol": "H",
+   "obs": [
+    13,
+    13
+   ],
+   "q": 20,
+   "m": 20,
+   "n": 33,
+   "cone": 9,
+   "proposed": 9,
+   "pair": 20,
+   "node": 33,
+   "han": 25
+  },
+  {
+   "u": "03deb92dffe20aec1f1cf0894a3f7b6e80492bad230d663c1a5fd8a548222ca4",
+   "protocol": "S",
+   "obs": [
+    20,
+    20
+   ],
+   "q": 20,
+   "m": 30,
+   "n": 33,
+   "cone": null,
+   "proposed": 20,
+   "pair": 30,
+   "node": 33,
+   "han": 33
+  },
+  {
+   "u": "040f23fa92f8fccf8b4094566f38e9b5715715bed97179bfa987d8925bd438f8",
+   "protocol": "H",
+   "obs": [
+    21,
+    22
+   ],
+   "q": 16,
+   "m": 16,
+   "n": 24,
+   "cone": 7,
+   "proposed": 7,
+   "pair": 16,
+   "node": 24,
+   "han": 28
+  },
+  {
+   "u": "040f23fa92f8fccf8b4094566f38e9b5715715bed97179bfa987d8925bd438f8",
+   "protocol": "S",
+   "obs": [
+    16,
+    16
+   ],
+   "q": 16,
+   "m": 28,
+   "n": 24,
+   "cone": null,
+   "proposed": 16,
+   "pair": 28,
+   "node": 24,
+   "han": 25
+  },
+  {
+   "u": "04a2fc8c96420f5e68a5daac9e436b09bc2a6859729e9063f7a5f4c83f048cc7",
+   "protocol": "H",
+   "obs": [
+    7,
+    7
+   ],
+   "q": 19,
+   "m": 19,
+   "n": 31,
+   "cone": 9,
+   "proposed": 9,
+   "pair": 19,
+   "node": 31,
+   "han": 39
+  },
+  {
+   "u": "04a2fc8c96420f5e68a5daac9e436b09bc2a6859729e9063f7a5f4c83f048cc7",
+   "protocol": "S",
+   "obs": [
+    17,
+    17
+   ],
+   "q": 19,
+   "m": 29,
+   "n": 31,
+   "cone": null,
+   "proposed": 19,
+   "pair": 29,
+   "node": 31,
+   "han": 26
+  },
+  {
+   "u": "04b314c4aff068ec5a4dc642035c96d49dc87d6c4fa163e0a9205afc92a35377",
+   "protocol": "H",
+   "obs": [
+    11,
+    11
+   ],
+   "q": 22,
+   "m": 22,
+   "n": 37,
+   "cone": 10,
+   "proposed": 10,
+   "pair": 22,
+   "node": 37,
+   "han": 23
+  },
+  {
+   "u": "04b314c4aff068ec5a4dc642035c96d49dc87d6c4fa163e0a9205afc92a35377",
+   "protocol": "S",
+   "obs": [
+    24,
+    24
+   ],
+   "q": 22,
+   "m": 32,
+   "n": 37,
+   "cone": null,
+   "proposed": 22,
+   "pair": 32,
+   "node": 37,
+   "han": 30
+  },
+  {
+   "u": "04c7b02bdf9a9e31f8ded64425d1e8cb152480a5c88a8cbd181b5ee8c5eb5071",
+   "protocol": "H",
+   "obs": [
+    8,
+    8
+   ],
+   "q": 18,
+   "m": 18,
+   "n": 29,
+   "cone": 8,
+   "proposed": 8,
+   "pair": 18,
+   "node": 29,
+   "han": 25
+  },
+  {
+   "u": "04c7b02bdf9a9e31f8ded64425d1e8cb152480a5c88a8cbd181b5ee8c5eb5071",
+   "protocol": "S",
+   "obs": [
+    17,
+    17
+   ],
+   "q": 18,
+   "m": 28,
+   "n": 29,
+   "cone": null,
+   "proposed": 18,
+   "pair": 28,
+   "node": 29,
+   "han": 30
+  },
+  {
+   "u": "04ce84538a76323e089343bcbfa84a6155aeebda532c82eadc4c803c31ed73b4",
+   "protocol": "H",
+   "obs": [
+    15,
+    15
+   ],
+   "q": 27,
+   "m": 27,
+   "n": 46,
+   "cone": 12,
+   "proposed": 12,
+   "pair": 27,
+   "node": 46,
+   "han": 33
+  },
+  {
+   "u": "04ce84538a76323e089343bcbfa84a6155aeebda532c82eadc4c803c31ed73b4",
+   "protocol": "S",
+   "obs": [
+    27,
+    27
+   ],
+   "q": 27,
+   "m": 39,
+   "n": 46,
+   "cone": null,
+   "proposed": 27,
+   "pair": 39,
+   "node": 46,
+   "han": 28
+  },
+  {
+   "u": "04e5e34c418a89566b23bc44b2b3ea704542d7d4c7f45f83eb045771931d153e",
+   "protocol": "H",
+   "obs": [
+    13,
+    13
+   ],
+   "q": 16,
+   "m": 16,
+   "n": 24,
+   "cone": 7,
+   "proposed": 7,
+   "pair": 16,
+   "node": 24,
+   "han": 23
+  },
+  {
+   "u": "04e5e34c418a89566b23bc44b2b3ea704542d7d4c7f45f83eb045771931d153e",
+   "protocol": "S",
+   "obs": [
+    16,
+    16
+   ],
+   "q": 16,
+   "m": 28,
+   "n": 24,
+   "cone": null,
+   "proposed": 16,
+   "pair": 28,
+   "node": 24,
+   "han": 18
+  },
+  {
+   "u": "05269e796027413310737e55f5e045ba5f0e173707e2ba8e80674b73dbad0d37",
+   "protocol": "H",
+   "obs": [
+    17,
+    17
+   ],
+   "q": 25,
+   "m": 25,
+   "n": 44,
+   "cone": 12,
+   "proposed": 12,
+   "pair": 25,
+   "node": 44,
+   "han": 25
+  },
+  {
+   "u": "05269e796027413310737e55f5e045ba5f0e173707e2ba8e80674b73dbad0d37",
+   "protocol": "S",
+   "obs": [
+    28,
+    28
+   ],
+   "q": 25,
+   "m": 34,
+   "n": 44,
+   "cone": null,
+   "proposed": 25,
+   "pair": 34,
+   "node": 44,
+   "han": 25
+  },
+  {
+   "u": "053a1f6cf375f5f2f7bd4655339b0d02b762198b46c7e6256040be4097ebb24c",
+   "protocol": "H",
+   "obs": [
+    11,
+    11
+   ],
+   "q": 20,
+   "m": 20,
+   "n": 33,
+   "cone": 9,
+   "proposed": 9,
+   "pair": 20,
+   "node": 33,
+   "han": 20
+  },
+  {
+   "u": "053a1f6cf375f5f2f7bd4655339b0d02b762198b46c7e6256040be4097ebb24c",
+   "protocol": "S",
+   "obs": [
+    20,
+    22
+   ],
+   "q": 20,
+   "m": 30,
+   "n": 33,
+   "cone": null,
+   "proposed": 20,
+   "pair": 30,
+   "node": 33,
+   "han": 29
+  },
+  {
+   "u": "053e0175e60fc9b30654e7c6293b79a0303c7a7debba3bdcba217c9fca4d3d58",
+   "protocol": "H",
+   "obs": [
+    15,
+    15
+   ],
+   "q": 19,
+   "m": 19,
+   "n": 30,
+   "cone": 8,
+   "proposed": 8,
+   "pair": 19,
+   "node": 30,
+   "han": 25
+  },
+  {
+   "u": "053e0175e60fc9b30654e7c6293b79a0303c7a7debba3bdcba217c9fca4d3d58",
+   "protocol": "S",
+   "obs": [
+    19,
+    19
+   ],
+   "q": 19,
+   "m": 31,
+   "n": 30,
+   "cone": null,
+   "proposed": 19,
+   "pair": 31,
+   "node": 30,
+   "han": 23
+  },
+  {
+   "u": "0554828f0de3232a7fe850854dba4a9e36f57887230cfa3bccfa9c921df661b1",
+   "protocol": "H",
+   "obs": [
+    7,
+    7
+   ],
+   "q": 15,
+   "m": 15,
+   "n": 24,
+   "cone": 7,
+   "proposed": 7,
+   "pair": 15,
+   "node": 24,
+   "han": null
+  },
+  {
+   "u": "0554828f0de3232a7fe850854dba4a9e36f57887230cfa3bccfa9c921df661b1",
+   "protocol": "S",
+   "obs": [
+    14,
+    15
+   ],
+   "q": 15,
+   "m": 23,
+   "n": 24,
+   "cone": null,
+   "proposed": 15,
+   "pair": 23,
+   "node": 24,
+   "han": 15
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+condition,median_pred,median_obs,ci_low,ci_high,forecast_err,constant_err,rank_err,pair_err,KS,infinite_count,infinite_prob,cdf_pass
+order,15,15,14,15,0,5,9,21,0.027087832266588008,0,0.0,True
+fair,17,17,17,18,0,3,7,19,0.02403665371772057,0,5.960464477539063e-08,True
+cycle_rich,22,22,22,22,0,2,2,14,0.011513131095246654,31,0.03167635202407837,True

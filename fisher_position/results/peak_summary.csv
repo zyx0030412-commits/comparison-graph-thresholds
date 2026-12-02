@@ -1,0 +1,7 @@
+rule,unique,plateau,reported,error,first_max_error,slope_hits
+connectivity_margin,0,0,0,1.0,0.4666666666666667,48
+han_reference_fisher,48,24,2,1.0,0.0,70
+local_fisher,0,0,0,1.0,0.3333333333333333,24
+nodes,24,0,72,0.0909090909090909,0.09090909090909091,48
+pairs,24,0,72,0.0909090909090909,0.09090909090909091,48
+rank,72,0,72,0.0,0.0,70

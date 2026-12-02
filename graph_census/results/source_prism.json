@@ -1,0 +1,15 @@
+{
+  "attempts": [],
+  "files": [
+    {
+      "bytes": 60331783,
+      "name": "conversations.jsonl",
+      "path": "data/prism/conversations.jsonl",
+      "sha256": "55ec67a194ca59d567b57acaeab813cb30abe801e73f9e495597a77ab674d638",
+      "via": "https://hf-mirror.com"
+    }
+  ],
+  "repo": "%48%61%6E%6E%61%68%52%6F%73%65%4B%69%72%6B/prism-alignment",
+  "revision": "18ab5cfb37456f4ec8cbc00212ce54cf7b1239f6",
+  "status": "complete"
+}

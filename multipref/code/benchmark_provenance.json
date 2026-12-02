@@ -1,0 +1,39 @@
+{
+  "rollouts": {
+    "attempts": 7311,
+    "empty": 0,
+    "duplicates": 1086,
+    "completion_tokens": 647858,
+    "accepted": 384,
+    "rejected": 11
+  },
+  "native_store_sha256": "e715f08d5223902f0bb7c0035bdc23caca79ace5d29d36c7f49b476100aebef5",
+  "splits": [
+    "85215c0b0b9b895aedcc3011dee49e5099ba1a67e4b7cd5b1ccbc693acdf337f",
+    "3762aad9415ae3173b8baac54ce9ef47204db58c0d4a536d3d317cf3533af1a8",
+    "700f76135c50871e28fb3486ce8774380f19dcb30bbda85a9c32839f300b4800"
+  ],
+  "native": {
+    "rated_nodes": 1536,
+    "prompts": 384,
+    "native_nodes": 1536,
+    "derived_pairs": 2304,
+    "ties": 254
+  },
+  "multipref": {
+    "input_pairs": 10461,
+    "parsed_pairs": 10461,
+    "unparsed": {},
+    "duplicate_records": {},
+    "unique_humans": 227,
+    "votes": 41844,
+    "ties": 10997,
+    "median_raters": 4.0,
+    "mean_abs_tie_sensitivity": 0.08676674250667722,
+    "unique_prompts": 5323,
+    "shared_node_prompts": 2233,
+    "repeated_node_subgraphs_with_split_votes": 2231,
+    "visible_split_energy": 617.4375000000001,
+    "cycle_split_energy": 7.160800126226182e-29
+  }
+}

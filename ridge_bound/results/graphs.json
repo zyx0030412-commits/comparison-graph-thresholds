@@ -1,0 +1,129 @@
+{
+ "graphs": {
+  "C3": {
+   "m": 3,
+   "q": 2,
+   "centered_chi": [
+    2,
+    -3,
+    1
+   ],
+   "chamber_sum": [
+    2,
+    3,
+    1
+   ],
+   "all_sum": [
+    4,
+    3,
+    1
+   ],
+   "all_mean": [
+    "1/2",
+    "3/8",
+    "1/8"
+   ],
+   "never_probability": "1/4",
+   "acyclic": 6,
+   "never": 2,
+   "partial": 0
+  },
+  "C4": {
+   "m": 4,
+   "q": 3,
+   "centered_chi": [
+    -3,
+    6,
+    -4,
+    1
+   ],
+   "chamber_sum": [
+    3,
+    6,
+    4,
+    1
+   ],
+   "all_sum": [
+    5,
+    6,
+    4,
+    1
+   ],
+   "all_mean": [
+    "5/16",
+    "3/8",
+    "1/4",
+    "1/16"
+   ],
+   "never_probability": "1/8",
+   "acyclic": 14,
+   "never": 2,
+   "partial": 0
+  },
+  "C4+chord": {
+   "m": 5,
+   "q": 3,
+   "centered_chi": [
+    -4,
+    8,
+    -5,
+    1
+   ],
+   "chamber_sum": [
+    4,
+    8,
+    5,
+    1
+   ],
+   "all_sum": [
+    14,
+    12,
+    5,
+    1
+   ],
+   "all_mean": [
+    "7/16",
+    "3/8",
+    "5/32",
+    "1/32"
+   ],
+   "never_probability": "3/16",
+   "acyclic": 18,
+   "never": 6,
+   "partial": 8
+  },
+  "K4": {
+   "m": 6,
+   "q": 3,
+   "centered_chi": [
+    -6,
+    11,
+    -6,
+    1
+   ],
+   "chamber_sum": [
+    6,
+    11,
+    6,
+    1
+   ],
+   "all_sum": [
+    38,
+    19,
+    6,
+    1
+   ],
+   "all_mean": [
+    "19/32",
+    "19/64",
+    "3/32",
+    "1/64"
+   ],
+   "never_probability": "3/8",
+   "acyclic": 24,
+   "never": 24,
+   "partial": 16
+  }
+ },
+ "cpu_seconds": 0.0
+}

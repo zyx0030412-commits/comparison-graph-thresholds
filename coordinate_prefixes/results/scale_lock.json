@@ -1,0 +1,86 @@
+{
+ "chosen": [
+  {
+   "k": 16,
+   "scale": 3,
+   "oracle": 0.43971468225563554,
+   "smooth": 0.5293845863178145,
+   "oracle_lambda": 0.0,
+   "smooth_lambda": 0.0
+  },
+  {
+   "k": 64,
+   "scale": 3,
+   "oracle": 0.4018316970278449,
+   "smooth": 0.5326144579338145,
+   "oracle_lambda": 0.0,
+   "smooth_lambda": 0.01
+  }
+ ],
+ "search": [
+  {
+   "k": 16,
+   "scale": 1,
+   "oracle": 0.6233803104217511,
+   "smooth": 0.6475020643880314,
+   "oracle_lambda": 0.0,
+   "smooth_lambda": 0.1
+  },
+  {
+   "k": 16,
+   "scale": 1.5,
+   "oracle": 0.5708804470996236,
+   "smooth": 0.6092801431701601,
+   "oracle_lambda": 0.0,
+   "smooth_lambda": 0.01
+  },
+  {
+   "k": 16,
+   "scale": 2,
+   "oracle": 0.521638202997924,
+   "smooth": 0.5794616875484371,
+   "oracle_lambda": 0.0,
+   "smooth_lambda": 0.0
+  },
+  {
+   "k": 16,
+   "scale": 3,
+   "oracle": 0.43971468225563554,
+   "smooth": 0.5293845863178145,
+   "oracle_lambda": 0.0,
+   "smooth_lambda": 0.0
+  },
+  {
+   "k": 64,
+   "scale": 1,
+   "oracle": 0.6076678250580934,
+   "smooth": 0.6583009145156473,
+   "oracle_lambda": 0.0,
+   "smooth_lambda": 0.1
+  },
+  {
+   "k": 64,
+   "scale": 1.5,
+   "oracle": 0.5470613716280212,
+   "smooth": 0.6181025846171553,
+   "oracle_lambda": 0.0,
+   "smooth_lambda": 0.1
+  },
+  {
+   "k": 64,
+   "scale": 2,
+   "oracle": 0.4915983549547383,
+   "smooth": 0.5881439305605553,
+   "oracle_lambda": 0.0,
+   "smooth_lambda": 0.1
+  },
+  {
+   "k": 64,
+   "scale": 3,
+   "oracle": 0.4018316970278449,
+   "smooth": 0.5326144579338145,
+   "oracle_lambda": 0.0,
+   "smooth_lambda": 0.01
+  }
+ ]
+}

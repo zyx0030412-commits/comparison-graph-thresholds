@@ -1,0 +1,13 @@
+analysis,protocol,family,n,peaks,exact_q,no_peak,boundary,unavailable,TP,FP,FN,TN
+additional,smooth,4C3,24,24,24,0,0,0,24,0,0,0
+additional,smooth,C12,24,24,24,0,0,0,24,0,0,0
+additional,smooth,C3C9,24,24,24,0,0,0,24,0,0,0
+additional,smooth,all,72,72,72,0,0,0,72,0,0,0
+additional,raw8,4C3,24,9,7,15,0,0,9,15,0,0
+additional,raw8,C12,24,2,0,22,0,0,2,22,0,0
+additional,raw8,C3C9,24,1,0,23,0,0,1,23,0,0
+additional,raw8,all,72,12,7,60,0,0,12,60,0,0
+additional,hard,4C3,24,13,1,11,0,0,0,0,13,11
+additional,hard,C12,24,6,0,18,0,0,6,18,0,0
+additional,hard,C3C9,24,9,0,15,0,0,0,0,9,15
+additional,hard,all,72,28,1,44,0,0,6,18,22,26
