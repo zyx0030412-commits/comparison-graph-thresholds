@@ -4,7 +4,7 @@ Code, numerical checks and results for the paper
 
 > **Interpolation and Separability Thresholds of Bradley–Terry Regression on Comparison Graphs**
 > Yuxin Zhang
-> arXiv: *link will be added*
+> arXiv: [2612.03258](https://arxiv.org/abs/2612.03258)
 
 ## Summary
 
@@ -116,8 +116,9 @@ The table and figure replays need only the packages in `requirements.txt`. Featu
 @article{zhang2026thresholds,
   title   = {Interpolation and Separability Thresholds of {Bradley--Terry} Regression on Comparison Graphs},
   author  = {Zhang, Yuxin},
-  journal = {arXiv preprint},
-  year    = {2026}
+  journal = {arXiv preprint arXiv:2612.03258},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.03258}
 }
 ```
 
