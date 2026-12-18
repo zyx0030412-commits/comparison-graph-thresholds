@@ -1,4 +1,4 @@
-"""Count individual users by rank and head width (Table 8)."""
+"""Count individual users by rank and head width (Table 11)."""
 from pathlib import Path
 import pandas as pd
 

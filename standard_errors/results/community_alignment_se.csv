@@ -1,0 +1,3 @@
+study,key,estimate,se,n_users
+community_alignment,"personal adjustment minus population, nll gain",0.0036146,0.0007682,256
+community_alignment,"pure personal minus population, nll shortfall",0.0072035,0.002114,256

@@ -1,6 +1,6 @@
 # Tests of the interpolation mechanism
 
-Figure 2 and F.3.
+Figure 5 and F.3.
 
 A.csv.gz and A.json follow mixtures with a cyclic target. B.csv and B.json compare a represented teacher with exact and sampled targets. C.csv.gz and C.json contain projection-specific tail observations, Hill estimates and bootstrap intervals.
 

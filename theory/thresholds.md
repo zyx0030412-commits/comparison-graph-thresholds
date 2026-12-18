@@ -15,7 +15,7 @@ At $\lambda=0$ we take the minimum-Euclidean-norm minimizer whenever a finite op
 
 ## Interior targets and the incidence rank
 
-**Theorem 3 (finite-sample soft-label law).** Fix $y\in[\eta,1-\eta]^m$, $0<\eta<1/2$. Random targets may be conditioned on if they are independent of $G_d$ given $B$. Set $\lambda=0$, let $\tilde z$ minimize the loss over $\operatorname{col}B$, and write $K=S^{-1}U^\top$, $a=K\tilde z$. For every positive integer $d$ the degrees of freedom are $\nu=|d-q|+1$.
+**Theorem 1 (finite-sample soft-label law).** Fix $y\in[\eta,1-\eta]^m$, $0<\eta<1/2$. Random targets may be conditioned on if they are independent of $G_d$ given $B$. Set $\lambda=0$, let $\tilde z$ minimize the loss over $\operatorname{col}B$, and write $K=S^{-1}U^\top$, $a=K\tilde z$. For every positive integer $d$ the degrees of freedom are $\nu=|d-q|+1$.
 
 * For $d\ge q$, $\hat w_{0,d}=G_d^+a$ almost surely. Conditional on $B,y$,
 
@@ -55,7 +55,7 @@ For binary $y$, orient the observed graph from winner to loser. Put $s=2y-\mathb
 
 Weak inequalities force scores to agree within each SCC. A topological ordering of the condensation graph realizes strict inequalities on every inter-SCC edge simultaneously, giving $\dim\operatorname{span} C_s=\#\mathrm{SCC}-c$ after removing component offsets. Full incidence rank makes every such score direction attainable. For a rank-deficient example, take the winning chain $1\to2\to3$ and feature rows $(0,0),(-1,0),(0,0)$. Here $d=q=2$, yet the signed margins are $w_1,-w_1$ and the loss is minimized at $w_1=0$. In any fixed design the intersection can be tested directly by the linear constraints $Dv\ge0$, $\mathbf1^\top Dv\ge1$, with $D=\operatorname{diag}(s)A_d$. $\square$ [Classical logistic separation](https://doi.org/10.1093/biomet/71.1.1) · Bong and Rinaldo (2022) on existence of the tabular estimator
 
-**Theorem 1 (distribution of the separability width).** Fix the graph and a joint law for its votes, independent of the iid Gaussian student design. For $1\le d\le q$, let $v_k(C)$ be the probability that the projection of a standard Gaussian onto $C$ lies in the relative interior of a $k$-dimensional face. Out-of-range indices contribute zero. Then
+**Theorem 3 (distribution of the separability width).** Fix the graph and a joint law for its votes, independent of the iid Gaussian student design. For $1\le d\le q$, let $v_k(C)$ be the probability that the projection of a standard Gaussian onto $C$ lies in the relative interior of a $k$-dimensional face. Out-of-range indices contribute zero. Then
 
 $$
 F(d)=\Pr(T\le d\mid B)

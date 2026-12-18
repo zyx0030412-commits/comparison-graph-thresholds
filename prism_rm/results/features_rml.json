@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-07T04:35:33.375738+00:00",
+  "tag": "rml",
+  "repo_id": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+  "nodes": 7743,
+  "hidden": 4096,
+  "dtype": "float32_from_bfloat16",
+  "tok_stats": {
+    "n_nodes": 7743,
+    "n_hist_truncated": 1962,
+    "n_resp_truncated": 2623,
+    "n_prefix_mismatch": 0,
+    "min_len": 16,
+    "med_len": 170.0,
+    "max_len": 385
+  },
+  "sha256": "b66b6645ff5ed0b9be9511071ead55b1f016c2362a3248713b97bfc5729facf2",
+  "rm_score_sha256": "c3789d79f630164b2beee97b785bb1aa775ae38f6ce63b9e03eb7809eca41a4e"
+}

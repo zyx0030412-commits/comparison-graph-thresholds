@@ -1,4 +1,4 @@
-"""Replay all numbered tables at the precision printed in the paper."""
+"""Replay Tables 2–7 and 11–13 at the precision printed in the paper."""
 import sys
 import numpy as np
 from records import ROOT, frame, document, print_tables
@@ -26,7 +26,7 @@ def teacher():
             e = errors.loc[(motif,k),:].sort_index()
             detail.append([motif, f"{k:g}",f"{g.alpha.iloc[0]:.3f}", " / ".join(f"{v:g}" for v in g.observed),
                            *[" / ".join(f"{v:.1f}" for v in e[m]) for m in methods]])
-    head = ["Theorem 4","Theorem 3","Constant","Rank"]
+    head = ["Theorem 5","Theorem 3","Constant","Rank"]
     return {1:(["Copies"]+head,main),2:(["Motif","Strength","Critical ratio","Median T"]+head,detail)}
 
 def frozen():

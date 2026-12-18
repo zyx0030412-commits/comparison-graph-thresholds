@@ -1,4 +1,4 @@
-"""Separability-width forecast with the real feature geometry (Corollary 5).
+"""Separability-width forecast with the real feature geometry (Corollary 7).
 
 For the rating-to-human designs, the original forecast assumed isotropic Gaussian features.  With
 X_d = F Q_d (nested Haar projections of fixed features F), the separability event at width d is

@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-07T04:38:04.598318+00:00",
+  "tags": [
+    "rmq",
+    "rml"
+  ],
+  "passed": true,
+  "curve_count": [
+    512,
+    512
+  ],
+  "dimensions": 52,
+  "user_rows_seen": 53248
+}

@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-07T03:02:35.092370+00:00",
+  "tag": "05",
+  "dev_users": 32,
+  "dev_records": 64,
+  "non_han_scale_max_diff": 0.0,
+  "non_han_dev_mismatches": 0,
+  "max_fisher_score_rel_diff_vs_reference": 1.35243760626105e-12,
+  "fisher_rows_checked": 6656,
+  "max_plateau_rel_spread": 3.595300953006235e-13,
+  "han_plateau_ulp_mismatches": 40,
+  "han_scale_diffs_due_to_numpy_2_3_5_plateau_ulp": {
+    "H/pure/han": [
+      0.5,
+      0.525
+    ],
+    "H/residual/han": [
+      0.475,
+      0.5
+    ],
+    "S/pure/han": [
+      0.9,
+      0.95
+    ],
+    "S/residual/han": [
+      0.9,
+      0.875
+    ]
+  },
+  "note": "All deterministic fields (obs peaks, q, m, n, width forecasts, pair and node counts, non-han scales) match 0.0 exactly, and all Fisher scores match the reference to <1e-11 relative. Only Original Fisher (han) argmax over the mathematically flat d>=q plateau varies due to ~1e-15 LAPACK/OpenBLAS rounding after the NumPy upgrade on 2026-12-02.",
+  "passed": true
+}

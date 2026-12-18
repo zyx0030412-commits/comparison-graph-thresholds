@@ -1,6 +1,6 @@
 # Feature-covariance forecasts
 
-B.2 and H.2.
+B.2, Corollary 7.
 
 results.json compares isotropic and covariance-aware width forecasts on the two rating-to-human designs. It records the width grid, number of draws and forecasts at each model size.
 

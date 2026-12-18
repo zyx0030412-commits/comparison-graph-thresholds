@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-07T03:23:49.813044+00:00",
+  "tag": "rmq",
+  "repo_id": "Skywork/Skywork-Reward-V2-Qwen3-1.7B",
+  "nodes": 7743,
+  "hidden": 2048,
+  "dtype": "float32_from_bfloat16",
+  "tok_stats": {
+    "n_nodes": 7743,
+    "n_hist_truncated": 2000,
+    "n_resp_truncated": 2643,
+    "n_prefix_mismatch": 0,
+    "min_len": 19,
+    "med_len": 173.0,
+    "max_len": 386
+  },
+  "sha256": "6fec9ff0cbb1773e1e225356cd389ff9c12a99355128da9f64fa1a20739f701e",
+  "rm_score_sha256": "663854224ae9ac11a6cde35bbd8ed68a8f8fee2059f6bf0184492efb353438c8"
+}

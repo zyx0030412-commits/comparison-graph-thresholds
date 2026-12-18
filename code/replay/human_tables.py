@@ -1,4 +1,4 @@
-"""Tables 7–11 from individual, projection and design records."""
+"""Tables 11–13 from individual, projection and design records."""
 import sys
 import numpy as np
 import pandas as pd
@@ -35,7 +35,7 @@ def prism_tables():
     for setting in ("raw","cal"):
         for name, method in methods:
             full.append([setting+" "+name, *[cell(k,method,setting,1) for k in cols]])
-    return {8:(["Forecast"]+[" ".join(k) for k in cols],full)}
+    return {11:(["Forecast"]+[" ".join(k) for k in cols],full)}
 
 def census():
     groups = []
@@ -77,41 +77,8 @@ def choices():
         rows.append(row)
     return ["Forecast","Width 0.5B","Width 1.5B","Peak 0.5B","Peak 1.5B"],rows
 
-def multipref():
-    records = pd.concat([frame("multipref_designs", f"predictions_{part}.csv") for part in ("original","extension")])
-    curves = frame("multipref_designs","curves.csv")
-    rows = []
-    for q in (16,18,20,22,24):
-        obs, err = [], []
-        for protocol, methods in [("soft",("rank","pairs","fisher")),("hard",("rank","separation","pairs"))]:
-            mask = lambda f: (f.model == "05") & (f.q == q) & (f.protocol == protocol)
-            c = curves[mask(curves)].sort_values("width")
-            peak = c.loc[c.median_nll.idxmax(),"width"]
-            obs.append(str(peak))
-            g = records[mask(records)]
-            assert len(g) == 36
-            err.extend(f"{100*abs(g[m].median()-peak)/peak:.1f}" for m in methods)
-        rows.append([str(q)," / ".join(obs),*err])
-    full = []
-    for protocol in ("soft","hard"):
-        for tag in ("05","15"):
-            c = frame("multipref","curves.csv").query("target == 'human' and protocol == @protocol and model == @tag")
-            forecasts = pd.DataFrame(document("multipref",f"forecasts_{tag}.json"))
-            observed, errors = [], []
-            for family in ("low","high"):
-                g = c[c.family==family].sort_values("d")
-                peak = g.loc[g["median"].idxmax(),"d"]
-                observed.append(str(peak))
-                ff = forecasts[(forecasts.family==family)&(forecasts.protocol==protocol)]
-                assert len(ff)==36
-                errors.append([abs(ff[m].median()-peak)/peak if ff[m].count()>18 else 1.
-                               for m in ("rank","cone","pairs","nodes","connectivity","han")])
-            full.append([tag+" "+protocol,", ".join(observed),*[f"{100*v:.1f}" for v in np.mean(errors,axis=0)]])
-    return {10:(["Rank","Peaks","Soft rank","Pairs","Fisher","Single rank","Width","Pairs"],rows),
-            11:(["Model and targets","Peaks","Rank","Width","Pairs","Nodes","Connectivity","Fisher"],full)}
-
 def tables():
-    return prism_tables() | {7:census(),9:choices()} | multipref()
+    return prism_tables() | {10:census(),12:choices()}
 
 if __name__ == "__main__":
     print_tables(tables())

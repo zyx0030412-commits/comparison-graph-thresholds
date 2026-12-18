@@ -42,7 +42,7 @@ for i,(family,q,title) in enumerate([("4C3",192,r"$4C_3$"),("C12",264,r"$C_{12}$
     axes[1,i].set_yticks([.680,.686,.692])
     axes[1,i].set_xticks([1,128,256,384,528])
     axes[1,i].set_xlabel("Head width  $d$")
-axes[0,0].set_ylabel("Held-out NLL\n(nats/pair, log scale)")
+axes[0,0].set_ylabel("Test NLL\n(nats/pair, log scale)")
 axes[1,0].set_ylabel("Tuned NLL\n(nats/pair)")
 fig.subplots_adjust(left=.138,right=.981,top=.90,bottom=.222,wspace=.12,hspace=.19)
 fig.legend(*axes[0,0].get_legend_handles_labels(),loc="lower center",ncol=3,frameon=False,

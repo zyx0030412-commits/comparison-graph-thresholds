@@ -1,4 +1,4 @@
-"""Theorem 4 shared shift and finite-N averaged Crofton CDF under randomized motif orientations."""
+"""Theorem 5 shared shift and finite-N averaged Crofton CDF under randomized motif orientations."""
 from itertools import combinations,permutations,product
 from pathlib import Path
 import json

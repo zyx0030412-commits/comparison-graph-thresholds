@@ -1,6 +1,6 @@
 # Regularization on frozen and human targets
 
-Figure 7, F.5, H.1 and H.2.
+Figure 7, F.5 and I.1.
 
 The e1 files contain ridge choices, instance results, loss curves and paired differences on the frozen benchmark. The e2 files give recession widths and peaks after clipping endpoints of rating targets. The e3 files record strong-ridge and randomized-choice fits for personal heads.
 

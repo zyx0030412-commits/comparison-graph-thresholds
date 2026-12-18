@@ -16,8 +16,6 @@ FIGURES = [
     ("code/paper_figures/pca_prefix.py", "pca_prefix"),
     ("code/paper_figures/tuned_ridge.py", "tuned_ridge"),
     ("code/paper_figures/plot_vote_law.py", "hard_onset"),
-    ("multipref_designs/code/redraw.py", "peak_rank"),
-    ("code/paper_figures/plot_transfer.py", "human_transfer"),
 ]
 
 def main():

@@ -1,0 +1,297 @@
+{
+  "utc": "2026-12-08T08:53:52.504645+00:00",
+  "prereg_sha256": "48656b7ce48fd0f0c8623170000d22e15017e310308bbf49cd740507d00dd712",
+  "grid_len": 28,
+  "grid": [
+    1,
+    4,
+    8,
+    16,
+    32,
+    64,
+    96,
+    128,
+    160,
+    191,
+    192,
+    193,
+    208,
+    224,
+    228,
+    239,
+    240,
+    241,
+    248,
+    263,
+    264,
+    265,
+    280,
+    304,
+    352,
+    416,
+    448,
+    528
+  ],
+  "lambda_grid": [
+    0.0,
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "split_sizes": [
+    96,
+    192,
+    96
+  ],
+  "topology": {
+    "4C3": {
+      "m": 288,
+      "q": 192,
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "C12": {
+      "m": 288,
+      "q": 264,
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "2C6": {
+      "m": 288,
+      "q": 240,
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "C3C9": {
+      "m": 288,
+      "q": 240,
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "calibration_edge_checks": 10368,
+  "PCA_prefix_max_error": 8.881784197001252e-15,
+  "separation_checks": [
+    {
+      "d": 8,
+      "protocol": "V1",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 8,
+      "protocol": "V8",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 8,
+      "protocol": "V32",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 8,
+      "protocol": "V128",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 8,
+      "protocol": "V512",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 8,
+      "protocol": "Vinf",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 8,
+      "protocol": "smooth",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 64,
+      "protocol": "V1",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 64,
+      "protocol": "V8",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 64,
+      "protocol": "V32",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 64,
+      "protocol": "V128",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 64,
+      "protocol": "V512",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 64,
+      "protocol": "Vinf",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 64,
+      "protocol": "smooth",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 192,
+      "protocol": "V1",
+      "has_boundary": true,
+      "finite": false
+    },
+    {
+      "d": 192,
+      "protocol": "V8",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 192,
+      "protocol": "V32",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 192,
+      "protocol": "V128",
+      "has_boundary": true,
+      "finite": true
+    },
+    {
+      "d": 192,
+      "protocol": "V512",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 192,
+      "protocol": "Vinf",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 192,
+      "protocol": "smooth",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 264,
+      "protocol": "V1",
+      "has_boundary": true,
+      "finite": false
+    },
+    {
+      "d": 264,
+      "protocol": "V8",
+      "has_boundary": true,
+      "finite": false
+    },
+    {
+      "d": 264,
+      "protocol": "V32",
+      "has_boundary": true,
+      "finite": false
+    },
+    {
+      "d": 264,
+      "protocol": "V128",
+      "has_boundary": true,
+      "finite": false
+    },
+    {
+      "d": 264,
+      "protocol": "V512",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 264,
+      "protocol": "Vinf",
+      "has_boundary": false,
+      "finite": true
+    },
+    {
+      "d": 264,
+      "protocol": "smooth",
+      "has_boundary": false,
+      "finite": true
+    }
+  ]
+}

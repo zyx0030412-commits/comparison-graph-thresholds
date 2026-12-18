@@ -1,4 +1,4 @@
-"""Read-only CPU replay of the mechanism, five-design and fair-vote/ridge results."""
+"""Read-only CPU replay of the mechanism, fair-vote/ridge results."""
 import json
 from pathlib import Path
 
@@ -7,7 +7,6 @@ import csv
 import gzip
 from records import ROOT
 
-FIVE=ROOT/"multipref_designs/results"
 MODELS=(("05","0.5B"),("15","1.5B"))
 RANKS=(16,18,20,22,24)
 
@@ -52,24 +51,6 @@ def mechanism():
               "| flank/center",*(f"{estimates[i]/estimates[1]:.4f}" for i in (0,2)))
 
 
-def slopes():
-    scores = {(r["model"],int(r["q"]),r["protocol"]):int(r["peak"]) for r in rows(FIVE/"peaks.csv")}
-    boot = rows(FIVE / "bootstrap.csv")
-    for model, size in MODELS:
-        for subset, ranks in (("full", RANKS), ("active32", RANKS[1:])):
-            q = np.array(ranks)
-            x = q - q.mean()
-            peaks = np.array([scores[model,i,"soft"] for i in q])
-            beta = peaks @ x / (x @ x)
-            group = [r for r in boot if r["model"] == model and r["subset"] == subset]
-            assert sorted(int(r["rep"]) for r in group) == list(range(2000))
-            y = np.array([[int(r[f"argmax_q{i}"]) for i in q] for r in group])
-            draws = y @ x / (x @ x)
-            np.testing.assert_allclose(draws, [float(r["slope"]) for r in group],atol=1e-12)
-            lo, hi = np.percentile(draws,[2.5,97.5])
-            print(f"Five designs | {size} {subset} | slope {beta:.2f} [{lo:.2f}, {hi:.2f}] | intercept {peaks.mean()-beta*q.mean():.1f}")
-
-
 def theory():
     directory = ROOT / "ridge_bound/results"
     graphs = json.loads((directory / "graphs.json").read_bytes())["graphs"]
@@ -99,5 +80,4 @@ def theory():
 
 if __name__ == "__main__":
     mechanism()
-    slopes()
     theory()

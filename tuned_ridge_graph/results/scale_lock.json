@@ -1,0 +1,168 @@
+{
+  "utc": "2026-11-24T01:28:40.539319+00:00",
+  "chosen": [
+    {
+      "k": 128,
+      "scale": 2,
+      "oracle": 0.509149589973538,
+      "smooth": 0.641864711214976,
+      "bayes": 0.5091495899735379,
+      "oracle_lambda": 0.0,
+      "smooth_lambda": 0.1,
+      "gate": true
+    },
+    {
+      "k": 224,
+      "scale": 1.5,
+      "oracle": 0.5484567715889408,
+      "smooth": 0.6841680491510344,
+      "bayes": 0.5484567715889408,
+      "oracle_lambda": 0.0,
+      "smooth_lambda": 1.0,
+      "gate": true
+    },
+    {
+      "k": 448,
+      "scale": 1.5,
+      "oracle": 0.6803182340099728,
+      "smooth": 0.6930845245247901,
+      "bayes": 0.5307726723492832,
+      "oracle_lambda": 0.01,
+      "smooth_lambda": 10.0,
+      "gate": false
+    }
+  ],
+  "search": [
+    {
+      "k": 128,
+      "scale": 1,
+      "oracle": 0.6155882153901888,
+      "smooth": 0.682951029966484,
+      "bayes": 0.6155882153901888,
+      "oracle_lambda": 0.0,
+      "smooth_lambda": 1.0,
+      "gate": false
+    },
+    {
+      "k": 128,
+      "scale": 1.5,
+      "oracle": 0.5601420272334435,
+      "smooth": 0.661379970295667,
+      "bayes": 0.5601420272334435,
+      "oracle_lambda": 0.0,
+      "smooth_lambda": 0.1,
+      "gate": false
+    },
+    {
+      "k": 128,
+      "scale": 2,
+      "oracle": 0.509149589973538,
+      "smooth": 0.641864711214976,
+      "bayes": 0.5091495899735379,
+      "oracle_lambda": 0.0,
+      "smooth_lambda": 0.1,
+      "gate": true
+    },
+    {
+      "k": 224,
+      "scale": 1,
+      "oracle": 0.6100035937866668,
+      "smooth": 0.6887713293412694,
+      "bayes": 0.6100035937866667,
+      "oracle_lambda": 0.0,
+      "smooth_lambda": 1.0,
+      "gate": false
+    },
+    {
+      "k": 224,
+      "scale": 1.5,
+      "oracle": 0.5484567715889408,
+      "smooth": 0.6841680491510344,
+      "bayes": 0.5484567715889408,
+      "oracle_lambda": 0.0,
+      "smooth_lambda": 1.0,
+      "gate": true
+    },
+    {
+      "k": 448,
+      "scale": 1,
+      "oracle": 0.6825280123674831,
+      "smooth": 0.6932214815979593,
+      "bayes": 0.6005621143019179,
+      "oracle_lambda": 0.01,
+      "smooth_lambda": 10.0,
+      "gate": false
+    },
+    {
+      "k": 448,
+      "scale": 1.5,
+      "oracle": 0.6803182340099728,
+      "smooth": 0.6930845245247901,
+      "bayes": 0.5307726723492832,
+      "oracle_lambda": 0.01,
+      "smooth_lambda": 10.0,
+      "gate": false
+    },
+    {
+      "k": 448,
+      "scale": 2,
+      "oracle": 0.682392937148005,
+      "smooth": 0.6930239034196823,
+      "bayes": 0.46756618899352853,
+      "oracle_lambda": 0.01,
+      "smooth_lambda": 10.0,
+      "gate": false
+    },
+    {
+      "k": 448,
+      "scale": 3,
+      "oracle": 0.6897865002429784,
+      "smooth": 0.6926520115797684,
+      "bayes": 0.36936556206104454,
+      "oracle_lambda": 0.1,
+      "smooth_lambda": 1.0,
+      "gate": false
+    },
+    {
+      "k": 448,
+      "scale": 4,
+      "oracle": 0.6906895079349916,
+      "smooth": 0.6925238158141727,
+      "bayes": 0.30175430532760406,
+      "oracle_lambda": 0.1,
+      "smooth_lambda": 1.0,
+      "gate": false
+    },
+    {
+      "k": 448,
+      "scale": 6,
+      "oracle": 0.6910083747112475,
+      "smooth": 0.6906674322585132,
+      "bayes": 0.21893658441035035,
+      "oracle_lambda": 1.0,
+      "smooth_lambda": 1.0,
+      "gate": false
+    },
+    {
+      "k": 448,
+      "scale": 8,
+      "oracle": 0.6903759172026358,
+      "smooth": 0.685952423636811,
+      "bayes": 0.1708818225992051,
+      "oracle_lambda": 1.0,
+      "smooth_lambda": 0.1,
+      "gate": false
+    },
+    {
+      "k": 448,
+      "scale": 12,
+      "oracle": 0.68945011678163,
+      "smooth": 0.682794289626258,
+      "bayes": 0.11713068194721904,
+      "oracle_lambda": 1.0,
+      "smooth_lambda": 0.1,
+      "gate": false
+    }
+  ],
+  "prereg": "78ae7afcbe892b432a80ff7a1f1edf84d86cb7bb019d4d53e5c384f6b19fc693"
+}
